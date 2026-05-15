@@ -1,0 +1,9 @@
+{
+  "label": "곡물 및 사료 제분기 조작원",
+  "label_hash": "5f9b392ab3ccaaba",
+  "model": "clova",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"제분기를 조작하는 직무이기 때문\".}",
+  "class": "8_장치조작",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:25:33.678038+00:00"
+}

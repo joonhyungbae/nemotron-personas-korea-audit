@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 스포츠 및 레크리에이션 관련 전문가, 현재 구직중",
+  "label_hash": "d0c16514ec1d2b54",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:23:03.367267+00:00"
+}

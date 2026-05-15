@@ -1,0 +1,9 @@
+{
+  "label": "육묘작물 재배원",
+  "label_hash": "abebb4485223bc9e",
+  "model": "clova",
+  "raw": "{\"class\": \"6_농림어업\", \"reasoning\": \"육묘 작물을 재배하는 사람.\"}",
+  "class": "6_농림어업",
+  "reasoning": "육묘 작물을 재배하는 사람.",
+  "fetched_at": "2026-05-08T13:23:43.020248+00:00"
+}

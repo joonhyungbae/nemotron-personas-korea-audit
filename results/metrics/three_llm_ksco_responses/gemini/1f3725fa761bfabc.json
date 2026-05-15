@@ -1,0 +1,9 @@
+{
+  "label": "국가행정 사무원",
+  "label_hash": "1f3725fa761bfabc",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"국가행정 사무원은 사무직에 해당합니다.\"}\n```",
+  "class": "3_사무",
+  "reasoning": "국가행정 사무원은 사무직에 해당합니다.",
+  "fetched_at": "2026-05-08T13:20:48.581312+00:00"
+}

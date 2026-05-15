@@ -1,0 +1,9 @@
+{
+  "label": "공학·제조 및 건설 분야 교수",
+  "label_hash": "80bdcee1e7c2e395",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"대학교수는 전문가 직업군에 해당\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "대학교수는 전문가 직업군에 해당",
+  "fetched_at": "2026-05-08T13:20:28.698461+00:00"
+}

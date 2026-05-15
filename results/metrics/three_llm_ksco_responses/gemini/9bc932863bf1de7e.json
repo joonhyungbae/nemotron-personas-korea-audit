@@ -1,0 +1,9 @@
+{
+  "label": "전직 음료 서비스 종사원, 현재 구직중",
+  "label_hash": "9bc932863bf1de7e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중인 상태를 나타냄\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태를 나타냄",
+  "fetched_at": "2026-05-08T13:22:05.996626+00:00"
+}

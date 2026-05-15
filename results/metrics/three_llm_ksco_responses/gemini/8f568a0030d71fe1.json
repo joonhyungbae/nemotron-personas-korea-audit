@@ -1,0 +1,9 @@
+{
+  "label": "청소 관련 관리자",
+  "label_hash": "8f568a0030d71fe1",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"청소 관련 업무를 관리하는 직책\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "청소 관련 업무를 관리하는 직책",
+  "fetched_at": "2026-05-08T13:18:38.976128+00:00"
+}

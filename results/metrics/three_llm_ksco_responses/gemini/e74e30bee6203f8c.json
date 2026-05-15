@@ -1,0 +1,9 @@
+{
+  "label": "식품 생산 관리자",
+  "label_hash": "e74e30bee6203f8c",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"식품 생산 부서의 관리 및 감독\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "식품 생산 부서의 관리 및 감독",
+  "fetched_at": "2026-05-08T13:18:43.443934+00:00"
+}

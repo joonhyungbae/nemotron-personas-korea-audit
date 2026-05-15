@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 하역 및 적재 단순 종사원, 현재 구직중",
+  "label_hash": "4699dabae1c4abb7",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중이므로 무직에 해당함\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중이므로 무직에 해당함",
+  "fetched_at": "2026-05-08T13:27:17.702150+00:00"
+}

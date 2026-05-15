@@ -1,0 +1,9 @@
+{
+  "label": "금융 관리자",
+  "label_hash": "6a1cf28db3840cb6",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"임원 및 고위 공무원에 해당\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "임원 및 고위 공무원에 해당",
+  "fetched_at": "2026-05-08T12:15:05.826129+00:00"
+}

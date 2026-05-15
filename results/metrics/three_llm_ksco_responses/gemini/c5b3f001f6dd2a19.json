@@ -1,0 +1,9 @@
+{
+  "label": "전동차 기관사",
+  "label_hash": "c5b3f001f6dd2a19",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"전동차 운전은 장치 조작에 해당\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "전동차 운전은 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:26:30.281804+00:00"
+}

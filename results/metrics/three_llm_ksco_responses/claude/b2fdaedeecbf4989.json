@@ -1,0 +1,9 @@
+{
+  "label": "교도 관리자",
+  "label_hash": "b2fdaedeecbf4989",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"교도소 관리직으로 관리자 직군\"}",
+  "class": "1_관리자",
+  "reasoning": "교도소 관리직으로 관리자 직군",
+  "fetched_at": "2026-05-08T12:17:27.577511+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 선박 관련 승무원",
+  "label_hash": "c08180f8fadb215a",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"선박 관련 승무원은 KSCO에 명시된 직종에 해당되지 않습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "선박 관련 승무원은 KSCO에 명시된 직종에 해당되지 않습니다.",
+  "fetched_at": "2026-05-08T13:22:14.458297+00:00"
+}

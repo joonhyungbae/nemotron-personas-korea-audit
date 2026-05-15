@@ -1,0 +1,9 @@
+{
+  "label": "전직 내장 목공, 현재 구직중",
+  "label_hash": "dfcdee99859ca846",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:25:29.204135+00:00"
+}

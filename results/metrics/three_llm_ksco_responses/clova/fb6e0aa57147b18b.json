@@ -1,0 +1,9 @@
+{
+  "label": "내과 전문 의사",
+  "label_hash": "fb6e0aa57147b18b",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"의사는 전문가에 해당합니다.\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "의사는 전문가에 해당합니다.",
+  "fetched_at": "2026-05-08T12:29:00.536685+00:00"
+}

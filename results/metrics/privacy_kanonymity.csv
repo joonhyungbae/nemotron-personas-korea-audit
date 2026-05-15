@@ -1,0 +1,5 @@
+qi,n_records,n_equivalence_classes,mean_class_size,median_class_size,k1,k_lt_5,k_lt_10,records_in_k1,records_in_k_lt_5,records_in_k_lt_10,k_min,k_max
+sex+age_band+province,1000000,204,4901.9607843137255,3036,0,0,0,0,0,0,278,28568
+sex+age_band+province+education_level,1000000,1191,839.6305625524769,352,13,39,68,13,86,287,1,13584
+sex+age_band+province+education_level+occupation,1000000,164274,6.08739057915434,1,89215,136500,151360,89215,212249,307962,1,7022
+sex+age_band+province+education_level+occupation+marital_status+military_status,1000000,226026,4.424269774273756,1,138868,197919,213560,138868,289517,389562,1,4502

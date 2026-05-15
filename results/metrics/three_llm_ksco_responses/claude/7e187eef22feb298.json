@@ -1,0 +1,9 @@
+{
+  "label": "사진작가",
+  "label_hash": "7e187eef22feb298",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"창작 예술 전문가(작가) 범주\"}",
+  "class": "2_전문가",
+  "reasoning": "창작 예술 전문가(작가) 범주",
+  "fetched_at": "2026-05-08T13:14:02.478220+00:00"
+}

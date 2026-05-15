@@ -1,0 +1,9 @@
+{
+  "label": "사무 보조원",
+  "label_hash": "f395fa5e5fbd590b",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"일반적인 사무 업무를 보조하는 역할\"}\n```",
+  "class": "3_사무",
+  "reasoning": "일반적인 사무 업무를 보조하는 역할",
+  "fetched_at": "2026-05-08T12:29:26.561554+00:00"
+}

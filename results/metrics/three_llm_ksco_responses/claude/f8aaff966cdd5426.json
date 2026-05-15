@@ -1,0 +1,9 @@
+{
+  "label": "항공권 판매원",
+  "label_hash": "f8aaff966cdd5426",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"항공권 판매 업무로 판매직 해당\"}",
+  "class": "5_판매",
+  "reasoning": "항공권 판매 업무로 판매직 해당",
+  "fetched_at": "2026-05-08T13:25:02.359805+00:00"
+}

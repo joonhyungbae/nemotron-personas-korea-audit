@@ -1,0 +1,9 @@
+{
+  "label": "항공기·철도 차량 공학 기술자 및 연구원",
+  "label_hash": "297ad7f286754521",
+  "model": "clova",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"공학기술과 연구를 수행하는 전문가이기 때문\".}",
+  "class": "2_전문가",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:20:22.236389+00:00"
+}

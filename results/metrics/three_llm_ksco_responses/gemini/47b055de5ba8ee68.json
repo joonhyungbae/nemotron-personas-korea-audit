@@ -1,0 +1,9 @@
+{
+  "label": "원근해 어부",
+  "label_hash": "47b055de5ba8ee68",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"원근해에서 어업 활동을 하는 직업\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "원근해에서 어업 활동을 하는 직업",
+  "fetched_at": "2026-05-08T13:24:03.289831+00:00"
+}

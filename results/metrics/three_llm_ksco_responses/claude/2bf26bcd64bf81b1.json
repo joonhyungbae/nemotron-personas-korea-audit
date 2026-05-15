@@ -1,0 +1,9 @@
+{
+  "label": "데스크 안내원",
+  "label_hash": "2bf26bcd64bf81b1",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"안내·접수 서비스 제공 직종\"}",
+  "class": "4_서비스",
+  "reasoning": "안내·접수 서비스 제공 직종",
+  "fetched_at": "2026-05-08T13:15:58.599613+00:00"
+}

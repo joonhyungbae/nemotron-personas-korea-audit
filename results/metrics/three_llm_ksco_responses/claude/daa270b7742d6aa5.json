@@ -1,0 +1,9 @@
+{
+  "label": "판금원",
+  "label_hash": "daa270b7742d6aa5",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"금속판 가공하는 숙련 기능직\"}",
+  "class": "7_기능원",
+  "reasoning": "금속판 가공하는 숙련 기능직",
+  "fetched_at": "2026-05-08T13:25:53.245419+00:00"
+}

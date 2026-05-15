@@ -1,0 +1,9 @@
+{
+  "label": "타일 부착원",
+  "label_hash": "b6868bdb4cee4396",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"타일 시공은 건설 기능직 숙련공\"}",
+  "class": "7_기능원",
+  "reasoning": "타일 시공은 건설 기능직 숙련공",
+  "fetched_at": "2026-05-08T13:28:33.188324+00:00"
+}

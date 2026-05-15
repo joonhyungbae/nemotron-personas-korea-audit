@@ -1,0 +1,9 @@
+{
+  "label": "직업 운동선수",
+  "label_hash": "33b1d1cf7a6fa9e9",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"특정 분야의 전문 기술과 지식을 활용\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "특정 분야의 전문 기술과 지식을 활용",
+  "fetched_at": "2026-05-08T13:22:02.962185+00:00"
+}

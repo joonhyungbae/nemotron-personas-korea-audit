@@ -1,0 +1,9 @@
+{
+  "label": "건물 도장공",
+  "label_hash": "9c59c64ea0d524bf",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"도장공은 건설 기능직 종사자\"}",
+  "class": "7_기능원",
+  "reasoning": "도장공은 건설 기능직 종사자",
+  "fetched_at": "2026-05-08T13:27:59.684410+00:00"
+}

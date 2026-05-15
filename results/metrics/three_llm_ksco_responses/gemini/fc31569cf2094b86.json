@@ -1,0 +1,9 @@
+{
+  "label": "그 외 외선 전기원",
+  "label_hash": "fc31569cf2094b86",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"전기원 직무는 기능원에 해당\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "전기원 직무는 기능원에 해당",
+  "fetched_at": "2026-05-08T13:28:02.080934+00:00"
+}

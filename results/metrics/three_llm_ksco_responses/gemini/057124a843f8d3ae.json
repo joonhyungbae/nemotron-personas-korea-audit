@@ -1,0 +1,9 @@
+{
+  "label": "음식료품 판매원",
+  "label_hash": "057124a843f8d3ae",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"음식료품을 판매하는 직업\"}\n```",
+  "class": "5_판매",
+  "reasoning": "음식료품을 판매하는 직업",
+  "fetched_at": "2026-05-08T12:26:47.842594+00:00"
+}

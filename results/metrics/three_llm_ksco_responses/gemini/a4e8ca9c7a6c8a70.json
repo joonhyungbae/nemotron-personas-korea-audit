@@ -1,0 +1,9 @@
+{
+  "label": "금속기계 부품 조립원",
+  "label_hash": "a4e8ca9c7a6c8a70",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"기계 부품 조립은 장치 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 부품 조립은 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:27:15.561728+00:00"
+}

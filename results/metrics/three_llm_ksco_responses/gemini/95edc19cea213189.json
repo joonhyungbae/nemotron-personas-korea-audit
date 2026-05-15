@@ -1,0 +1,9 @@
+{
+  "label": "학습지 방문강사",
+  "label_hash": "95edc19cea213189",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전문 지식으로 학생을 가르침\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문 지식으로 학생을 가르침",
+  "fetched_at": "2026-05-08T13:19:00.987675+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "어업 단순 종사원",
+  "label_hash": "1b7a80ca36b2adb3",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"어업에 단순 종사하는 직업\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "어업에 단순 종사하는 직업",
+  "fetched_at": "2026-05-08T12:27:00.926210+00:00"
+}

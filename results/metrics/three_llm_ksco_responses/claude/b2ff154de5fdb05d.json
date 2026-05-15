@@ -1,0 +1,9 @@
+{
+  "label": "전직 육군 부사관, 현재 구직중",
+  "label_hash": "b2ff154de5fdb05d",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:21:44.144934+00:00"
+}

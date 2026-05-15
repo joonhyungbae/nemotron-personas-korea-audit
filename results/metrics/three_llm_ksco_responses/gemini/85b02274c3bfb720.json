@@ -1,0 +1,9 @@
+{
+  "label": "전직 관세행정 사무원, 현재 구직중",
+  "label_hash": "85b02274c3bfb720",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:21:07.162174+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 제도사",
+  "label_hash": "a9102e6122ccd82c",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"제도사는 전문 기술을 요하는 직업\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "제도사는 전문 기술을 요하는 직업",
+  "fetched_at": "2026-05-08T13:27:34.952577+00:00"
+}

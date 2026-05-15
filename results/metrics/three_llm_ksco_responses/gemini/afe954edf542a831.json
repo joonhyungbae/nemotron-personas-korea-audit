@@ -1,0 +1,9 @@
+{
+  "label": "그 외 귀금속 및 보석 세공원",
+  "label_hash": "afe954edf542a831",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"귀금속 세공은 숙련된 기술을 요함\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "귀금속 세공은 숙련된 기술을 요함",
+  "fetched_at": "2026-05-08T13:27:37.206814+00:00"
+}

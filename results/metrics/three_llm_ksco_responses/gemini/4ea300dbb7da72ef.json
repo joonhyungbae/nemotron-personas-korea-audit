@@ -1,0 +1,9 @@
+{
+  "label": "수의사 보조원",
+  "label_hash": "4ea300dbb7da72ef",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"수의사 보조는 서비스 직종에 해당\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "수의사 보조는 서비스 직종에 해당",
+  "fetched_at": "2026-05-08T13:20:11.915305+00:00"
+}

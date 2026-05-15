@@ -1,0 +1,9 @@
+{
+  "label": "차량 도장기 조작원",
+  "label_hash": "5da1fab6618ca6e0",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"차량 도장기계 조작 및 제어\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "차량 도장기계 조작 및 제어",
+  "fetched_at": "2026-05-08T13:25:36.491470+00:00"
+}

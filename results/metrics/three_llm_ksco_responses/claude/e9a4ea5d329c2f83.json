@@ -1,0 +1,9 @@
+{
+  "label": "산업 안전원",
+  "label_hash": "e9a4ea5d329c2f83",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"안전관리·경비 서비스직 분류\"}",
+  "class": "4_서비스",
+  "reasoning": "안전관리·경비 서비스직 분류",
+  "fetched_at": "2026-05-08T12:18:18.001244+00:00"
+}

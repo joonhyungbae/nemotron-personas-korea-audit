@@ -1,0 +1,9 @@
+{
+  "label": "일반영양사",
+  "label_hash": "06e4fd9bc6491c1a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"영양사는 전문 지식을 활용하는 직업\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "영양사는 전문 지식을 활용하는 직업",
+  "fetched_at": "2026-05-08T13:19:11.141358+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "수의사",
+  "label_hash": "9b4d074bd5568798",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"동물 진료 전문 의료인\"}",
+  "class": "2_전문가",
+  "reasoning": "동물 진료 전문 의료인",
+  "fetched_at": "2026-05-08T13:11:49.228143+00:00"
+}

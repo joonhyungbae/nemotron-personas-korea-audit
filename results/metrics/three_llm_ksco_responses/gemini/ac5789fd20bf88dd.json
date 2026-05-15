@@ -1,0 +1,9 @@
+{
+  "label": "통신장비 기사",
+  "label_hash": "ac5789fd20bf88dd",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"통신장비 설치 및 수리 전문가\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "통신장비 설치 및 수리 전문가",
+  "fetched_at": "2026-05-08T13:20:18.147331+00:00"
+}

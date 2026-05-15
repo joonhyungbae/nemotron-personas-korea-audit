@@ -1,0 +1,9 @@
+{
+  "label": "그 외 공예원",
+  "label_hash": "64660536a8ec6671",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"공예원은 특정 전문 직종에 해당하지 않아 분류하기 어려움\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "공예원은 특정 전문 직종에 해당하지 않아 분류하기 어려움",
+  "fetched_at": "2026-05-08T13:27:27.337590+00:00"
+}

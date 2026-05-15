@@ -1,0 +1,9 @@
+{
+  "label": "해군 장교",
+  "label_hash": "bfd3ad51d6406acb",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"군 장교는 관리 및 지휘 업무 수행\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "군 장교는 관리 및 지휘 업무 수행",
+  "fetched_at": "2026-05-08T13:22:17.092962+00:00"
+}

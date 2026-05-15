@@ -1,0 +1,9 @@
+{
+  "label": "단말기 및 통신 서비스 판매원",
+  "label_hash": "ae7d6a5d22839001",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"통신 서비스 판매 업무\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "통신 서비스 판매 업무",
+  "fetched_at": "2026-05-08T12:26:49.711636+00:00"
+}

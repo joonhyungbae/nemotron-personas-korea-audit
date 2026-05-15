@@ -1,0 +1,9 @@
+{
+  "label": "그 외 제도사",
+  "label_hash": "a9102e6122ccd82c",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"제도사는 KSCO의 어떤 주요 클래스에도 정확히 맞지 않습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "제도사는 KSCO의 어떤 주요 클래스에도 정확히 맞지 않습니다.",
+  "fetched_at": "2026-05-08T13:27:03.161800+00:00"
+}

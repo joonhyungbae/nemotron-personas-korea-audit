@@ -1,0 +1,9 @@
+{
+  "label": "온라인 쇼핑 판매원",
+  "label_hash": "b8ccc75e4a2af8b1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"온라인 쇼핑몰에서 상품을 판매하는 직업\"}\n```",
+  "class": "5_판매",
+  "reasoning": "온라인 쇼핑몰에서 상품을 판매하는 직업",
+  "fetched_at": "2026-05-08T12:26:39.077377+00:00"
+}

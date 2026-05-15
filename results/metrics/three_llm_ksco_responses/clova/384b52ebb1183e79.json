@@ -1,0 +1,9 @@
+{
+  "label": "전직 시스템 소프트웨어 프로그래머, 현재 구직중",
+  "label_hash": "384b52ebb1183e79",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:20:17.743262+00:00"
+}

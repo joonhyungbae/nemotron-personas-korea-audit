@@ -1,0 +1,9 @@
+{
+  "label": "재무 관리자",
+  "label_hash": "dc887a57a7b4a246",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"임원에 해당\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "임원에 해당",
+  "fetched_at": "2026-05-08T12:15:03.908274+00:00"
+}

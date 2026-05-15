@@ -1,0 +1,9 @@
+{
+  "label": "전기계측 제어 기술자 및 연구원",
+  "label_hash": "deea8601e0dc1ff6",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"기술자 및 연구원은 전문가 직업군에 해당\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "기술자 및 연구원은 전문가 직업군에 해당",
+  "fetched_at": "2026-05-08T13:20:05.412196+00:00"
+}

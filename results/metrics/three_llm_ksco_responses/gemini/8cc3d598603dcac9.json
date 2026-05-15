@@ -1,0 +1,9 @@
+{
+  "label": "관세행정 사무원",
+  "label_hash": "8cc3d598603dcac9",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"관세 행정 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "관세 행정 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T12:26:12.307821+00:00"
+}

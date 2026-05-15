@@ -1,0 +1,9 @@
+{
+  "label": "디지털인쇄기 조작원",
+  "label_hash": "10e06cba4cdb3efb",
+  "model": "claude",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"인쇄기계 조작 및 운전 업무\"}",
+  "class": "8_장치조작",
+  "reasoning": "인쇄기계 조작 및 운전 업무",
+  "fetched_at": "2026-05-08T13:28:57.966280+00:00"
+}

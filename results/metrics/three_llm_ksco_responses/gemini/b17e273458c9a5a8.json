@@ -1,0 +1,9 @@
+{
+  "label": "이용사",
+  "label_hash": "b17e273458c9a5a8",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"이용사는 서비스직인 미용사와 유사\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "이용사는 서비스직인 미용사와 유사",
+  "fetched_at": "2026-05-08T13:22:22.102013+00:00"
+}

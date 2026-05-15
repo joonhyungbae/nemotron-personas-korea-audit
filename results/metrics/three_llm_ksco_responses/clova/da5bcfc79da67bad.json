@@ -1,0 +1,9 @@
+{
+  "label": "전직 소방관, 현재 구직중",
+  "label_hash": "da5bcfc79da67bad",
+  "model": "clova",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중이므로 무직에 해당함.\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중이므로 무직에 해당함.",
+  "fetched_at": "2026-05-08T13:22:37.600017+00:00"
+}

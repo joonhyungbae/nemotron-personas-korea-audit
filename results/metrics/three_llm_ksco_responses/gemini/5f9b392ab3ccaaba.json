@@ -1,0 +1,9 @@
+{
+  "label": "곡물 및 사료 제분기 조작원",
+  "label_hash": "5f9b392ab3ccaaba",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"제분기 조작은 장치 조작에 해당\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "제분기 조작은 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:25:57.390025+00:00"
+}

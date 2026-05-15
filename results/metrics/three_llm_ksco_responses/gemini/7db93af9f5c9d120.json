@@ -1,0 +1,9 @@
+{
+  "label": "컴퓨터 운영 관리자",
+  "label_hash": "7db93af9f5c9d120",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"컴퓨터 시스템 운영 및 관리 책임\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "컴퓨터 시스템 운영 및 관리 책임",
+  "fetched_at": "2026-05-08T13:18:37.774790+00:00"
+}

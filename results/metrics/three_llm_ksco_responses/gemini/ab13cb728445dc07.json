@@ -1,0 +1,9 @@
+{
+  "label": "여객차 및 화차 정비원",
+  "label_hash": "ab13cb728445dc07",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"차량 정비는 기능원 직무\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "차량 정비는 기능원 직무",
+  "fetched_at": "2026-05-08T13:25:12.220406+00:00"
+}

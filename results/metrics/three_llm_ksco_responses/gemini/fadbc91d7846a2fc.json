@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 산업 안전 및 위험 관리원, 현재 구직중",
+  "label_hash": "fadbc91d7846a2fc",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중인 상태를 명시\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중인 상태를 명시",
+  "fetched_at": "2026-05-08T13:21:26.327064+00:00"
+}

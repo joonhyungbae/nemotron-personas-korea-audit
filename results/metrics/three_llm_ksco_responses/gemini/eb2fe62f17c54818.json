@@ -1,0 +1,9 @@
+{
+  "label": "철로 설치원",
+  "label_hash": "eb2fe62f17c54818",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"철로 설치는 숙련된 기술을 요함\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "철로 설치는 숙련된 기술을 요함",
+  "fetched_at": "2026-05-08T13:26:05.476591+00:00"
+}

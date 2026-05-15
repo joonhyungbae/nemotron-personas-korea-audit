@@ -1,0 +1,9 @@
+{
+  "label": "체육 및 그 외 분야 시간강사",
+  "label_hash": "fb7cf6fda12da098",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 분야에 해당되지 않아 분류하기 어려움\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 분야에 해당되지 않아 분류하기 어려움",
+  "fetched_at": "2026-05-08T13:19:45.520204+00:00"
+}

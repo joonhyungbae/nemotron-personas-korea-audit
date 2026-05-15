@@ -1,0 +1,9 @@
+{
+  "label": "단조원",
+  "label_hash": "d0ea16b2ed31ed43",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"금속 가공 및 제조 기능원\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "금속 가공 및 제조 기능원",
+  "fetched_at": "2026-05-08T13:25:37.707513+00:00"
+}

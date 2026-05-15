@@ -1,0 +1,9 @@
+{
+  "label": "기획 관리자",
+  "label_hash": "ef7e7c7f492f5cbb",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"기획부서 관리직으로 관리자 직군\"}",
+  "class": "1_관리자",
+  "reasoning": "기획부서 관리직으로 관리자 직군",
+  "fetched_at": "2026-05-08T12:17:47.599633+00:00"
+}

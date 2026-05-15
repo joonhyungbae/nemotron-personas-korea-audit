@@ -1,0 +1,9 @@
+{
+  "label": "산업 특화 소프트웨어 프로그래머",
+  "label_hash": "b9e3ad2e36bc0ed1",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"소프트웨어 개발자는 IT 전문가\"}",
+  "class": "2_전문가",
+  "reasoning": "소프트웨어 개발자는 IT 전문가",
+  "fetched_at": "2026-05-08T13:14:23.440993+00:00"
+}

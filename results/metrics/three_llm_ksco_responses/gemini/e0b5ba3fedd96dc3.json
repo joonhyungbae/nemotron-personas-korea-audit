@@ -1,0 +1,9 @@
+{
+  "label": "전직 정보 보안 전문가, 현재 구직중",
+  "label_hash": "e0b5ba3fedd96dc3",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중인 상태를 나타냄\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태를 나타냄",
+  "fetched_at": "2026-05-08T13:22:01.845092+00:00"
+}

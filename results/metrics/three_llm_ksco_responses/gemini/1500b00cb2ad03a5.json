@@ -1,0 +1,9 @@
+{
+  "label": "전문 간호사",
+  "label_hash": "1500b00cb2ad03a5",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"전문 지식을 활용하는 의료 전문가\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문 지식을 활용하는 의료 전문가",
+  "fetched_at": "2026-05-08T13:19:34.805669+00:00"
+}

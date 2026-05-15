@@ -1,0 +1,9 @@
+{
+  "label": "전직 주차 관리원, 현재 구직중",
+  "label_hash": "c3c8e75fab0af3ea",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중인 상태를 나타냄\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태를 나타냄",
+  "fetched_at": "2026-05-08T13:27:49.218776+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "전동차 기관사",
+  "label_hash": "c5b3f001f6dd2a19",
+  "model": "clova",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"전동차를 운전하는 기사이기 때문\".}",
+  "class": "8_장치조작",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:26:03.280882+00:00"
+}

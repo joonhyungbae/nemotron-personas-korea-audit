@@ -1,0 +1,9 @@
+{
+  "label": "농약·비료 기술자 및 연구원",
+  "label_hash": "e72faf2b20a41c9d",
+  "model": "clova",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"연구원 포함 전문 직종에 해당하기 때문\".}",
+  "class": "2_전문가",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:19:11.908951+00:00"
+}

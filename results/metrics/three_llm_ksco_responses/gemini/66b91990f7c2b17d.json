@@ -1,0 +1,9 @@
+{
+  "label": "그 외 건축 마감 관련 기능 종사원",
+  "label_hash": "66b91990f7c2b17d",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"건축 마감 관련 기능 종사원\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "건축 마감 관련 기능 종사원",
+  "fetched_at": "2026-05-08T12:28:11.842340+00:00"
+}

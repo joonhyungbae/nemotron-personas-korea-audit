@@ -1,0 +1,9 @@
+{
+  "label": "토목 제도사",
+  "label_hash": "915d9334a8595daf",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전문 지식 활용 설계 및 제도\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문 지식 활용 설계 및 제도",
+  "fetched_at": "2026-05-08T12:27:40.410585+00:00"
+}

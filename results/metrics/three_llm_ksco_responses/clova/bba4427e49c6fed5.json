@@ -1,0 +1,9 @@
+{
+  "label": "양식 조리사",
+  "label_hash": "bba4427e49c6fed5",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"요리사는 서비스 직종에 포함됩니다.\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "요리사는 서비스 직종에 포함됩니다.",
+  "fetched_at": "2026-05-08T13:22:05.973573+00:00"
+}

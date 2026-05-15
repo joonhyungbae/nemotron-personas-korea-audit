@@ -1,0 +1,9 @@
+{
+  "label": "무직",
+  "label_hash": "45656c1797eead7e",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"주어진 직업이 '무직'에 해당합니다.\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "주어진 직업이 '무직'에 해당합니다.",
+  "fetched_at": "2026-05-08T12:31:57.058784+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "항공운송 사무원",
+  "label_hash": "59abe781ee1abfe3",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"항공운송 관련 사무 업무를 수행하는 직원\"}\n```",
+  "class": "3_사무",
+  "reasoning": "항공운송 관련 사무 업무를 수행하는 직원",
+  "fetched_at": "2026-05-08T13:21:20.821882+00:00"
+}

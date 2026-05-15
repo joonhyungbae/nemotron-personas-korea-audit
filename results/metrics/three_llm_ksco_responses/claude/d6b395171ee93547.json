@@ -1,0 +1,9 @@
+{
+  "label": "해군 병사",
+  "label_hash": "d6b395171ee93547",
+  "model": "claude",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"군인은 KSCO 민간직업 분류에 미포함\"}",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO 민간직업 분류에 미포함",
+  "fetched_at": "2026-05-08T13:19:30.780503+00:00"
+}

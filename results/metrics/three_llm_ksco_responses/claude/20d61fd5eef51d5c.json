@@ -1,0 +1,9 @@
+{
+  "label": "회원 단체 관련 관리자",
+  "label_hash": "20d61fd5eef51d5c",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"회원 단체의 관리자급 직책\"}",
+  "class": "1_관리자",
+  "reasoning": "회원 단체의 관리자급 직책",
+  "fetched_at": "2026-05-08T13:10:36.899321+00:00"
+}

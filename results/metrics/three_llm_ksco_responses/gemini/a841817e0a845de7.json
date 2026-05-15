@@ -1,0 +1,9 @@
+{
+  "label": "인쇄 필름 출력원",
+  "label_hash": "a841817e0a845de7",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"인쇄 장비 조작 및 관리\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "인쇄 장비 조작 및 관리",
+  "fetched_at": "2026-05-08T13:24:28.828012+00:00"
+}

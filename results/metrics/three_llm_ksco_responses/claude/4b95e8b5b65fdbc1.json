@@ -1,0 +1,9 @@
+{
+  "label": "경리 사무원",
+  "label_hash": "4b95e8b5b65fdbc1",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"경리는 회계/재무 사무직에 해당\"}",
+  "class": "3_사무",
+  "reasoning": "경리는 회계/재무 사무직에 해당",
+  "fetched_at": "2026-05-08T12:18:54.955515+00:00"
+}

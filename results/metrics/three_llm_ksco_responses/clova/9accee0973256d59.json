@@ -1,0 +1,9 @@
+{
+  "label": "인발기 조작원",
+  "label_hash": "9accee0973256d59",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"기계 작동 및 조작 업무 수행\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 작동 및 조작 업무 수행",
+  "fetched_at": "2026-05-08T13:25:48.045400+00:00"
+}

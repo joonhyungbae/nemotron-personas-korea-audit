@@ -1,0 +1,9 @@
+{
+  "label": "양식 조리사",
+  "label_hash": "bba4427e49c6fed5",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"요리사는 서비스 종사자에 해당\"}",
+  "class": "4_서비스",
+  "reasoning": "요리사는 서비스 종사자에 해당",
+  "fetched_at": "2026-05-08T13:19:41.621055+00:00"
+}

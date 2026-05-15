@@ -1,0 +1,9 @@
+{
+  "label": "신발 및 구두 재단사",
+  "label_hash": "8421bd746a7e6f2f",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"신발 재단은 숙련된 기술을 요함\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "신발 재단은 숙련된 기술을 요함",
+  "fetched_at": "2026-05-08T13:25:42.495934+00:00"
+}

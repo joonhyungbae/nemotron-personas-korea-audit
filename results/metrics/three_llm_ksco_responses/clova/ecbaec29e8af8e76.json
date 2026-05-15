@@ -1,0 +1,9 @@
+{
+  "label": "레크리에이션 전문가",
+  "label_hash": "ecbaec29e8af8e76",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 분야에 국한되지 않는 넓은 범위의 직업\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 분야에 국한되지 않는 넓은 범위의 직업",
+  "fetched_at": "2026-05-08T13:19:36.901210+00:00"
+}

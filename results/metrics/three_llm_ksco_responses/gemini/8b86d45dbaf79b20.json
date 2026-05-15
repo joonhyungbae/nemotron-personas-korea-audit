@@ -1,0 +1,9 @@
+{
+  "label": "사회복지사",
+  "label_hash": "8b86d45dbaf79b20",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"사회복지 서비스 제공 전문가\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "사회복지 서비스 제공 전문가",
+  "fetched_at": "2026-05-08T13:20:29.645911+00:00"
+}

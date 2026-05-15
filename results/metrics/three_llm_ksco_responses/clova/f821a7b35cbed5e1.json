@@ -1,0 +1,9 @@
+{
+  "label": "그 외 금융 사무원",
+  "label_hash": "f821a7b35cbed5e1",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"금융 관련 사무 업무를 수행하는 전문가\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "금융 관련 사무 업무를 수행하는 전문가",
+  "fetched_at": "2026-05-08T12:29:33.155612+00:00"
+}

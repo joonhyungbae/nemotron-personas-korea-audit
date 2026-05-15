@@ -1,0 +1,9 @@
+{
+  "label": "유치원 교사",
+  "label_hash": "032bb4765b3baca9",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"유치원 교사는 교육 전문가에 해당\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "유치원 교사는 교육 전문가에 해당",
+  "fetched_at": "2026-05-08T13:19:51.988783+00:00"
+}

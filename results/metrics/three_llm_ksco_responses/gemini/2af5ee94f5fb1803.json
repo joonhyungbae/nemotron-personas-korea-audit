@@ -1,0 +1,9 @@
+{
+  "label": "그 외 제품 디자이너",
+  "label_hash": "2af5ee94f5fb1803",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"제품 디자인은 전문 지식 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "제품 디자인은 전문 지식 활용",
+  "fetched_at": "2026-05-08T13:19:50.858044+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "화장품 판매원",
+  "label_hash": "711ac2dda15eafe0",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"화장품을 판매하는 직업\"}\n```",
+  "class": "5_판매",
+  "reasoning": "화장품을 판매하는 직업",
+  "fetched_at": "2026-05-08T12:26:54.878324+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "기지국 설치 및 수리원",
+  "label_hash": "e0496ffc3ff5e6c8",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"통신 기지국 설치 및 수리 전문 기술직\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "통신 기지국 설치 및 수리 전문 기술직",
+  "fetched_at": "2026-05-08T13:24:12.801194+00:00"
+}

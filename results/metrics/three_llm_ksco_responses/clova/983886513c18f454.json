@@ -1,0 +1,9 @@
+{
+  "label": "공군 병사",
+  "label_hash": "983886513c18f454",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 군인을 나타내는 표현\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 군인을 나타내는 표현",
+  "fetched_at": "2026-05-08T13:22:32.776927+00:00"
+}

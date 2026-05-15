@@ -1,0 +1,9 @@
+{
+  "label": "전기 관련 관리자",
+  "label_hash": "27759c87e44edbf5",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"전기 관련 업무를 관리하는 직책\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "전기 관련 업무를 관리하는 직책",
+  "fetched_at": "2026-05-08T12:25:02.418859+00:00"
+}

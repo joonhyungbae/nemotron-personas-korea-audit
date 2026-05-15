@@ -1,0 +1,9 @@
+{
+  "label": "보육교사",
+  "label_hash": "c32ce2b5fa660285",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"영유아 보육 및 교육 서비스 제공\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "영유아 보육 및 교육 서비스 제공",
+  "fetched_at": "2026-05-08T12:25:11.317840+00:00"
+}

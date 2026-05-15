@@ -1,0 +1,9 @@
+{
+  "label": "사진작가",
+  "label_hash": "7e187eef22feb298",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"예술 및 문화 전문가에 해당\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "예술 및 문화 전문가에 해당",
+  "fetched_at": "2026-05-08T13:20:06.264586+00:00"
+}

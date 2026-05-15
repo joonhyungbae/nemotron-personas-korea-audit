@@ -1,0 +1,9 @@
+{
+  "label": "통계 사무원",
+  "label_hash": "4ee1d409a2f7e50f",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"통계는 사무 업무의 일부로 볼 수 있음\"}\n```",
+  "class": "3_사무",
+  "reasoning": "통계는 사무 업무의 일부로 볼 수 있음",
+  "fetched_at": "2026-05-08T12:29:27.570548+00:00"
+}

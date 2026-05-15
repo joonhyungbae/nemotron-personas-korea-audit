@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 목재 및 종이 관련 기계 조작원, 현재 구직중",
+  "label_hash": "88d80ee25e2102ec",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:26:06.257482+00:00"
+}

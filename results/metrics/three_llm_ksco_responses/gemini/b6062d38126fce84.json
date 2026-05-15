@@ -1,0 +1,9 @@
+{
+  "label": "통신 관리자",
+  "label_hash": "b6062d38126fce84",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"통신 분야 관리 및 감독 업무\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "통신 분야 관리 및 감독 업무",
+  "fetched_at": "2026-05-08T12:25:00.157173+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "수산학 연구원",
+  "label_hash": "d493aa7cff463ffe",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"수산학 분야 연구직은 전문가 직군\"}",
+  "class": "2_전문가",
+  "reasoning": "수산학 분야 연구직은 전문가 직군",
+  "fetched_at": "2026-05-08T13:13:09.708676+00:00"
+}

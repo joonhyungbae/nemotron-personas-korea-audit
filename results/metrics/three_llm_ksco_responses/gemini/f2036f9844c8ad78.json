@@ -1,0 +1,9 @@
+{
+  "label": "육군 장교",
+  "label_hash": "f2036f9844c8ad78",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"군대 조직의 관리 및 지휘 역할\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "군대 조직의 관리 및 지휘 역할",
+  "fetched_at": "2026-05-08T13:21:58.535383+00:00"
+}

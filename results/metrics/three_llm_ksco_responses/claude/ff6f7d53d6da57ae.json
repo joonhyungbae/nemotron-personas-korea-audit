@@ -1,0 +1,9 @@
+{
+  "label": "전직 고속철 기관사, 현재 구직중",
+  "label_hash": "ff6f7d53d6da57ae",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태임\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태임",
+  "fetched_at": "2026-05-08T13:32:13.972804+00:00"
+}

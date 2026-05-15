@@ -1,0 +1,9 @@
+{
+  "label": "전직 인사 및 노무 사무원, 현재 구직중",
+  "label_hash": "ad0cda67e6adfbd7",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:21:16.823145+00:00"
+}

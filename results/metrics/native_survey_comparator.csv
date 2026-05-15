@@ -1,0 +1,15 @@
+row_type,metric,npk_holdout_value,kgss_value,gap_value,bucket,npk_holdout_actual_share,npk_holdout_pred_share,npk_pred_minus_actual_pp,kgss_actual_share,kgss_pred_share,kgss_pred_minus_actual_pp,source_survey,survey_wave,n_npk_train,n_npk_holdout,n_kgss_eval,features
+metric,top1_accuracy,0.369078,0.253830,-0.115247,,,,,,,,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+metric,weighted_log_loss,1.679569,1.948632,0.269063,,,,,,,,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+metric,distribution_total_variation,0.001474,0.158699,0.157225,,,,,,,,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+metric,distribution_kl_actual_to_pred,0.000005,0.126703,0.126698,,,,,,,,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+metric,mean_abs_bucket_error_pp,0.032754,3.526651,3.493897,,,,,,,,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,1_관리자,0.027557,0.027483,-0.007421,0.017868,0.026067,0.819897,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,2_전문가,0.222992,0.222221,-0.077101,0.183241,0.219841,3.659977,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,3_사무,0.206528,0.206011,-0.051755,0.256063,0.209141,-4.692105,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,4_서비스,0.190906,0.191639,0.073317,0.113494,0.193616,8.012193,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,5_판매,0.072479,0.072414,-0.006443,0.135171,0.072739,-6.243206,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,6_농림어업,0.003687,0.003640,-0.004673,0.047362,0.004083,-4.327870,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,7_기능원,0.076687,0.076820,0.013275,0.063483,0.073912,1.042944,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,8_장치조작,0.120001,0.120352,0.035020,0.094144,0.117493,2.334917,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education
+bucket,,,,,9_단순노무,0.079162,0.079420,0.025780,0.089174,0.083107,-0.606746,KGSS public cumulative 2003-2025,2025.000000,475226.000000,118807.000000,816.000000,sex+age_band+education

@@ -1,0 +1,9 @@
+{
+  "label": "의료장비 기술 영업원",
+  "label_hash": "70edff54ef3ca324",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"기술 영업은 판매 직무에 해당\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "기술 영업은 판매 직무에 해당",
+  "fetched_at": "2026-05-08T13:23:41.709898+00:00"
+}

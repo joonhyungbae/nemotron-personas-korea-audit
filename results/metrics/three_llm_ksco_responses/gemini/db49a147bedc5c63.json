@@ -1,0 +1,9 @@
+{
+  "label": "전직 철도 고가 전선 가설원, 현재 구직중",
+  "label_hash": "db49a147bedc5c63",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:27:14.440684+00:00"
+}

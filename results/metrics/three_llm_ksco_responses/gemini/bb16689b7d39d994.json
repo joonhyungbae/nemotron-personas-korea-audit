@@ -1,0 +1,9 @@
+{
+  "label": "전통차 조리사",
+  "label_hash": "bb16689b7d39d994",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"음식 조리 및 제공 서비스 직업\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "음식 조리 및 제공 서비스 직업",
+  "fetched_at": "2026-05-08T13:22:32.665839+00:00"
+}

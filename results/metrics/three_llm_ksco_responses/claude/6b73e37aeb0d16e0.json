@@ -1,0 +1,9 @@
+{
+  "label": "웹 기획자",
+  "label_hash": "6b73e37aeb0d16e0",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"IT/디지털 콘텐츠 기획 전문직\"}",
+  "class": "2_전문가",
+  "reasoning": "IT/디지털 콘텐츠 기획 전문직",
+  "fetched_at": "2026-05-08T13:13:54.007314+00:00"
+}

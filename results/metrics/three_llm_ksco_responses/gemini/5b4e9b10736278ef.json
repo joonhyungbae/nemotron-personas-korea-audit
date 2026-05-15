@@ -1,0 +1,9 @@
+{
+  "label": "건강식품 가공기 조작원",
+  "label_hash": "5b4e9b10736278ef",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"식품 가공 기계 조작\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "식품 가공 기계 조작",
+  "fetched_at": "2026-05-08T13:25:43.436420+00:00"
+}

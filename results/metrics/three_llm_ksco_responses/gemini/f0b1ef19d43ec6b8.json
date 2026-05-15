@@ -1,0 +1,9 @@
+{
+  "label": "의약품 영업원",
+  "label_hash": "f0b1ef19d43ec6b8",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"의약품 판매 및 영업 활동\"}\n```",
+  "class": "5_판매",
+  "reasoning": "의약품 판매 및 영업 활동",
+  "fetched_at": "2026-05-08T13:23:34.566543+00:00"
+}

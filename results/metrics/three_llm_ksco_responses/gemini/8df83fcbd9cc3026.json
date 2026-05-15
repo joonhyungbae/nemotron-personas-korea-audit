@@ -1,0 +1,9 @@
+{
+  "label": "품질 인증 심사 전문가",
+  "label_hash": "8df83fcbd9cc3026",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전문적인 심사 및 인증 업무 수행\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문적인 심사 및 인증 업무 수행",
+  "fetched_at": "2026-05-08T12:25:42.193127+00:00"
+}

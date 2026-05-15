@@ -1,0 +1,9 @@
+{
+  "label": "공군 부사관",
+  "label_hash": "ab552d28c246fb5f",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"군인 직업군 중 전문성을 요함\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "군인 직업군 중 전문성을 요함",
+  "fetched_at": "2026-05-08T13:21:52.521959+00:00"
+}

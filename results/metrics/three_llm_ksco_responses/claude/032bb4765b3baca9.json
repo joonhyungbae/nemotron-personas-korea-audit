@@ -1,0 +1,9 @@
+{
+  "label": "유치원 교사",
+  "label_hash": "032bb4765b3baca9",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"유아교육 전문 교사직\"}",
+  "class": "2_전문가",
+  "reasoning": "유아교육 전문 교사직",
+  "fetched_at": "2026-05-08T13:13:24.318949+00:00"
+}

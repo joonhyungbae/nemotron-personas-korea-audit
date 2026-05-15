@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 제조 관련 단순 종사원, 현재 구직중",
+  "label_hash": "81a954dfcae0e86f",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:27:14.429747+00:00"
+}

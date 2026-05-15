@@ -1,0 +1,9 @@
+{
+  "label": "교육 및 훈련 사무원",
+  "label_hash": "2b28e8ccc390aa71",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"교육 훈련 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "교육 훈련 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T12:25:59.475526+00:00"
+}

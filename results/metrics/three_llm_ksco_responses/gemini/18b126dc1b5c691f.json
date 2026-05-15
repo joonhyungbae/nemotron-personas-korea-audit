@@ -1,0 +1,9 @@
+{
+  "label": "판매 사무원",
+  "label_hash": "18b126dc1b5c691f",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"판매 업무가 주된 사무원\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "판매 업무가 주된 사무원",
+  "fetched_at": "2026-05-08T13:20:50.459919+00:00"
+}

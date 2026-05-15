@@ -1,0 +1,9 @@
+{
+  "label": "네트워크 시스템 개발자",
+  "label_hash": "3e814bbb79a6889f",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"IT 시스템 개발 엔지니어 직종\"}",
+  "class": "2_전문가",
+  "reasoning": "IT 시스템 개발 엔지니어 직종",
+  "fetched_at": "2026-05-08T12:18:26.565717+00:00"
+}

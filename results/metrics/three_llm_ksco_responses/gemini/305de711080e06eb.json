@@ -1,0 +1,9 @@
+{
+  "label": "토목감리 기술자",
+  "label_hash": "305de711080e06eb",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"기술 전문성을 가진 엔지니어 직무\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "기술 전문성을 가진 엔지니어 직무",
+  "fetched_at": "2026-05-08T13:24:16.500750+00:00"
+}

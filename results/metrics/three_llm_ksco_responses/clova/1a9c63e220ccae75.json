@@ -1,0 +1,9 @@
+{
+  "label": "자동차 섀시 정비원",
+  "label_hash": "1a9c63e220ccae75",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"자동차 정비 관련 기능 업무 수행\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "자동차 정비 관련 기능 업무 수행",
+  "fetched_at": "2026-05-08T13:24:13.032466+00:00"
+}

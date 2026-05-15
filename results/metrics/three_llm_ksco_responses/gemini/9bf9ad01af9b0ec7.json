@@ -1,0 +1,9 @@
+{
+  "label": "전직 품질 관리 사무원, 현재 구직중",
+  "label_hash": "9bf9ad01af9b0ec7",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중인 상태\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:20:58.582095+00:00"
+}

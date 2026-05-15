@@ -1,0 +1,9 @@
+{
+  "label": "전직 보험 사무원, 현재 구직중",
+  "label_hash": "63f9a73f8decb9c8",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:21:28.480940+00:00"
+}

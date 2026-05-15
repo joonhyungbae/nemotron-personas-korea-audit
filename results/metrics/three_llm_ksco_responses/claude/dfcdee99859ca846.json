@@ -1,0 +1,9 @@
+{
+  "label": "전직 내장 목공, 현재 구직중",
+  "label_hash": "dfcdee99859ca846",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태임\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태임",
+  "fetched_at": "2026-05-08T13:28:35.641811+00:00"
+}

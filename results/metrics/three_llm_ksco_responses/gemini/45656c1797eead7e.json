@@ -1,0 +1,9 @@
+{
+  "label": "무직",
+  "label_hash": "45656c1797eead7e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"직업 라벨이 '무직'으로 명시됨\"}\n```",
+  "class": "0_무직",
+  "reasoning": "직업 라벨이 '무직'으로 명시됨",
+  "fetched_at": "2026-05-08T12:28:33.213890+00:00"
+}

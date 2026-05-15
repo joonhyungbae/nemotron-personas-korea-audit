@@ -1,0 +1,9 @@
+{
+  "label": "광고 및 홍보 관리자",
+  "label_hash": "aae16a17f62b2c38",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"임원과 유사한 역할 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "임원과 유사한 역할 수행",
+  "fetched_at": "2026-05-08T13:18:31.866525+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "조명기사",
+  "label_hash": "a78928aca64b06d8",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"조명 설치 및 유지보수 전문 기술직\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "조명 설치 및 유지보수 전문 기술직",
+  "fetched_at": "2026-05-08T13:19:26.020872+00:00"
+}

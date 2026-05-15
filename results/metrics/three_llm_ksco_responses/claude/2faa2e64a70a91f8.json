@@ -1,0 +1,9 @@
+{
+  "label": "승차권 판매원",
+  "label_hash": "2faa2e64a70a91f8",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"승차권 판매는 판매직 업무\"}",
+  "class": "5_판매",
+  "reasoning": "승차권 판매는 판매직 업무",
+  "fetched_at": "2026-05-08T13:24:23.989919+00:00"
+}

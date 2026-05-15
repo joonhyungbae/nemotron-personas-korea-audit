@@ -1,0 +1,9 @@
+{
+  "label": "통신장비 기사",
+  "label_hash": "ac5789fd20bf88dd",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"통신 장비 설치 및 유지보수 작업 수행\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "통신 장비 설치 및 유지보수 작업 수행",
+  "fetched_at": "2026-05-08T13:20:16.811878+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 직조기 및 편직기 조작원",
+  "label_hash": "527291a24666a118",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 기계 조작원으로 보기 어려움\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 기계 조작원으로 보기 어려움",
+  "fetched_at": "2026-05-08T12:31:52.775070+00:00"
+}

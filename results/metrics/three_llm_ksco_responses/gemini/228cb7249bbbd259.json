@@ -1,0 +1,9 @@
+{
+  "label": "경영 컨설턴트",
+  "label_hash": "228cb7249bbbd259",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"경영 전략 자문 및 분석 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "경영 전략 자문 및 분석 전문가",
+  "fetched_at": "2026-05-08T12:25:21.559014+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "보안 관제원",
+  "label_hash": "84dcda358c25856a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"시설 보안 및 감시 업무 수행\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "시설 보안 및 감시 업무 수행",
+  "fetched_at": "2026-05-08T13:21:59.680627+00:00"
+}

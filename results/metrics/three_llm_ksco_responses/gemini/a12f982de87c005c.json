@@ -1,0 +1,9 @@
+{
+  "label": "인사 및 노무 사무원",
+  "label_hash": "a12f982de87c005c",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"인사 및 노무 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "인사 및 노무 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T13:20:55.482007+00:00"
+}

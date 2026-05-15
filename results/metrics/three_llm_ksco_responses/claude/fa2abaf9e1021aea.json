@@ -1,0 +1,9 @@
+{
+  "label": "법률 관리자",
+  "label_hash": "fa2abaf9e1021aea",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"법률 분야 관리직/부서장급\"}",
+  "class": "1_관리자",
+  "reasoning": "법률 분야 관리직/부서장급",
+  "fetched_at": "2026-05-08T12:17:45.824295+00:00"
+}

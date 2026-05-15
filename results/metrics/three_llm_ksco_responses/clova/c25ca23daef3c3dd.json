@@ -1,0 +1,9 @@
+{
+  "label": "도로정지기 운전원",
+  "label_hash": "c25ca23daef3c3dd",
+  "model": "clova",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"운전 관련 직종이기 때문\".}",
+  "class": "8_장치조작",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:25:52.027928+00:00"
+}

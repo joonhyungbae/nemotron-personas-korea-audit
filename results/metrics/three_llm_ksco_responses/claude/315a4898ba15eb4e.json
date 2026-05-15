@@ -1,0 +1,9 @@
+{
+  "label": "웹 운영자",
+  "label_hash": "315a4898ba15eb4e",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"웹사이트 관리·운영 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "웹사이트 관리·운영 사무직",
+  "fetched_at": "2026-05-08T12:18:29.802170+00:00"
+}

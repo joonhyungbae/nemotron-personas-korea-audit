@@ -1,0 +1,9 @@
+{
+  "label": "출납 창구 사무원",
+  "label_hash": "ad599b0c80d91bb3",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"일반적인 사무 업무를 수행하는 직업\"}\n```",
+  "class": "3_사무",
+  "reasoning": "일반적인 사무 업무를 수행하는 직업",
+  "fetched_at": "2026-05-08T13:20:43.947942+00:00"
+}

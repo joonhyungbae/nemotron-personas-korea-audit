@@ -1,0 +1,9 @@
+{
+  "label": "중식 조리사",
+  "label_hash": "a49ce43e32a4e293",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"음식 조리 및 제공 서비스 직업\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "음식 조리 및 제공 서비스 직업",
+  "fetched_at": "2026-05-08T12:26:20.063184+00:00"
+}

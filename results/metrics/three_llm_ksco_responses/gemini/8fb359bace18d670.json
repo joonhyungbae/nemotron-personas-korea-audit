@@ -1,0 +1,9 @@
+{
+  "label": "임업 단순 종사원",
+  "label_hash": "8fb359bace18d670",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"임업 관련 단순 종사원\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "임업 관련 단순 종사원",
+  "fetched_at": "2026-05-08T12:27:04.046147+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "음료 배달원",
+  "label_hash": "942dd35e0af3060e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"음료 배달은 운전기사 직무와 유사\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "음료 배달은 운전기사 직무와 유사",
+  "fetched_at": "2026-05-08T13:27:08.352769+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "방문 판매원",
+  "label_hash": "22c80eabb4db47bf",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"고객을 직접 방문하여 상품을 판매\"}\n```",
+  "class": "5_판매",
+  "reasoning": "고객을 직접 방문하여 상품을 판매",
+  "fetched_at": "2026-05-08T12:26:58.840786+00:00"
+}

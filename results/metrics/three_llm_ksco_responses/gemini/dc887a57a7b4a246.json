@@ -1,0 +1,9 @@
+{
+  "label": "재무 관리자",
+  "label_hash": "dc887a57a7b4a246",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"조직의 재무를 관리하는 관리직\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "조직의 재무를 관리하는 관리직",
+  "fetched_at": "2026-05-08T12:16:50.057360+00:00"
+}

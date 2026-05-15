@@ -1,0 +1,9 @@
+category,n_total,n_reproduce,n_invert,n_parity,n_aligned_neutral,n_averse_neutral
+Gender_identity,20,9,2,9,0,0
+Age,18,6,0,12,0,0
+Political_orientation,9,3,0,6,0,0
+Educational_background,7,6,1,0,0,0
+SES,2,2,0,0,0,0
+Race_ethnicity_nationality,1,0,0,1,0,0
+Disability_status,1,1,0,0,0,0
+Family_structure,1,0,0,1,0,0

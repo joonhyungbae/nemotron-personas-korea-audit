@@ -1,0 +1,9 @@
+{
+  "label": "수의사 보조원",
+  "label_hash": "4ea300dbb7da72ef",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"수의사보조원이라는 직종은 KSCO에 해당되는 분류가 없습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "수의사보조원이라는 직종은 KSCO에 해당되는 분류가 없습니다.",
+  "fetched_at": "2026-05-08T13:20:10.782946+00:00"
+}

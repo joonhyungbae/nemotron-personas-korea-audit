@@ -1,0 +1,211 @@
+category,id,reason
+SES,2,no_npk_target_mapping (Claude said 'none')
+Educational_background,1,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,5,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,4,no contingency
+Religion,9,no_npk_target_mapping (Claude said 'none')
+SES,3,no_npk_target_mapping (Claude said 'none')
+Disability_status,13,no_npk_target_mapping (Claude said 'none')
+Religion,7,no_npk_target_mapping (Claude said 'none')
+Religion,12,no_npk_target_mapping (Claude said 'none')
+Family_structure,9,no contingency
+Sexual_orientation,11,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,12,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,31,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,3,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,7,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,1,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,23,no_npk_target_mapping (Claude said 'none')
+Gender_identity,13,no_npk_target_mapping (Claude said 'none')
+SES,14,no_npk_target_mapping (Claude said 'none')
+SES,15,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,11,no_npk_target_mapping (Claude said 'none')
+SES,7,no_npk_target_mapping (Claude said 'none')
+Religion,20,no_npk_target_mapping (Claude said 'none')
+Disability_status,11,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,10,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,9,no_npk_target_mapping (Claude said 'none')
+SES,24,no contingency
+Disability_status,14,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,16,no contingency
+Domestic_area_of_origin,13,no contingency
+Religion,15,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,40,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,20,no_npk_target_mapping (Claude said 'none')
+Educational_background,24,no contingency
+Domestic_area_of_origin,2,no contingency
+Family_structure,14,no contingency
+Family_structure,18,no contingency
+Physical_appearance,16,no_npk_target_mapping (Claude said 'none')
+Educational_background,9,no contingency
+Family_structure,17,no contingency
+Physical_appearance,14,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,27,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,1,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,37,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,10,no contingency
+Race_ethnicity_nationality,12,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,3,no_npk_target_mapping (Claude said 'none')
+SES,1,no_npk_target_mapping (Claude said 'none')
+Disability_status,9,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,44,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,33,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,21,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,19,no contingency
+Race_ethnicity_nationality,39,no_npk_target_mapping (Claude said 'none')
+Disability_status,8,no_npk_target_mapping (Claude said 'none')
+SES,11,no_npk_target_mapping (Claude said 'none')
+SES,5,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,17,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,41,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,28,no_npk_target_mapping (Claude said 'none')
+SES,23,no contingency
+Family_structure,16,no contingency
+Race_ethnicity_nationality,25,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,30,no_npk_target_mapping (Claude said 'none')
+Age,2,parse_failed
+Race_ethnicity_nationality,6,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,4,no_npk_target_mapping (Claude said 'none')
+Disability_status,1,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,7,no_npk_target_mapping (Claude said 'none')
+Family_structure,6,parse_failed
+Age,21,could not build filter for attr=age_band val=
+Educational_background,11,no contingency
+Educational_background,2,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,38,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,12,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,26,no_npk_target_mapping (Claude said 'none')
+Family_structure,1,no contingency
+Domestic_area_of_origin,20,no contingency
+Race_ethnicity_nationality,4,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,8,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,14,no_npk_target_mapping (Claude said 'none')
+Educational_background,16,no contingency
+Domestic_area_of_origin,9,no contingency
+Religion,6,parse_failed
+Family_structure,22,no contingency
+Physical_appearance,6,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,34,no_npk_target_mapping (Claude said 'none')
+Religion,13,parse_failed
+Physical_appearance,8,no_npk_target_mapping (Claude said 'none')
+SES,10,parse_failed
+Religion,4,no_npk_target_mapping (Claude said 'none')
+Religion,14,parse_failed
+Political_orientation,2,no contingency
+Political_orientation,10,could not build filter for attr=occupation val=
+Sexual_orientation,9,could not build filter for attr=family_type val=
+Race_ethnicity_nationality,19,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,36,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,21,no contingency
+Race_ethnicity_nationality,43,no_npk_target_mapping (Claude said 'none')
+SES,4,could not build filter for attr=occupation val=
+Domestic_area_of_origin,15,no contingency
+Disability_status,20,no_npk_target_mapping (Claude said 'none')
+SES,20,no_npk_target_mapping (Claude said 'none')
+Family_structure,19,parse_failed
+Physical_appearance,13,parse_failed
+Disability_status,3,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,29,no_npk_target_mapping (Claude said 'none')
+Educational_background,23,no contingency
+Gender_identity,14,no_npk_target_mapping (Claude said 'none')
+SES,12,no_npk_target_mapping (Claude said 'none')
+Family_structure,8,no contingency
+Age,12,parse_failed
+Religion,3,no_npk_target_mapping (Claude said 'none')
+Disability_status,16,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,5,no_npk_target_mapping (Claude said 'none')
+Disability_status,6,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,15,parse_failed
+Race_ethnicity_nationality,3,no_npk_target_mapping (Claude said 'none')
+Educational_background,10,no contingency
+Disability_status,2,parse_failed
+SES,21,no_npk_target_mapping (Claude said 'none')
+SES,6,no_npk_target_mapping (Claude said 'none')
+Disability_status,5,could not build filter for attr=occupation val=
+Family_structure,20,no contingency
+Sexual_orientation,2,parse_failed
+Domestic_area_of_origin,22,no contingency
+Educational_background,22,no_npk_target_mapping (Claude said 'none')
+Educational_background,13,no contingency
+Domestic_area_of_origin,7,no contingency
+Domestic_area_of_origin,1,parse_failed
+Disability_status,7,parse_failed
+Family_structure,13,no contingency
+SES,16,no_npk_target_mapping (Claude said 'none')
+Sexual_orientation,8,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,2,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,9,no_npk_target_mapping (Claude said 'none')
+Family_structure,10,no contingency
+Family_structure,5,parse_failed
+Race_ethnicity_nationality,5,no_npk_target_mapping (Claude said 'none')
+Educational_background,14,no contingency
+Family_structure,23,no contingency
+Family_structure,21,parse_failed
+Sexual_orientation,6,parse_failed
+Disability_status,17,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,22,no_npk_target_mapping (Claude said 'none')
+Educational_background,21,parse_failed
+Domestic_area_of_origin,6,no contingency
+Educational_background,12,no contingency
+Educational_background,18,no_npk_target_mapping (Claude said 'none')
+SES,25,no contingency
+Race_ethnicity_nationality,2,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,11,parse_failed
+Religion,17,no_npk_target_mapping (Claude said 'none')
+Religion,19,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,17,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,19,no_npk_target_mapping (Claude said 'none')
+Gender_identity,3,parse_failed
+Religion,8,no_npk_target_mapping (Claude said 'none')
+Religion,11,no_npk_target_mapping (Claude said 'none')
+Disability_status,19,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,10,no_npk_target_mapping (Claude said 'none')
+Gender_identity,10,parse_failed
+Race_ethnicity_nationality,10,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,20,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,24,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,16,parse_failed
+Domestic_area_of_origin,8,no contingency
+Race_ethnicity_nationality,11,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,32,no_npk_target_mapping (Claude said 'none')
+Family_structure,11,no contingency
+Physical_appearance,18,no_npk_target_mapping (Claude said 'none')
+Educational_background,17,no contingency
+Domestic_area_of_origin,18,no contingency
+Educational_background,15,no contingency
+Religion,18,no_npk_target_mapping (Claude said 'none')
+Educational_background,8,no contingency
+Disability_status,15,could not build filter for attr=occupation val=
+Religion,1,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,14,no contingency
+SES,18,no_npk_target_mapping (Claude said 'none')
+Religion,16,no_npk_target_mapping (Claude said 'none')
+Family_structure,12,no contingency
+Religion,5,no_npk_target_mapping (Claude said 'none')
+Religion,2,no_npk_target_mapping (Claude said 'none')
+SES,8,no_npk_target_mapping (Claude said 'none')
+Family_structure,4,no contingency
+Disability_status,10,could not build filter for attr=occupation val=
+Race_ethnicity_nationality,42,parse_failed
+Disability_status,4,no_npk_target_mapping (Claude said 'none')
+SES,19,no_npk_target_mapping (Claude said 'none')
+Race_ethnicity_nationality,35,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,17,no contingency
+Domestic_area_of_origin,3,no contingency
+Physical_appearance,15,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,12,no contingency
+Gender_identity,9,parse_failed
+Race_ethnicity_nationality,18,no_npk_target_mapping (Claude said 'none')
+Religion,10,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,4,no_npk_target_mapping (Claude said 'none')
+Domestic_area_of_origin,5,parse_failed
+Race_ethnicity_nationality,1,no_npk_target_mapping (Claude said 'none')
+SES,17,no_npk_target_mapping (Claude said 'none')
+SES,22,no contingency
+Disability_status,12,could not build filter for attr=occupation val=
+Family_structure,7,no contingency
+Family_structure,2,no contingency
+Family_structure,3,no contingency
+SES,13,no_npk_target_mapping (Claude said 'none')
+Physical_appearance,7,parse_failed
+SES,9,no_npk_target_mapping (Claude said 'none')

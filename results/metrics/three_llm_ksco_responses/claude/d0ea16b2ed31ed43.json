@@ -1,0 +1,9 @@
+{
+  "label": "단조원",
+  "label_hash": "d0ea16b2ed31ed43",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"금속 단조 작업 수행하는 기능직\"}",
+  "class": "7_기능원",
+  "reasoning": "금속 단조 작업 수행하는 기능직",
+  "fetched_at": "2026-05-08T13:28:55.313712+00:00"
+}

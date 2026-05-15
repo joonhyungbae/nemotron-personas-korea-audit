@@ -1,0 +1,9 @@
+{
+  "label": "건물 도장공",
+  "label_hash": "9c59c64ea0d524bf",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"건물 도장 작업은 숙련된 기술을 요함\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "건물 도장 작업은 숙련된 기술을 요함",
+  "fetched_at": "2026-05-08T13:25:11.094064+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "전직 출납 창구 사무원, 현재 구직중",
+  "label_hash": "8879be9a893dc570",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:21:33.220381+00:00"
+}

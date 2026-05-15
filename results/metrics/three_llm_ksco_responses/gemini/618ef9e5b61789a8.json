@@ -1,0 +1,9 @@
+{
+  "label": "식품공학 시험원",
+  "label_hash": "618ef9e5b61789a8",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"식품공학 분야의 전문 지식 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "식품공학 분야의 전문 지식 활용",
+  "fetched_at": "2026-05-08T13:20:04.551541+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 산업 안전 및 위험 관리원",
+  "label_hash": "455d53fe8b32626b",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"산업안전과 관련된 직종은 KSCO에 포함되지 않습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "산업안전과 관련된 직종은 KSCO에 포함되지 않습니다.",
+  "fetched_at": "2026-05-08T13:26:55.114225+00:00"
+}

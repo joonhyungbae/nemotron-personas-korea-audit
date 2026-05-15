@@ -1,0 +1,9 @@
+{
+  "label": "미용사",
+  "label_hash": "ded671e61e592fa9",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"미용사는 서비스 직종에 해당합니다.\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "미용사는 서비스 직종에 해당합니다.",
+  "fetched_at": "2026-05-08T13:22:16.337825+00:00"
+}

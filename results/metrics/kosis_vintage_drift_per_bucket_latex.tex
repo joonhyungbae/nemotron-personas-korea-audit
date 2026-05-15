@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrl@{}}
+\toprule
+KSCO & $w_N$ & $\Delta_{23}$ & $\Delta_{24}$ & $\Delta_{25}$ & $q_{23}$ & $q_{24}$ & $q_{25}$ & drift/flag \\
+\midrule
+1\_관리자 & 0.395 & +22.4 & +21.0 & +20.7 & 2.31 & 2.14 & 2.10 & 1.7/stable \\
+2\_전문가 & 0.490 & +0.7 & +1.2 & +0.7 & 1.01 & 1.03 & 1.01 & 0.6/stable \\
+3\_사무 & 0.409 & -11.2 & -11.3 & -11.9 & 0.78 & 0.78 & 0.77 & 0.7/stable \\
+4\_서비스 & 0.590 & -7.2 & -9.3 & -10.1 & 0.89 & 0.86 & 0.85 & 2.9/stable \\
+5\_판매 & 0.496 & -4.6 & -4.3 & -2.9 & 0.92 & 0.92 & 0.95 & 1.7/stable \\
+6\_농림어업 & 0.448 & +5.5 & +4.8 & +7.0 & 1.14 & 1.12 & 1.18 & 2.2/stable \\
+7\_기능원 & 0.249 & +13.3 & +13.7 & +13.8 & 2.15 & 2.22 & 2.24 & 0.5/stable \\
+8\_장치조작 & 0.293 & +17.4 & +18.6 & +19.6 & 2.46 & 2.75 & 3.03 & 2.2/stable \\
+9\_단순노무 & 0.427 & -6.7 & -8.5 & -8.7 & 0.87 & 0.83 & 0.83 & 2.0/stable \\
+\botrule
+\end{tabular}
+\caption{KOSIS DT\_1ES3B32J vintage drift for the sex$\times$KSCO reference-ratio diagnostic. $\Delta_{yy}$ is $100(w_{\mathrm{NPK}}-w_{\mathrm{KOSIS},yy})$ in percentage points for 2023H2/2024H2/2025H2; $q_{yy}=w_{\mathrm{NPK}}/w_{\mathrm{KOSIS},yy}$. The final column gives max drift from the 2025H2 $\Delta$ and whether the $q\in[0.8,1.25]$ in/out flag changes across vintages. Buckets 1\_관리자, 2\_전문가, 6\_농림어업, and 7\_기능원 are vintage-stable within within-sample noise by the bootstrap-band-width criterion; the remaining buckets have larger reference drift but no flag change.}
+\label{tab:kosis_vintage_drift}
+\end{table}

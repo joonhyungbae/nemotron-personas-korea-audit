@@ -1,0 +1,9 @@
+{
+  "label": "전직 주차 안내원, 현재 구직중",
+  "label_hash": "dd7a3a8060f5d3ee",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:18:36.350902+00:00"
+}

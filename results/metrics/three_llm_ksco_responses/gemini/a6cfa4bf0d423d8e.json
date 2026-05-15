@@ -1,0 +1,9 @@
+{
+  "label": "그 외 조경 관련 기술자",
+  "label_hash": "a6cfa4bf0d423d8e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"조경 관련 기술자는 기능원에 해당\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "조경 관련 기술자는 기능원에 해당",
+  "fetched_at": "2026-05-08T13:27:42.483747+00:00"
+}

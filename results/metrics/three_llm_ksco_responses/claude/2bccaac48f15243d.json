@@ -1,0 +1,9 @@
+{
+  "label": "머시닝센터 조작원",
+  "label_hash": "2bccaac48f15243d",
+  "model": "claude",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"CNC 기계 조작하는 장치조작원\"}",
+  "class": "8_장치조작",
+  "reasoning": "CNC 기계 조작하는 장치조작원",
+  "fetched_at": "2026-05-08T12:23:19.295004+00:00"
+}

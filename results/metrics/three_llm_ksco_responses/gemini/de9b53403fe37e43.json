@@ -1,0 +1,9 @@
+{
+  "label": "여행 사무원",
+  "label_hash": "de9b53403fe37e43",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"여행 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "여행 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T13:20:40.488512+00:00"
+}

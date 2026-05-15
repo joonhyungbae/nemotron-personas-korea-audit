@@ -1,0 +1,9 @@
+{
+  "label": "채소작물 재배원",
+  "label_hash": "6fcaeac5744b0fff",
+  "model": "clova",
+  "raw": "{\"class\": \"6_농림어업\", \"reasoning\": \"채소 작물을 재배하는 사람.\"}",
+  "class": "6_농림어업",
+  "reasoning": "채소 작물을 재배하는 사람.",
+  "fetched_at": "2026-05-08T13:23:48.801221+00:00"
+}

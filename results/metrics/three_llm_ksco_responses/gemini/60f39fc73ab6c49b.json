@@ -1,0 +1,9 @@
+{
+  "label": "전직 토목 관련 관리자, 현재 구직중",
+  "label_hash": "60f39fc73ab6c49b",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중이므로 무직에 해당\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중이므로 무직에 해당",
+  "fetched_at": "2026-05-08T13:24:41.744607+00:00"
+}

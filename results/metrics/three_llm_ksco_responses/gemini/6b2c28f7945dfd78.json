@@ -1,0 +1,9 @@
+{
+  "label": "수동 포장원",
+  "label_hash": "6b2c28f7945dfd78",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"9_단순노무\",\n  \"reasoning\": \"단순 반복적인 포장 업무 수행\"\n}\n```",
+  "class": "9_단순노무",
+  "reasoning": "단순 반복적인 포장 업무 수행",
+  "fetched_at": "2026-05-08T12:28:19.348345+00:00"
+}

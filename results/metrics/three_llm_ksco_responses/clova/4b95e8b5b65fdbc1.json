@@ -1,0 +1,9 @@
+{
+  "label": "경리 사무원",
+  "label_hash": "4b95e8b5b65fdbc1",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"일반적인 경리는 사무 업무를 담당합니다.\"}\n```",
+  "class": "3_사무",
+  "reasoning": "일반적인 경리는 사무 업무를 담당합니다.",
+  "fetched_at": "2026-05-08T12:29:24.233629+00:00"
+}

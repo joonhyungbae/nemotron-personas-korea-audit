@@ -1,0 +1,9 @@
+{
+  "label": "여행 관련 관리자",
+  "label_hash": "fcd904864eac0986",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"여행 분야 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "여행 분야 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:50.205579+00:00"
+}

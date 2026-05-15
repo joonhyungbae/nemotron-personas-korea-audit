@@ -1,0 +1,9 @@
+{
+  "label": "덤프트럭 운전원",
+  "label_hash": "dc3ad592b4d554e6",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"덤프트럭 운전은 장치 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "덤프트럭 운전은 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:25:45.769142+00:00"
+}

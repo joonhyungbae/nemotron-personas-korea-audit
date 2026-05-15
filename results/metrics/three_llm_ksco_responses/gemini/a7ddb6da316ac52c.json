@@ -1,0 +1,9 @@
+{
+  "label": "마케팅 관리자",
+  "label_hash": "a7ddb6da316ac52c",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"마케팅 부서의 관리자 직무\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "마케팅 부서의 관리자 직무",
+  "fetched_at": "2026-05-08T12:25:04.417242+00:00"
+}

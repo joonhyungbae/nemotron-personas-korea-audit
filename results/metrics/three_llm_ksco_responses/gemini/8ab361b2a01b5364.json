@@ -1,0 +1,9 @@
+{
+  "label": "전자 부품 제조 기계 조작원",
+  "label_hash": "8ab361b2a01b5364",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"기계 조작 및 제조 공정 담당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 조작 및 제조 공정 담당",
+  "fetched_at": "2026-05-08T12:28:06.844109+00:00"
+}

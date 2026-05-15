@@ -1,0 +1,9 @@
+{
+  "label": "그 외 패턴사",
+  "label_hash": "47c3cf6cdf2a5492",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"의류 제작 기술을 가진 기능직\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "의류 제작 기술을 가진 기능직",
+  "fetched_at": "2026-05-08T13:28:10.394912+00:00"
+}

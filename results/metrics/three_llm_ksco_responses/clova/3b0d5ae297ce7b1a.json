@@ -1,0 +1,9 @@
+{
+  "label": "건물 경비원",
+  "label_hash": "3b0d5ae297ce7b1a",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"경비원은 서비스 직종에 해당합니다.\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "경비원은 서비스 직종에 해당합니다.",
+  "fetched_at": "2026-05-08T12:29:46.361940+00:00"
+}

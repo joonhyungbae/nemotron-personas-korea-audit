@@ -1,0 +1,9 @@
+{
+  "label": "생명 및 자연과학 연구 관리자",
+  "label_hash": "ef8bb321f72c9af4",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"연구 분야 관리 업무 수행\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "연구 분야 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:53.149549+00:00"
+}

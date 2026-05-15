@@ -1,0 +1,28 @@
+C1_OBJ_NM,DT,C1,PRD_SE,UNIT_NM_ENG,ITM_ID,TBL_ID,ITM_NM,TBL_NM,PRD_DE,LST_CHN_DE,C1_NM_ENG,C1_NM,UNIT_NM,ITM_NM_ENG,ORG_ID,C1_OBJ_NM_ENG
+직업별,392.9,1,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Managers,관리자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,319,1,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Managers,관리자,천명,Gender(Male),101,By occupation
+직업별,73.9,1,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Managers,관리자,천명,Gender(Female),101,By occupation
+직업별,6707.6,2,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Professionals and Related Workers,전문가 및 관련 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,3465.8,2,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Professionals and Related Workers,전문가 및 관련 종사자,천명,Gender(Male),101,By occupation
+직업별,3241.9,2,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Professionals and Related Workers,전문가 및 관련 종사자,천명,Gender(Female),101,By occupation
+직업별,5229.1,3,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Clerks,사무 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,2467.1,3,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Clerks,사무 종사자,천명,Gender(Male),101,By occupation
+직업별,2762,3,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Clerks,사무 종사자,천명,Gender(Female),101,By occupation
+직업별,3672.5,4,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Service Workers,서비스 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,1133.2,4,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Service Workers,서비스 종사자,천명,Gender(Male),101,By occupation
+직업별,2539.3,4,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Service Workers,서비스 종사자,천명,Gender(Female),101,By occupation
+직업별,2488.9,5,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Sales Workers,판매 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,1181.8,5,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Sales Workers,판매 종사자,천명,Gender(Male),101,By occupation
+직업별,1307,5,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Sales Workers,판매 종사자,천명,Gender(Female),101,By occupation
+직업별,1436.1,6,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Skilled Agricultural Forestry and Fishery Workers,농림어업 숙련 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,892.3,6,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Skilled Agricultural Forestry and Fishery Workers,농림어업 숙련 종사자,천명,Gender(Male),101,By occupation
+직업별,543.8,6,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Skilled Agricultural Forestry and Fishery Workers,농림어업 숙련 종사자,천명,Gender(Female),101,By occupation
+직업별,2238.3,7,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Craft and Related Trades Workers,기능원 및 관련 기능 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,1990,7,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Craft and Related Trades Workers,기능원 및 관련 기능 종사자,천명,Gender(Male),101,By occupation
+직업별,248.3,7,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Craft and Related Trades Workers,기능원 및 관련 기능 종사자,천명,Gender(Female),101,By occupation
+직업별,2912.7,8,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Equipment Machine Operating and Assembling Workers,장치‧기계 조작 및 조립 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,2630.9,8,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Equipment Machine Operating and Assembling Workers,장치‧기계 조작 및 조립 종사자,천명,Gender(Male),101,By occupation
+직업별,281.8,8,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Equipment Machine Operating and Assembling Workers,장치‧기계 조작 및 조립 종사자,천명,Gender(Female),101,By occupation
+직업별,3962,9,S,1000 person,T00,DT_1ES3B32J,취업자,전국 직업/성별 취업자(소분류),202502,2026-04-14,Elementary Workers,단순 노무 종사자,천명,Employed persons (In thousand persons),101,By occupation
+직업별,1924.6,9,S,1000 person,T10,DT_1ES3B32J,성별(남자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Elementary Workers,단순 노무 종사자,천명,Gender(Male),101,By occupation
+직업별,2037.3,9,S,1000 person,T11,DT_1ES3B32J,성별(여자),전국 직업/성별 취업자(소분류),202502,2026-04-14,Elementary Workers,단순 노무 종사자,천명,Gender(Female),101,By occupation

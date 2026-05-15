@@ -1,0 +1,9 @@
+{
+  "label": "전직 도로운송 사무원, 현재 구직중",
+  "label_hash": "eb8cd8604cf6c0c1",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:17:56.307774+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "건축 관련 관리자",
+  "label_hash": "61e1d0bf665f9f2b",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"건축 분야의 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "건축 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T12:24:56.554048+00:00"
+}

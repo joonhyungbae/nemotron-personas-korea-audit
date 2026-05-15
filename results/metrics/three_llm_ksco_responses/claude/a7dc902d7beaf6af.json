@@ -1,0 +1,9 @@
+{
+  "label": "그 외 미용 관련 서비스 종사원",
+  "label_hash": "a7dc902d7beaf6af",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"미용 서비스직은 서비스 종사자 분류\"}",
+  "class": "4_서비스",
+  "reasoning": "미용 서비스직은 서비스 종사자 분류",
+  "fetched_at": "2026-05-08T13:20:04.211842+00:00"
+}

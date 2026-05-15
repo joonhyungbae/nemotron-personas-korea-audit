@@ -1,0 +1,9 @@
+{
+  "label": "상품 기획자",
+  "label_hash": "202cdd313fe9aef5",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"상품 기획 및 개발 전문 지식 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "상품 기획 및 개발 전문 지식 활용",
+  "fetched_at": "2026-05-08T12:25:48.899867+00:00"
+}

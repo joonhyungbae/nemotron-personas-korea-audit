@@ -1,0 +1,9 @@
+{
+  "label": "일반 경찰관 및 수사관",
+  "label_hash": "97eee1c510838cf4",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"법률 및 사회 서비스 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "법률 및 사회 서비스 전문가",
+  "fetched_at": "2026-05-08T12:26:32.875094+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 피부 및 체형 관리 종사원",
+  "label_hash": "1f468dd5fdce0102",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"피부 및 체형 관리 서비스 제공\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "피부 및 체형 관리 서비스 제공",
+  "fetched_at": "2026-05-08T13:27:39.188404+00:00"
+}

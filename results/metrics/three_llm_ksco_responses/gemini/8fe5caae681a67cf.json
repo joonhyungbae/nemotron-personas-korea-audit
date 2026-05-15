@@ -1,0 +1,9 @@
+{
+  "label": "선박 객실 승무원",
+  "label_hash": "8fe5caae681a67cf",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"승객 서비스 제공 및 안전 관리\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "승객 서비스 제공 및 안전 관리",
+  "fetched_at": "2026-05-08T13:23:09.739702+00:00"
+}

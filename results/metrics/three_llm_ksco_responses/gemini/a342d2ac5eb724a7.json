@@ -1,0 +1,9 @@
+{
+  "label": "위성방송 안테나 설치 및 수리원",
+  "label_hash": "a342d2ac5eb724a7",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"안테나 설치 및 수리 전문 기술\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "안테나 설치 및 수리 전문 기술",
+  "fetched_at": "2026-05-08T13:24:47.724505+00:00"
+}

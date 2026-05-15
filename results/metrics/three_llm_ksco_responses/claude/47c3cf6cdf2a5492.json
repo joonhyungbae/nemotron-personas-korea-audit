@@ -1,0 +1,9 @@
+{
+  "label": "그 외 패턴사",
+  "label_hash": "47c3cf6cdf2a5492",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"패턴사는 의류 제작 기능직\"}",
+  "class": "7_기능원",
+  "reasoning": "패턴사는 의류 제작 기능직",
+  "fetched_at": "2026-05-08T13:34:24.652373+00:00"
+}

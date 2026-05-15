@@ -1,0 +1,9 @@
+{
+  "label": "그 외 택배원",
+  "label_hash": "723df61bb530ea59",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"택배원은 운전 및 운송 장치 조작\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "택배원은 운전 및 운송 장치 조작",
+  "fetched_at": "2026-05-08T12:28:25.530836+00:00"
+}

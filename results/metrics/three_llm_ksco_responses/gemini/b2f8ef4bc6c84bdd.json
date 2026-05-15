@@ -1,0 +1,9 @@
+{
+  "label": "행사 및 홍보 도우미",
+  "label_hash": "b2f8ef4bc6c84bdd",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"행사 지원 및 홍보 서비스 제공\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "행사 지원 및 홍보 서비스 제공",
+  "fetched_at": "2026-05-08T13:27:25.334653+00:00"
+}

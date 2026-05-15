@@ -1,0 +1,9 @@
+{
+  "label": "국수 및 면류 제품 기계 조작원",
+  "label_hash": "b56ff6946fdad668",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"기계 조작을 통해 제품을 생산함\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 조작을 통해 제품을 생산함",
+  "fetched_at": "2026-05-08T13:26:12.435000+00:00"
+}

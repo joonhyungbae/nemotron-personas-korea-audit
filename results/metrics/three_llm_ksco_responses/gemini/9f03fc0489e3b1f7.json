@@ -1,0 +1,9 @@
+{
+  "label": "제직기 조작원",
+  "label_hash": "9f03fc0489e3b1f7",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"제직기 조작은 기계 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "제직기 조작은 기계 조작에 해당",
+  "fetched_at": "2026-05-08T13:26:37.426640+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "시장 및 여론 조사 관리자",
+  "label_hash": "4bce4d2bd4c30e73",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"조사 업무를 관리하는 관리자 직무\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "조사 업무를 관리하는 관리자 직무",
+  "fetched_at": "2026-05-08T12:25:03.279537+00:00"
+}

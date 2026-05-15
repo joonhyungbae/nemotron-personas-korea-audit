@@ -1,0 +1,9 @@
+{
+  "label": "상품 기획자",
+  "label_hash": "202cdd313fe9aef5",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"상품기획은 사무직 기획업무에 해당\"}",
+  "class": "3_사무",
+  "reasoning": "상품기획은 사무직 기획업무에 해당",
+  "fetched_at": "2026-05-08T12:18:34.424401+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "상담 전문가",
+  "label_hash": "834d687f27187df8",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"전문적인 상담 업무 수행\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문적인 상담 업무 수행",
+  "fetched_at": "2026-05-08T12:25:49.654505+00:00"
+}

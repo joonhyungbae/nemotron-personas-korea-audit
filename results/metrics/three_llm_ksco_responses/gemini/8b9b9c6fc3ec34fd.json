@@ -1,0 +1,9 @@
+{
+  "label": "과수작물 재배원",
+  "label_hash": "8b9b9c6fc3ec34fd",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"과수작물 재배는 농림어업 활동에 해당\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "과수작물 재배는 농림어업 활동에 해당",
+  "fetched_at": "2026-05-08T12:27:08.098330+00:00"
+}

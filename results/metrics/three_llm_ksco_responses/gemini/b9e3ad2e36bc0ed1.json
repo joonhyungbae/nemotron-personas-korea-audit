@@ -1,0 +1,9 @@
+{
+  "label": "산업 특화 소프트웨어 프로그래머",
+  "label_hash": "b9e3ad2e36bc0ed1",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"소프트웨어 개발은 전문 지식 필요\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "소프트웨어 개발은 전문 지식 필요",
+  "fetched_at": "2026-05-08T13:20:12.852636+00:00"
+}

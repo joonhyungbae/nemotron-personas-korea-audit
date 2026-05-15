@@ -1,0 +1,9 @@
+{
+  "label": "무직",
+  "label_hash": "45656c1797eead7e",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"무직은 직업이 없는 상태를 명시\"}",
+  "class": "0_무직",
+  "reasoning": "무직은 직업이 없는 상태를 명시",
+  "fetched_at": "2026-05-08T12:24:47.929946+00:00"
+}

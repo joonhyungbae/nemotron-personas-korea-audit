@@ -1,0 +1,9 @@
+{
+  "label": "수산물가공 및 염장원",
+  "label_hash": "b956016cae1dfe3a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"수산물 가공 기계 조작\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "수산물 가공 기계 조작",
+  "fetched_at": "2026-05-08T12:27:04.891302+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 산업 전기 설치원",
+  "label_hash": "ff9ffb7f697fca5e",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"전기 설치원은 전기공 계열 기능직\"}",
+  "class": "7_기능원",
+  "reasoning": "전기 설치원은 전기공 계열 기능직",
+  "fetched_at": "2026-05-08T13:33:55.400610+00:00"
+}

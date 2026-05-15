@@ -1,0 +1,9 @@
+{
+  "label": "열차 객실 승무원",
+  "label_hash": "fc82eef27bbfa2ca",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"승객 안내·서비스 제공 직종\"}",
+  "class": "4_서비스",
+  "reasoning": "승객 안내·서비스 제공 직종",
+  "fetched_at": "2026-05-08T13:18:52.744734+00:00"
+}

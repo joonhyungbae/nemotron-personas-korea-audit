@@ -1,0 +1,9 @@
+{
+  "label": "중형 화물차 운전원",
+  "label_hash": "dbf40afcb473a0d2",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"화물차를 운전하는 직종이기 때문\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "화물차를 운전하는 직종이기 때문",
+  "fetched_at": "2026-05-08T12:31:13.423404+00:00"
+}

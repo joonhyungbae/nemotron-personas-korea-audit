@@ -1,0 +1,9 @@
+{
+  "label": "축산 및 수의학 연구원",
+  "label_hash": "a20f2e26f1d915fd",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"수의학 분야 연구 활동 수행\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "수의학 분야 연구 활동 수행",
+  "fetched_at": "2026-05-08T13:19:18.330021+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "일반 비서",
+  "label_hash": "d1f6924cf322c4b1",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"비서는 사무지원 직종에 해당\"}",
+  "class": "3_사무",
+  "reasoning": "비서는 사무지원 직종에 해당",
+  "fetched_at": "2026-05-08T12:18:51.624459+00:00"
+}

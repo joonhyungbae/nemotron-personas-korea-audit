@@ -1,0 +1,9 @@
+{
+  "label": "그 외 오락시설 서비스원",
+  "label_hash": "c9a3c7b8d1d06f6d",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"오락시설 서비스는 서비스직에 해당\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "오락시설 서비스는 서비스직에 해당",
+  "fetched_at": "2026-05-08T13:28:15.525126+00:00"
+}

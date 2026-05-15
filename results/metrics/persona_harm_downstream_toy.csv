@@ -1,0 +1,6 @@
+attitude_variable,demographic_slice,npk_estimate,kosis_marginal_only_estimate,kgss_observed,bias_pp_npk_vs_kgss
+KGSS 2025 congovt: trusts central government ministries,overall employed adults,0.516768,0.505186,0.498822,1.794600
+KGSS 2025 congovt: trusts central government ministries,cell contribution: 남자 x 4_서비스,0.050044,0.044609,0.019376,3.066840
+KGSS 2025 congovt: trusts central government ministries,cell contribution: 여자 x 5_판매,0.018422,0.019701,0.046854,-2.843146
+KGSS 2025 congovt: trusts central government ministries,cell contribution: 여자 x 4_서비스,0.067463,0.033977,0.050625,1.683813
+KGSS 2025 congovt: trusts central government ministries,cell contribution: 남자 x 3_사무,0.063195,0.051360,0.078763,-1.556830

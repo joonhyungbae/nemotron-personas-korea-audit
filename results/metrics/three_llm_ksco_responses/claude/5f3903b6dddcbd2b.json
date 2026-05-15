@@ -1,0 +1,9 @@
+{
+  "label": "전직 인쇄 필름 출력원, 현재 구직중",
+  "label_hash": "5f3903b6dddcbd2b",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:27:32.295542+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "건물 청소원",
+  "label_hash": "a10bfafc50ea6010",
+  "model": "claude",
+  "raw": "{\"class\": \"9_단순노무\", \"reasoning\": \"청소원은 단순노무직 대표 직종\"}",
+  "class": "9_단순노무",
+  "reasoning": "청소원은 단순노무직 대표 직종",
+  "fetched_at": "2026-05-08T12:19:41.177579+00:00"
+}

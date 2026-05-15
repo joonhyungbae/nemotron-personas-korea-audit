@@ -1,0 +1,9 @@
+{
+  "label": "레크리에이션 전문가",
+  "label_hash": "ecbaec29e8af8e76",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전문적인 지식과 기술을 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문적인 지식과 기술을 활용",
+  "fetched_at": "2026-05-08T13:19:41.130847+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "위험 관리원",
+  "label_hash": "64a13ed229b4bf30",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"위험 분석 및 관리 전문 지식 필요\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "위험 분석 및 관리 전문 지식 필요",
+  "fetched_at": "2026-05-08T13:20:39.460469+00:00"
+}

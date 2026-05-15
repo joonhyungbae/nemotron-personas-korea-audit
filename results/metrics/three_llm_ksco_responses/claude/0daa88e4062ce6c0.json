@@ -1,0 +1,9 @@
+{
+  "label": "일반 간호사",
+  "label_hash": "0daa88e4062ce6c0",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"간호사는 의료 전문직 종사자\"}",
+  "class": "2_전문가",
+  "reasoning": "간호사는 의료 전문직 종사자",
+  "fetched_at": "2026-05-08T12:18:11.659411+00:00"
+}

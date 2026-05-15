@@ -1,0 +1,9 @@
+{
+  "label": "검표원",
+  "label_hash": "d94fa048a5e5526a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"9_단순노무\",\n  \"reasoning\": \"표 검사 및 확인 업무는 단순 노무에 해당\"\n}\n```",
+  "class": "9_단순노무",
+  "reasoning": "표 검사 및 확인 업무는 단순 노무에 해당",
+  "fetched_at": "2026-05-08T12:28:10.908843+00:00"
+}

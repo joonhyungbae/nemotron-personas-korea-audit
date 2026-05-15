@@ -1,0 +1,9 @@
+{
+  "label": "수산학 연구원",
+  "label_hash": "d493aa7cff463ffe",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"수산학 분야의 연구 활동을 수행함\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "수산학 분야의 연구 활동을 수행함",
+  "fetched_at": "2026-05-08T13:19:46.608037+00:00"
+}

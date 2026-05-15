@@ -1,0 +1,9 @@
+{
+  "label": "사회 교사",
+  "label_hash": "d33c71367b9ca942",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"학교에서 학생을 가르치는 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "학교에서 학생을 가르치는 전문가",
+  "fetched_at": "2026-05-08T12:25:45.600817+00:00"
+}

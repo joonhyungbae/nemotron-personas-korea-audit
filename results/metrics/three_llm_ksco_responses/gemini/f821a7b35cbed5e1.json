@@ -1,0 +1,9 @@
+{
+  "label": "그 외 금융 사무원",
+  "label_hash": "f821a7b35cbed5e1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"금융 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "금융 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T12:26:06.657582+00:00"
+}

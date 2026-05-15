@@ -1,0 +1,9 @@
+axis,observed_R_V,flag_at_050,flag_at_055,flag_at_060,flag_at_065,flag_at_070,flag_at_075,flag_at_080
+sex×KSCO (production rule),0.578061,PASS,PASS,FLAG,FLAG,FLAG,FLAG,FLAG
+sex×KSCO (reviewed-label only),0.725,PASS,PASS,PASS,PASS,PASS,FLAG,FLAG
+sex×KSCO (reviewed+rule fallback),0.713,PASS,PASS,PASS,PASS,PASS,FLAG,FLAG
+sex×age×LFP,1.086957,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+sex×age×military (rule-implied),0.357494,FLAG,FLAG,FLAG,FLAG,FLAG,FLAG,FLAG
+birth-year×name cohort (rule-implied),1.124863,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+major×occupation (KEIS GOMS),0.340127,FLAG,FLAG,FLAG,FLAG,FLAG,FLAG,FLAG
+sex×marital status (KOSIS marriage),1.14592,PASS,PASS,PASS,PASS,PASS,PASS,PASS

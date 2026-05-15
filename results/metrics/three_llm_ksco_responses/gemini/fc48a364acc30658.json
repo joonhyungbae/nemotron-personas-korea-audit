@@ -1,0 +1,9 @@
+{
+  "label": "실업 교사",
+  "label_hash": "fc48a364acc30658",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"실업 상태이므로 무직으로 분류\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "실업 상태이므로 무직으로 분류",
+  "fetched_at": "2026-05-08T12:25:16.866189+00:00"
+}

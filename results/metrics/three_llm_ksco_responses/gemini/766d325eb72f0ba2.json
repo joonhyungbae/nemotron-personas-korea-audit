@@ -1,0 +1,9 @@
+{
+  "label": "전자 제품 기계 설치 및 정비원",
+  "label_hash": "766d325eb72f0ba2",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"기계 설치 및 정비는 기능원 직무\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "기계 설치 및 정비는 기능원 직무",
+  "fetched_at": "2026-05-08T13:24:17.733381+00:00"
+}

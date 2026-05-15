@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 선박 관련 승무원, 현재 구직중",
+  "label_hash": "8e5af05651b75f0c",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:22:53.435636+00:00"
+}

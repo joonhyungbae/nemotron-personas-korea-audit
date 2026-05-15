@@ -1,0 +1,9 @@
+{
+  "label": "공연·전시 예술 관련 관리자",
+  "label_hash": "014e45da63ff7a7b",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"예술 분야 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "예술 분야 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:40.019137+00:00"
+}

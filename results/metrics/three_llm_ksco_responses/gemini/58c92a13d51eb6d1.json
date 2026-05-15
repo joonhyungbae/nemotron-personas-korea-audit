@@ -1,0 +1,9 @@
+{
+  "label": "철도 기관사",
+  "label_hash": "58c92a13d51eb6d1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"철도 기관사는 운전기사에 해당\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "철도 기관사는 운전기사에 해당",
+  "fetched_at": "2026-05-08T13:25:47.861670+00:00"
+}

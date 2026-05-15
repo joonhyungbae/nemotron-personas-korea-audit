@@ -1,0 +1,9 @@
+{
+  "label": "직업 운동선수",
+  "label_hash": "33b1d1cf7a6fa9e9",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"운동선수는 전문가 및 관련 종사자\"}",
+  "class": "2_전문가",
+  "reasoning": "운동선수는 전문가 및 관련 종사자",
+  "fetched_at": "2026-05-08T13:19:28.069459+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 건설 관련 기능 종사원",
+  "label_hash": "52e5a3c78cc026c4",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"건설 관련 기능직\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "건설 관련 기능직",
+  "fetched_at": "2026-05-08T12:27:36.181943+00:00"
+}

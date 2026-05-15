@@ -1,0 +1,9 @@
+{
+  "label": "기업 대표이사",
+  "label_hash": "0187e3aa597bab55",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"기업의 최고 의사결정 관리자\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "기업의 최고 의사결정 관리자",
+  "fetched_at": "2026-05-08T12:24:55.698487+00:00"
+}

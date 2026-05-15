@@ -1,0 +1,9 @@
+{
+  "label": "방송 및 영화연출 보조원",
+  "label_hash": "142952d609165280",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 직종에 해당되지 않는 애매한 직업\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 직종에 해당되지 않는 애매한 직업",
+  "fetched_at": "2026-05-08T13:27:42.854442+00:00"
+}

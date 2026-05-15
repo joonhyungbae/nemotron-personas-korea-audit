@@ -1,0 +1,9 @@
+{
+  "label": "토목 관련 관리자",
+  "label_hash": "a2c4abe7a268d1fb",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"토목 분야 관리직으로 관리자 해당\"}",
+  "class": "1_관리자",
+  "reasoning": "토목 분야 관리직으로 관리자 해당",
+  "fetched_at": "2026-05-08T12:22:54.525970+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "윤전인쇄기 조작원",
+  "label_hash": "2c6aaf7e52392eeb",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"인쇄기계 조작은 장치조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "인쇄기계 조작은 장치조작에 해당",
+  "fetched_at": "2026-05-08T13:24:20.260516+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "소방관",
+  "label_hash": "aed3e5fbaf712af1",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"화재 진압 및 구조 업무를 수행하는 직업\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "화재 진압 및 구조 업무를 수행하는 직업",
+  "fetched_at": "2026-05-08T13:22:18.978990+00:00"
+}

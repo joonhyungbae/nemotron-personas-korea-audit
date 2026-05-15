@@ -1,0 +1,9 @@
+{
+  "label": "공동주택 관리자",
+  "label_hash": "beb895a99c5c2c75",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"임원 및 부서장에 해당\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "임원 및 부서장에 해당",
+  "fetched_at": "2026-05-08T12:28:49.277640+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "사탕·껌 및 초콜릿 제품 기계 조작원",
+  "label_hash": "8bb8c315f64b7af9",
+  "model": "clova",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"기계 조작에 해당하기 때문\".}",
+  "class": "8_장치조작",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:25:58.191230+00:00"
+}

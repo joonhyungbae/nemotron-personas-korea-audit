@@ -1,0 +1,9 @@
+{
+  "label": "네트워크 프로그래머",
+  "label_hash": "2faef6b4454f91be",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"네트워크 시스템 개발 및 관리 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "네트워크 시스템 개발 및 관리 전문가",
+  "fetched_at": "2026-05-08T13:19:31.671981+00:00"
+}

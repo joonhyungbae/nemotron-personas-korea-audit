@@ -1,0 +1,9 @@
+{
+  "label": "육군 부사관",
+  "label_hash": "b219a18dd90debcf",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"군 간부로서 전문 지식과 기술 필요\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "군 간부로서 전문 지식과 기술 필요",
+  "fetched_at": "2026-05-08T12:26:24.773607+00:00"
+}

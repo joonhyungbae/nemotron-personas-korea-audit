@@ -1,0 +1,9 @@
+{
+  "label": "그 외 운송장비 조립원",
+  "label_hash": "af5664835ae7db2d",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"운송장비 조립은 장치조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "운송장비 조립은 장치조작에 해당",
+  "fetched_at": "2026-05-08T13:26:20.264744+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "내과 전문 의사",
+  "label_hash": "fb6e0aa57147b18b",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"의료 전문 지식을 활용하는 직업\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "의료 전문 지식을 활용하는 직업",
+  "fetched_at": "2026-05-08T12:25:19.356477+00:00"
+}

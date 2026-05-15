@@ -1,0 +1,9 @@
+{
+  "label": "교통안전 연구원",
+  "label_hash": "7b3ace8ceac8a787",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"교통안전 분야의 연구 개발 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "교통안전 분야의 연구 개발 전문가",
+  "fetched_at": "2026-05-08T13:19:37.059115+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "전직 수산학 연구원, 현재 구직중",
+  "label_hash": "ac8aaca20faad3fe",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태에 해당\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태에 해당",
+  "fetched_at": "2026-05-08T12:22:06.698052+00:00"
+}

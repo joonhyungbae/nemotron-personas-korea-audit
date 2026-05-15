@@ -1,0 +1,9 @@
+{
+  "label": "항공운송 관련 관리자",
+  "label_hash": "0cc3ad7911accaea",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"항공운송 부문 관리직으로 관리자 분류\"}",
+  "class": "1_관리자",
+  "reasoning": "항공운송 부문 관리직으로 관리자 분류",
+  "fetched_at": "2026-05-08T13:11:09.769288+00:00"
+}

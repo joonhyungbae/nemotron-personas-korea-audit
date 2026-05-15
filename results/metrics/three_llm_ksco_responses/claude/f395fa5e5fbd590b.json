@@ -1,0 +1,9 @@
+{
+  "label": "사무 보조원",
+  "label_hash": "f395fa5e5fbd590b",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"사무 보조 업무는 일반사무원 범주\"}",
+  "class": "3_사무",
+  "reasoning": "사무 보조 업무는 일반사무원 범주",
+  "fetched_at": "2026-05-08T12:18:59.806313+00:00"
+}

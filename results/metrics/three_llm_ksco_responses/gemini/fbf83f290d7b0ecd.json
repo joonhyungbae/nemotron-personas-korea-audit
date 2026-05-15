@@ -1,0 +1,9 @@
+{
+  "label": "그 외 낙농업 관련 종사원",
+  "label_hash": "fbf83f290d7b0ecd",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"낙농업은 농림어업에 해당\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "낙농업은 농림어업에 해당",
+  "fetched_at": "2026-05-08T12:27:17.865529+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "공구 조립원",
+  "label_hash": "0e1f9d707d19419d",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"공구 조립은 기계 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "공구 조립은 기계 조작에 해당",
+  "fetched_at": "2026-05-08T13:26:32.265016+00:00"
+}

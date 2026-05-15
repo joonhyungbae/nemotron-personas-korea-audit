@@ -1,0 +1,9 @@
+{
+  "label": "전직 주방 보조원, 현재 구직중",
+  "label_hash": "8923ec4eebf85a96",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중인 상태를 나타냄\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중인 상태를 나타냄",
+  "fetched_at": "2026-05-08T13:21:57.696057+00:00"
+}

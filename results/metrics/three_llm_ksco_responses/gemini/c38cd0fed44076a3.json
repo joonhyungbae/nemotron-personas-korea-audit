@@ -1,0 +1,9 @@
+{
+  "label": "가구 수리원",
+  "label_hash": "c38cd0fed44076a3",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"가구 수리 및 제작은 기능원 직무\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "가구 수리 및 제작은 기능원 직무",
+  "fetched_at": "2026-05-08T13:25:16.387886+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "채소작물 재배원",
+  "label_hash": "6fcaeac5744b0fff",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"6_농림어업\",\n  \"reasoning\": \"채소 재배는 농업 활동에 해당\"\n}\n```",
+  "class": "6_농림어업",
+  "reasoning": "채소 재배는 농업 활동에 해당",
+  "fetched_at": "2026-05-08T13:23:58.609172+00:00"
+}

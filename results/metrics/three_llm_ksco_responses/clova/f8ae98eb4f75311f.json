@@ -1,0 +1,9 @@
+{
+  "label": "그 외 교육 관련 관리자",
+  "label_hash": "f8ae98eb4f75311f",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"교육 관련 분야의 관리자로 볼 수 있음\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "교육 관련 분야의 관리자로 볼 수 있음",
+  "fetched_at": "2026-05-08T13:27:36.658680+00:00"
+}

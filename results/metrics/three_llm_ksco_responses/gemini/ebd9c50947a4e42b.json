@@ -1,0 +1,9 @@
+{
+  "label": "생산관리 사무원",
+  "label_hash": "ebd9c50947a4e42b",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"생산관리 업무를 수행하는 사무원\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "생산관리 업무를 수행하는 사무원",
+  "fetched_at": "2026-05-08T12:25:56.543939+00:00"
+}

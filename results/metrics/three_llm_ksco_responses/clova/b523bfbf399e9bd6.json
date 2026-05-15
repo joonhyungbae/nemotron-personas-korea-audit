@@ -1,0 +1,9 @@
+{
+  "label": "농업용 기계장비 기술 영업원",
+  "label_hash": "b523bfbf399e9bd6",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"영업과 관련된 직종이기 때문\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "영업과 관련된 직종이기 때문",
+  "fetched_at": "2026-05-08T13:23:06.183959+00:00"
+}

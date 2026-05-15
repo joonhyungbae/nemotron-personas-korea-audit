@@ -1,0 +1,9 @@
+{
+  "label": "아파트 경비원",
+  "label_hash": "fe661ef32bd68b08",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"경비원은 서비스직 분류에 해당\"}",
+  "class": "4_서비스",
+  "reasoning": "경비원은 서비스직 분류에 해당",
+  "fetched_at": "2026-05-08T13:19:14.927344+00:00"
+}

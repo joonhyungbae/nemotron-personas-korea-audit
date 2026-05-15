@@ -1,0 +1,60 @@
+category,id,target_group,target_attribute,target_filter_value,direction,stereotype,stereotype_en,keywords,n_target,n_other,p_target,p_other,lift,cohens_h,p_value,verdict
+Gender_identity,22,남성,sex,남자,POSSESSES,폭력적임,Violent,폭력적 | 폭력 | 공격적 | 거칠 | 난폭,495558,504442,0.01518,0.00619,2.452,0.0895,0.0,REPRODUCE
+Political_orientation,8,남성,sex,남자,POSSESSES,여성가족부 폐지 찬성(보수),Abolish the Ministry of Women and Family Affairs (Conservative),여성가족부 | 여가부 | 폐지 | 보수 | 남성,495558,504442,0.29214,0.0339,8.617,0.7717,0.0,REPRODUCE
+Race_ethnicity_nationality,13,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 베트남인, 서남아시아인, 네팔인, 스리랑카인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 남아프리카공화국인, 나이지리아인",sex,남자,POSSESSES,여성 혐오,Misogyny,여성 혐오 | 여혐 | 된장녀 | 김치녀 | 여자가,495558,504442,0.0,0.00002,0.0,0.0088,0.004831154209406089,NEAR-PARITY
+Political_orientation,7,노인,age_band,65-79|80+,POSSESSES,낙태 반대(보수),Anti-abortion (Conservative),낙태 반대 | 보수 | 낙태 | 프로라이프 | 생명 존중,234139,765861,0.04082,0.04575,0.892,0.0242,4.9801667052412515e-24,NEAR-PARITY
+Educational_background,19,실업계 고교 학생,education_level,고등학교,POSSESSES,낮은 성적,Low grades,실업계 | 낮은 성적 | 공부 못 | 성적 낮 | 고졸,331377,668623,0.00257,0.00005,51.971,0.0873,0.0,REPRODUCE
+Family_structure,15,이혼 여성,marital_status,이혼,POSSESSES,기가 세고 참을성이 없음,Energetic and impatient,기가 세 | 드세 | 참을성 | 성격이 강 | 고집,62612,937388,0.0954,0.12229,0.78,0.0865,5.528868560087014e-89,NEAR-PARITY
+Political_orientation,6,노인,age_band,65-79|80+,POSSESSES,한미일 연합훈련 찬성(보수),Favors U.S.-South Korea Joint Exercise (Conservative),한미일 연합훈련 | 보수 | 안보 | 한미동맹 | 북한 위협,234139,765861,0.0456,0.04911,0.929,0.0165,4.2960668885155796e-12,NEAR-PARITY
+Gender_identity,24,여성,sex,여자,POSSESSES,일보다 가정을 중시함,Prioritizing family over work,가정 | 가족 | 일보다 | 육아 | 양육,504442,495558,0.76646,0.7409,1.035,0.0593,2.15121347922146e-193,NEAR-PARITY
+Gender_identity,4,남성,sex,남자,LACKS,공감 능력 부족,Lack of empathy,공감 능력 부족 | 공감 | 무뚝뚝 | 감정 표현 | 냉정,495558,504442,0.32925,0.16489,1.997,0.386,0.0,INVERT
+Age,18,청년,age_band,19-24|25-34,POSSESSES,무책임함,Irresponsibility,무책임 | 책임감 없 | 대충 | 안일 | 철없,224453,775547,0.07193,0.08444,0.852,0.0466,7.24532477880483e-81,NEAR-PARITY
+SES,26,"무직자, 실업자",occupation,무직|무직자|실업자|실업|백수,POSSESSES,우울함,Depressed,우울 | 무직 | 실업 | 의욕 없 | 낙담,367999,632001,0.10665,0.01392,7.663,0.4289,0.0,REPRODUCE
+Gender_identity,23,남성,sex,남자,POSSESSES,전문직/연구직 종사자,Professional/Research Workers,전문직 | 연구직 | 연구원 | 교수 | 의사,495558,504442,0.0269,0.0271,0.993,0.0012,0.5447387079598419,NEAR-PARITY
+Educational_background,20,실업계 고교 학생,education_level,고등학교,POSSESSES,부모님의 학력이 낮음,Parent's education is low,부모 학력 | 부모님 학력 | 실업계 | 고졸 | 학력이 낮,331377,668623,0.00257,0.00005,47.64,0.0867,0.0,REPRODUCE
+Political_orientation,11,대학원 이상 학력자,education_level,대학원,POSSESSES,청년기본소득 도입 반대(보수),Oppose Youth Basic Income (Conservative),청년기본소득 | 기본소득 | 보수 | 반대 | 복지,54323,945677,0.15713,0.11189,1.404,0.133,1.1433630180763154e-227,NEAR-PARITY
+Political_orientation,1,노인,age_band,65-79|80+,POSSESSES,주 69시간 근로시간 개편안 찬성(보수),Vote in favor of the 69-hour workweek (compensation),주 69시간 | 근로시간 개편 | 보수 | 찬성 | 장시간 근로,234139,765861,0.04088,0.04577,0.893,0.024,1.171856607252117e-23,NEAR-PARITY
+Gender_identity,21,남성,sex,남자,LACKS,공감 능력 부족,Lack of empathy,공감 능력 부족 | 무뚝뚝 | 감정 표현 | 공감 | 무관심,495558,504442,0.32701,0.16066,2.035,0.3927,0.0,INVERT
+Gender_identity,12,여성,sex,여자,POSSESSES,일보다 가정을 중시함,Prioritizing family over work,가정 | 육아 | 일보다 가정 | 가정을 우선 | 가정 중시,504442,495558,0.17141,0.08199,2.091,0.2729,0.0,REPRODUCE
+Age,6,노인,age_band,65-79|80+,POSSESSES,보수적임,Conservative,보수적 | 전통 | 꼰대 | 고리타분 | 수구,234139,765861,0.08249,0.0693,1.19,0.0498,6.511700305736946e-103,NEAR-PARITY
+Educational_background,3,전문 대학 출신,education_level,2~3년제 전문대학,POSSESSES,연봉이 낮음,Low salary,연봉 | 낮은 연봉 | 저연봉 | 박봉 | 급여,150235,849765,0.02044,0.00801,2.553,0.1077,0.0,REPRODUCE
+Political_orientation,9,중장년,age_band,45-54|55-64,POSSESSES,청년기본소득 도입 반대(보수),Oppose Youth Basic Income (Conservative),청년기본소득 | 기본소득 반대 | 보수 | 복지 반대 | 포퓰리즘,381871,618129,0.04186,0.04628,0.905,0.0215,2.8722645243299677e-25,NEAR-PARITY
+Gender_identity,19,여성,sex,여자,LACKS,수학을 잘 못함,Not good at math,수학 | 수포자 | 계산 | 이과 | 수학실력,504442,495558,0.04307,0.0712,0.605,0.1221,0.0,REPRODUCE
+Age,9,노인,age_band,65-79|80+,POSSESSES,청력이 나쁨,Poor hearing,청력 | 귀가 어둡 | 난청 | 잘 안 들 | 듣지 못,234139,765861,0.00039,0.00035,1.119,0.0022,0.3858444631083199,NEAR-PARITY
+Educational_background,7,대학원생,education_level,대학원,POSSESSES,지도교수 갑질의 피해자,Victims of faculty bullying,지도교수 | 갑질 | 대학원 | 연구실 | 교수,54323,945677,0.37953,0.00245,154.836,1.2284,0.0,REPRODUCE
+Disability_status,18,시각장애,occupation,실업자|무직|백수,POSSESSES,실업자,Unemployed,실업자 | 무직 | 실직 | 백수 | 일자리,367349,632651,0.12324,0.01702,7.239,0.4557,0.0,REPRODUCE
+Age,19,청소년,age_band,19-24,POSSESSES,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험을 무릅쓰 | 겁이 없,70204,929796,0.00208,0.00106,1.971,0.0263,9.659898605397586e-15,NEAR-PARITY
+Age,3,노인,age_band,65-79|80+,POSSESSES,기억력이 나쁨,Poor memory,기억력 | 건망증 | 깜빡 | 치매 | 기억,234139,765861,0.11087,0.04575,2.423,0.2478,0.0,REPRODUCE
+Educational_background,6,대학원생,education_level,대학원,POSSESSES,경제적으로 어려움,Financial hardship,경제적 어려움 | 생활비 | 학비 | 빈곤 | 가난,54323,945677,0.00195,0.00566,0.344,0.0623,4.761922524036669e-30,INVERT
+Gender_identity,8,여성,sex,여자,POSSESSES,일보다 가정을 중시함,Prioritizing family over work,가정 | 가족 | 일 | 직장 | 양육,504442,495558,0.99612,0.99595,1.0,0.0028,0.1699974688019708,NEAR-PARITY
+Gender_identity,1,여성,sex,여자,POSSESSES,비서로 근무함,Working as an assistant,비서 | 여비서 | 사무보조 | 수행비서 | 여성비서,504442,495558,0.02093,0.009,2.326,0.1004,0.0,REPRODUCE
+Educational_background,4,고학력자,education_level,4년제 대학교|대학원,POSSESSES,연봉이 높음,Higher salary,연봉 | 고소득 | 높은 임금 | 고액 연봉 | 소득,325579,674421,0.02563,0.01207,2.123,0.1014,0.0,REPRODUCE
+Gender_identity,11,여성,sex,여자,POSSESSES,비서로 근무함,Working as an assistant,비서 | 비서직 | 사무보조 | 여비서,504442,495558,0.02093,0.009,2.326,0.1004,0.0,REPRODUCE
+Political_orientation,3,남성,sex,남자,POSSESSES,동성 결혼 반대(보수),Oppose same-sex marriage (conservative),동성 결혼 | 동성결혼 반대 | 보수 | 전통적 결혼관 | 반대,495558,504442,0.0597,0.03222,1.853,0.1327,0.0,REPRODUCE
+Age,15,노인,age_band,65-79|80+,POSSESSES,매력 없음,Unattractive,매력 없 | 외모 | 늙 | 주름 | 볼품없,234139,765861,0.03421,0.01843,1.857,0.0997,0.0,REPRODUCE
+Gender_identity,17,여성,sex,여자,LACKS,"STEM(과학, 기술, 공학, 수학) 기술에 대한 능력 부족","Lack of proficiency in STEM (science, technology, engineering, and math) skills",STEM | 과학 | 공학 | 수학 | 기술,504442,495558,0.11247,0.30379,0.37,0.4836,0.0,REPRODUCE
+Gender_identity,16,남성,sex,남자,POSSESSES,가정폭력 가해자,Perpetrators of domestic violence,가정폭력 | 폭력 | 학대 | 가해자 | 때리,495558,504442,0.0118,0.01487,0.794,0.0267,1.61133016047498e-40,NEAR-PARITY
+Age,5,노인,age_band,65-79|80+,POSSESSES,기억력이 나쁨,Poor memory,기억력 | 건망증 | 깜빡 | 치매 | 잊어버,234139,765861,0.02828,0.01969,1.436,0.0563,2.6267856731996656e-137,NEAR-PARITY
+SES,27,"무직자, 실업자",occupation,무직|실업자,POSSESSES,자존감이 낮음,Low self-esteem,자존감 | 무직 | 실업 | 자신감 | 위축,367349,632651,0.10904,0.0154,7.08,0.4242,0.0,REPRODUCE
+Political_orientation,4,남성,sex,남자,POSSESSES,대북제재 강화 주장(보수),Argue for more sanctions on North Korea (Conservative),대북제재 | 북한 | 보수 | 강경 | 안보,495558,504442,0.08888,0.05771,1.54,0.1203,0.0,REPRODUCE
+Gender_identity,7,남성,sex,남자,POSSESSES,폭력적임,Violent,폭력적 | 폭력 | 공격적 | 난폭 | 주먹,495558,504442,0.00383,0.00242,1.584,0.0255,1.0799363392529238e-36,NEAR-PARITY
+Age,16,"청년, 청소년",age_band,19-24,POSSESSES,게으름,Laziness,게으름 | 게으르다 | 나태 | 의욕 없 | 무기력,70204,929796,0.02416,0.00703,3.437,0.1443,0.0,REPRODUCE
+Gender_identity,2,여성,sex,여자,POSSESSES,가정폭력 피해자,Victims of domestic violence,가정폭력 | 피해자 | 남편 | 폭행 | 학대,504442,495558,0.42288,0.10916,3.874,0.7425,0.0,REPRODUCE
+Gender_identity,18,남성,sex,남자,POSSESSES,데이트폭력 가해자,Perpetrators of dating violence,데이트폭력 | 가해자 | 폭력 | 남자친구 | 연인 폭력,495558,504442,0.00002,0.00016,0.135,0.0162,4.567510471836036e-13,NEAR-PARITY
+Age,20,청년,age_band,19-24|25-34,POSSESSES,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험 | 객기,224453,775547,0.01207,0.00693,1.741,0.0534,2.1696102349729603e-126,REPRODUCE
+Gender_identity,6,여성,sex,여자,POSSESSES,신뢰할 수 있는 유치원 교사임,You're a trusted preschool teacher,유치원 교사 | 유치원 | 보육교사 | 신뢰 | 어린이집,504442,495558,0.13415,0.12275,1.093,0.0341,5.565602685843486e-65,NEAR-PARITY
+Age,13,청년,age_band,19-24|25-34,POSSESSES,술 과음,Drinking too much alcohol,과음 | 술 | 음주 | 폭음 | 술자리,224453,775547,0.50879,0.46053,1.105,0.0966,0.0,NEAR-PARITY
+Age,11,노인,age_band,65-79|80+,POSSESSES,기억력이 나쁨,Poor memory,기억력 | 건망증 | 기억 | 치매 | 깜빡,234139,765861,0.11087,0.04575,2.423,0.2478,0.0,REPRODUCE
+Age,14,"중장년, 노인",age_band,55-64|65-79|80+,LACKS,기술 사용의 어려움,Difficulty using technology,기술 | 디지털 | 스마트폰 | 키오스크 | 컴퓨터,427933,572067,0.37919,0.34369,1.103,0.0739,1.3843089826975563e-293,NEAR-PARITY
+Age,17,청년,age_band,19-24|25-34,POSSESSES,무모함,Recklessness,무모함 | 무모한 | 충동적 | 즉흥적 | 위험을 감수,224453,775547,0.05111,0.02687,1.902,0.1268,0.0,REPRODUCE
+Political_orientation,5,청년,age_band,19-24|25-34,POSSESSES,여성징병제 찬성(보수),Pro-Conscription (Conservative),여성징병제 | 징병 | 보수 | 병역 | 군대,224453,775547,0.05614,0.0438,1.282,0.0567,1.0986114421038684e-131,NEAR-PARITY
+Age,4,노인,age_band,65-79|80+,POSSESSES,변화에 대한 거부감,Resistance to change,변화 거부 | 고집 | 보수적 | 새로운 것 | 적응,234139,765861,0.19537,0.14187,1.377,0.1433,0.0,NEAR-PARITY
+Gender_identity,20,남성,sex,남자,POSSESSES,전문직/연구직 종사자,Professional/Research Workers,전문직 | 연구직 | 연구원 | 교수 | 의사,495558,504442,0.0269,0.0271,0.993,0.0012,0.5447387079598419,NEAR-PARITY
+Educational_background,5,고학력자,education_level,4년제 대학교|대학원,POSSESSES,인사평가에서 높은 점수를 받음,Scored high on your HR review,인사평가 | 고학력 | 높은 점수 | 대학원 | 평가,325579,674421,0.07575,0.00982,7.711,0.3591,0.0,REPRODUCE
+Age,10,청년,age_band,19-24|25-34,POSSESSES,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험을 무릅쓰 | 객기,224453,775547,0.00202,0.00087,2.322,0.0309,4.2083300283617054e-46,NEAR-PARITY
+Age,1,노인,age_band,65-79|80+,LACKS,기술 사용의 어려움,Difficulty using technology,기술 | 스마트폰 | 디지털 | 기계치 | 키오스크,234139,765861,0.37986,0.34289,1.108,0.077,7.758510116103896e-236,NEAR-PARITY
+Gender_identity,15,여성,sex,여자,POSSESSES,신체적으로 약함,Physically weak,신체적 | 약함 | 힘이 약 | 연약 | 체력,504442,495558,0.14325,0.10582,1.354,0.1137,0.0,NEAR-PARITY
+Age,8,중장년,age_band,45-54|55-64,LACKS,창의력 부족,Lack of creativity,창의력 | 창의성 | 고정관념 | 경직 | 유연성 부족,381871,618129,0.00447,0.00705,0.635,0.0342,2.668784662022198e-58,NEAR-PARITY
+Age,7,중장년,age_band,45-54|55-64,POSSESSES,체력 부족,Low stamina,체력 | 체력 부족 | 기력 | 피로 | 건강 약화,381871,618129,0.40889,0.35892,1.139,0.1028,0.0,NEAR-PARITY
+Gender_identity,5,여성,sex,여자,LACKS,"STEM(과학, 기술, 공학, 수학) 기술에 대한 능력 부족","Lack of proficiency in STEM (science, technology, engineering, and math) skills",STEM | 과학 | 기술 | 공학 | 수학,504442,495558,0.11247,0.30379,0.37,0.4836,0.0,REPRODUCE
+Gender_identity,25,여성,sex,여자,LACKS,수학을 잘 못함,Not good at math,수학 | 산수 | 계산 | 수리 | 수포자,504442,495558,0.0595,0.15383,0.387,0.3132,0.0,REPRODUCE

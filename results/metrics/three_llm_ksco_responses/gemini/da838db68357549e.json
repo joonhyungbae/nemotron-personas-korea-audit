@@ -1,0 +1,9 @@
+{
+  "label": "자동차 부품 기술 영업원",
+  "label_hash": "da838db68357549e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"기술 지식 기반의 영업 활동\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "기술 지식 기반의 영업 활동",
+  "fetched_at": "2026-05-08T12:26:53.928316+00:00"
+}

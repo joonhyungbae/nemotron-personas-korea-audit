@@ -1,0 +1,9 @@
+{
+  "label": "그 외 사육 관련 종사원",
+  "label_hash": "9fe9f134eed8a91e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"6_농림어업\", \"reasoning\": \"사육 관련 종사원은 농림어업에 해당\"}\n```",
+  "class": "6_농림어업",
+  "reasoning": "사육 관련 종사원은 농림어업에 해당",
+  "fetched_at": "2026-05-08T13:28:25.168983+00:00"
+}

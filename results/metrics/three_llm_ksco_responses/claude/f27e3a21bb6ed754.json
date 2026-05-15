@@ -1,0 +1,9 @@
+{
+  "label": "그 외 경영 지원 관리자",
+  "label_hash": "f27e3a21bb6ed754",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"경영지원 부서 관리자직\"}",
+  "class": "1_관리자",
+  "reasoning": "경영지원 부서 관리자직",
+  "fetched_at": "2026-05-08T12:24:10.369690+00:00"
+}

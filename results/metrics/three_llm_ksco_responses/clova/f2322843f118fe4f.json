@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 판매 관련 단순 종사원, 현재 구직중",
+  "label_hash": "f2322843f118fe4f",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:27:33.320917+00:00"
+}

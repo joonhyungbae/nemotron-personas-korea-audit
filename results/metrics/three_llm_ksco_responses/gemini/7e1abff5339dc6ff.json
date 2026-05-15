@@ -1,0 +1,9 @@
+{
+  "label": "음료 서비스 종사원",
+  "label_hash": "7e1abff5339dc6ff",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"음료 제공 및 서비스 업무\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "음료 제공 및 서비스 업무",
+  "fetched_at": "2026-05-08T12:26:36.916335+00:00"
+}

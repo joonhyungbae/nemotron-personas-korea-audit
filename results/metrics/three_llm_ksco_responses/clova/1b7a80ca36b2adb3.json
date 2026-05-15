@@ -1,0 +1,9 @@
+{
+  "label": "어업 단순 종사원",
+  "label_hash": "1b7a80ca36b2adb3",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"9_단순노무\", \"reasoning\": \"어업 관련 단순 노동\"}\n```",
+  "class": "9_단순노무",
+  "reasoning": "어업 관련 단순 노동",
+  "fetched_at": "2026-05-08T12:30:25.697572+00:00"
+}

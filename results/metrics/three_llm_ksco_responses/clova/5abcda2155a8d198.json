@@ -1,0 +1,9 @@
+{
+  "label": "해병대 부사관",
+  "label_hash": "5abcda2155a8d198",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"군인은 KSCO에 포함되지 않는 별도의 카테고리입니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO에 포함되지 않는 별도의 카테고리입니다.",
+  "fetched_at": "2026-05-08T13:22:30.808991+00:00"
+}

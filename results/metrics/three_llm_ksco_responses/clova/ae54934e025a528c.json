@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 상품 중개인 및 경매사, 현재 구직중",
+  "label_hash": "ae54934e025a528c",
+  "model": "clova",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"구체적인 직업을 알 수 없음\"}",
+  "class": "UNMAPPED",
+  "reasoning": "구체적인 직업을 알 수 없음",
+  "fetched_at": "2026-05-08T13:23:30.592726+00:00"
+}

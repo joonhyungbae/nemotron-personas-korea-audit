@@ -1,0 +1,9 @@
+{
+  "label": "그 외 조경 관련 기술자",
+  "label_hash": "a6cfa4bf0d423d8e",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"조경기술자는 숙련 기능직 분류\"}",
+  "class": "7_기능원",
+  "reasoning": "조경기술자는 숙련 기능직 분류",
+  "fetched_at": "2026-05-08T13:33:21.704135+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "염색기 조작원",
+  "label_hash": "a1faed4f7afe0d5a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"염색기계 조작 및 관리\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "염색기계 조작 및 관리",
+  "fetched_at": "2026-05-08T13:25:54.766415+00:00"
+}

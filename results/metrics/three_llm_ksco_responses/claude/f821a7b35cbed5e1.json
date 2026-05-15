@@ -1,0 +1,9 @@
+{
+  "label": "그 외 금융 사무원",
+  "label_hash": "f821a7b35cbed5e1",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"금융 사무원은 일반사무직에 해당\"}",
+  "class": "3_사무",
+  "reasoning": "금융 사무원은 일반사무직에 해당",
+  "fetched_at": "2026-05-08T12:19:14.189265+00:00"
+}

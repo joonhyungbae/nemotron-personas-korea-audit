@@ -1,0 +1,9 @@
+{
+  "label": "그 외 법률 관련 사무원",
+  "label_hash": "ebf7429e83191cae",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"법률 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "법률 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T12:26:04.671699+00:00"
+}

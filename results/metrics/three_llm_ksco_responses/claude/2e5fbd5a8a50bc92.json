@@ -1,0 +1,9 @@
+{
+  "label": "자재 관리 사무원",
+  "label_hash": "2e5fbd5a8a50bc92",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"자재관리 업무 수행하는 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "자재관리 업무 수행하는 사무직",
+  "fetched_at": "2026-05-08T12:18:42.293584+00:00"
+}

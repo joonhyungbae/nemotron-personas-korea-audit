@@ -1,0 +1,9 @@
+{
+  "label": "그 외 채굴 및 토목 관련 종사원",
+  "label_hash": "887fc467bc3ef677",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"채굴 및 토목 관련 종사원은 KSCO에 해당되는 직종이 없음\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "채굴 및 토목 관련 종사원은 KSCO에 해당되는 직종이 없음",
+  "fetched_at": "2026-05-08T13:24:51.250950+00:00"
+}

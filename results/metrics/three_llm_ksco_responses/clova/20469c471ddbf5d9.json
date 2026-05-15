@@ -1,0 +1,9 @@
+{
+  "label": "그 외 종교 관련 종사원",
+  "label_hash": "20469c471ddbf5d9",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 직종에 해당되지 않는 애매한 표현\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 직종에 해당되지 않는 애매한 표현",
+  "fetched_at": "2026-05-08T13:27:40.711296+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "감시카메라 설치 및 수리원",
+  "label_hash": "2b2765dbae9fc955",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"설치 및 수리 전문 기술직\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "설치 및 수리 전문 기술직",
+  "fetched_at": "2026-05-08T13:25:00.443804+00:00"
+}

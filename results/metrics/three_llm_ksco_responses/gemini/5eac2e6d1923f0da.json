@@ -1,0 +1,9 @@
+{
+  "label": "리프트 조작원",
+  "label_hash": "5eac2e6d1923f0da",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"리프트 기계 조작 및 운전\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "리프트 기계 조작 및 운전",
+  "fetched_at": "2026-05-08T13:26:56.223860+00:00"
+}

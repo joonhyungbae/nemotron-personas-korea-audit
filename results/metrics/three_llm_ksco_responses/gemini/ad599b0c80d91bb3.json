@@ -1,0 +1,9 @@
+{
+  "label": "출납 창구 사무원",
+  "label_hash": "ad599b0c80d91bb3",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"은행 출납 업무는 사무직에 해당\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "은행 출납 업무는 사무직에 해당",
+  "fetched_at": "2026-05-08T13:20:46.593961+00:00"
+}

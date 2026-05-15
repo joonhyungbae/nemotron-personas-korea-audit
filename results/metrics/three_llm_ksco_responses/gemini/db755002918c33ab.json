@@ -1,0 +1,9 @@
+{
+  "label": "자동차 엔진 조립원",
+  "label_hash": "db755002918c33ab",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"기계 조작 및 조립 업무\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 조작 및 조립 업무",
+  "fetched_at": "2026-05-08T13:27:05.064758+00:00"
+}

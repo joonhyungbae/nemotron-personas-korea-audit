@@ -1,0 +1,9 @@
+{
+  "label": "치과기공사",
+  "label_hash": "782fcfe2df068cd8",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"의료기술직, 전문 자격 필요\"}",
+  "class": "2_전문가",
+  "reasoning": "의료기술직, 전문 자격 필요",
+  "fetched_at": "2026-05-08T13:14:27.579028+00:00"
+}

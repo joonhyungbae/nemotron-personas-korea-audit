@@ -1,0 +1,9 @@
+{
+  "label": "리프트 조작원",
+  "label_hash": "5eac2e6d1923f0da",
+  "model": "claude",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"리프트 기계 조작 업무 수행\"}",
+  "class": "8_장치조작",
+  "reasoning": "리프트 기계 조작 업무 수행",
+  "fetched_at": "2026-05-08T13:31:40.795519+00:00"
+}

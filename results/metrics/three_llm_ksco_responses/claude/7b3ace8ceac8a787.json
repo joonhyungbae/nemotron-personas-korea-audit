@@ -1,0 +1,9 @@
+{
+  "label": "교통안전 연구원",
+  "label_hash": "7b3ace8ceac8a787",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"교통안전 분야 연구직, 전문 연구원\"}",
+  "class": "2_전문가",
+  "reasoning": "교통안전 분야 연구직, 전문 연구원",
+  "fetched_at": "2026-05-08T13:12:48.968962+00:00"
+}

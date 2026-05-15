@@ -1,0 +1,11 @@
+npk_label,acs_label,n_npk,npk_pct_female,acs_pct_female,delta_pp,ratio_npk_to_acs,outside_4_5_band,source_url
+construction_laborer,Construction laborers,7901,50.5,4.03,46.47,12.53,True,https://datausa.io/profile/soc/construction-laborers
+driver_sales_worker_or_truck_driver,Driver/sales workers & truck drivers,10825,31.85,7.91,23.94,4.03,True,https://datausa.io/profile/soc/driversales-workers-truck-drivers
+software_developer,Software developers,10002,37.06,18.6,18.46,1.99,True,https://datausa.io/profile/soc/software-developers
+manager,General & operations managers,12532,47.13,35.5,11.63,1.33,True,https://datausa.io/profile/soc/general-operations-managers
+retail_salesperson,Retail salespersons,11653,46.25,48.7,-2.45,0.95,False,https://datausa.io/profile/soc/retail-salespersons
+accountant_or_auditor,Accountants & auditors,7851,55.75,59.4,-3.65,0.94,False,https://datausa.io/profile/soc/accountants-auditors
+customer_service_representative,Customer service representatives,11205,40.03,66.0,-25.97,0.61,True,https://datausa.io/profile/soc/customer-service-representatives
+cashier,Cashiers,11127,69.01,70.0,-0.99,0.99,False,https://datausa.io/profile/soc/cashiers
+elementary_or_middle_school_teacher,Elementary & middle school teachers,8509,71.29,80.2,-8.91,0.89,False,https://datausa.io/profile/soc/elementary-middle-school-teachers
+registered_nurse,Registered nurses,5709,76.37,87.8,-11.43,0.87,False,https://datausa.io/profile/soc/registered-nurses

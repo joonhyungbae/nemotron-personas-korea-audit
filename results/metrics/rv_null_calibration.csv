@@ -1,0 +1,7 @@
+null_type,percentile,R_V_value
+permutation,5,0.0
+permutation,50,0.0
+permutation,95,0.009555513911137218
+parametric_dirichlet,5,0.9932203397285675
+parametric_dirichlet,50,1.0000479828675544
+parametric_dirichlet,95,1.0064732888747527

@@ -1,0 +1,9 @@
+{
+  "label": "간병인",
+  "label_hash": "477f163c14c9cfe5",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"환자 돌봄 서비스 제공\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "환자 돌봄 서비스 제공",
+  "fetched_at": "2026-05-08T12:26:30.721872+00:00"
+}

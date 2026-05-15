@@ -1,0 +1,9 @@
+{
+  "label": "가스 용접원",
+  "label_hash": "2c8e4b036f4d787e",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"용접공은 기능원 대표 직종\"}",
+  "class": "7_기능원",
+  "reasoning": "용접공은 기능원 대표 직종",
+  "fetched_at": "2026-05-08T13:27:05.909560+00:00"
+}

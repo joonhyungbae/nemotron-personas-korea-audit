@@ -1,0 +1,9 @@
+{
+  "label": "의료장비 기술 영업원",
+  "label_hash": "70edff54ef3ca324",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"의료장비 판매/영업 담당자\"}",
+  "class": "5_판매",
+  "reasoning": "의료장비 판매/영업 담당자",
+  "fetched_at": "2026-05-08T13:24:57.769195+00:00"
+}

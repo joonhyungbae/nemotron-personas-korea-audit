@@ -1,0 +1,9 @@
+{
+  "label": "철도운송 관련 종사원",
+  "label_hash": "3e84da34bd0f7940",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"철도 운송 장치 조작 및 관리\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "철도 운송 장치 조작 및 관리",
+  "fetched_at": "2026-05-08T12:27:48.607876+00:00"
+}

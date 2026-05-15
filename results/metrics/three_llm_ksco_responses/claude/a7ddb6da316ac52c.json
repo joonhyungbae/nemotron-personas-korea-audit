@@ -1,0 +1,9 @@
+{
+  "label": "마케팅 관리자",
+  "label_hash": "a7ddb6da316ac52c",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"마케팅 부서 관리직으로 관리자 해당\"}",
+  "class": "1_관리자",
+  "reasoning": "마케팅 부서 관리직으로 관리자 해당",
+  "fetched_at": "2026-05-08T12:17:39.705155+00:00"
+}

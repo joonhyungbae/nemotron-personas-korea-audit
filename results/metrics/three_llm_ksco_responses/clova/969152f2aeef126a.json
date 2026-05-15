@@ -1,0 +1,9 @@
+{
+  "label": "신부",
+  "label_hash": "969152f2aeef126a",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"특정 종교 직업을 나타냄\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "특정 종교 직업을 나타냄",
+  "fetched_at": "2026-05-08T13:19:28.819693+00:00"
+}

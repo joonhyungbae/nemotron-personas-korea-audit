@@ -1,0 +1,9 @@
+{
+  "label": "리프트 조작원",
+  "label_hash": "5eac2e6d1923f0da",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"기계 작동 및 제어에 해당\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 작동 및 제어에 해당",
+  "fetched_at": "2026-05-08T13:26:28.098204+00:00"
+}

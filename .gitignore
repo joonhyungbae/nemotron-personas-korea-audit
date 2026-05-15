@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.python-version
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+
+# uv: lockfile is committed for reproducibility
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Project: raw NPK data (21G, public on HuggingFace, re-downloadable
+# via scripts/download_npk.py; not redistributed)
+data/raw/**
+!data/raw/SHA256SUMS
+!data/raw/DOWNLOAD_MANIFEST.json
+
+# Project: KOSIS raw downloads (re-downloadable via scripts/download_kosis.py)
+data/kosis/raw/
+*.parquet
+*.arrow
+
+# HuggingFace cache
+.cache/
+
+# Logs (local only)
+results/logs/
+*.log
+logs/
+
+# LaTeX build artefacts
+npka_LRE_paper/*.aux
+npka_LRE_paper/*.bbl
+npka_LRE_paper/*.blg
+npka_LRE_paper/*.log
+npka_LRE_paper/*.out
+npka_LRE_paper/*.toc
+npka_LRE_paper/*.synctex.gz
+npka_LRE_paper/*.fdb_latexmk
+npka_LRE_paper/*.fls
+
+# External benchmark repos: KoBBQ included inline (MIT license, NAVER Cloud)
+
+# Reference materials (not for redistribution)
+ref/
+archive/
+tmp/
+
+# Internal planning notes (not for public release)
+docs/audit_strategy*.md
+docs/audit_genre_survey.md
+docs/agent_debate*.md
+docs/min_viable_plan.md
+docs/morning_report*.md
+docs/reading_log.md
+docs/lre_code_inventory.md
+docs/lre_submission_research.md
+
+# Old EMNLP planning (superseded by LRE submission)
+EMNLP*.md
+
+# Fine-tuned LoRA models (not paper-shipped; downstream is boundary check)
+models/
+
+# Downstream/auxiliary results (not paper-shipped at primary tier)
+results/finetune/
+results/narrative_downstream/
+results/kobbq_downstream/
+results/kmmlu_downstream/
+results/judge/
+results/cross_replication/
+results/eda/
+results/figures/
+results/logs/
+
+# Secrets
+.env
+*.token
+*.pem
+
+# Misc build temp
+texput.log
+
+# Claude Code workflow tooling (local only)
+.claude/
+CLAUDE.md
+
+# Local paper push helper (requires npka_LRE_paper/.git)
+paper.sh
+
+# Paper lives in its own separate repository
+npka_LRE_paper/

@@ -1,0 +1,9 @@
+{
+  "label": "의료기기 설치 및 수리원",
+  "label_hash": "5211ada2ca927ac1",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"의료기기 설치 및 수리 전문 기술\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "의료기기 설치 및 수리 전문 기술",
+  "fetched_at": "2026-05-08T13:25:40.344477+00:00"
+}

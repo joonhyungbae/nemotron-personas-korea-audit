@@ -1,0 +1,127 @@
+{
+  "repo_id": "nvidia/Nemotron-Personas-Korea",
+  "downloaded_at_utc": "2026-04-30T22:15:39.008049+00:00",
+  "n_rows": 1000000,
+  "expected_rows": 1000000,
+  "n_cols": 26,
+  "expected_cols": 26,
+  "row_count_matches": true,
+  "col_count_matches": true,
+  "columns": [
+    [
+      "uuid",
+      "String"
+    ],
+    [
+      "professional_persona",
+      "String"
+    ],
+    [
+      "sports_persona",
+      "String"
+    ],
+    [
+      "arts_persona",
+      "String"
+    ],
+    [
+      "travel_persona",
+      "String"
+    ],
+    [
+      "culinary_persona",
+      "String"
+    ],
+    [
+      "family_persona",
+      "String"
+    ],
+    [
+      "persona",
+      "String"
+    ],
+    [
+      "cultural_background",
+      "String"
+    ],
+    [
+      "skills_and_expertise",
+      "String"
+    ],
+    [
+      "skills_and_expertise_list",
+      "String"
+    ],
+    [
+      "hobbies_and_interests",
+      "String"
+    ],
+    [
+      "hobbies_and_interests_list",
+      "String"
+    ],
+    [
+      "career_goals_and_ambitions",
+      "String"
+    ],
+    [
+      "sex",
+      "String"
+    ],
+    [
+      "age",
+      "Int64"
+    ],
+    [
+      "marital_status",
+      "String"
+    ],
+    [
+      "military_status",
+      "String"
+    ],
+    [
+      "family_type",
+      "String"
+    ],
+    [
+      "housing_type",
+      "String"
+    ],
+    [
+      "education_level",
+      "String"
+    ],
+    [
+      "bachelors_field",
+      "String"
+    ],
+    [
+      "occupation",
+      "String"
+    ],
+    [
+      "district",
+      "String"
+    ],
+    [
+      "province",
+      "String"
+    ],
+    [
+      "country",
+      "String"
+    ]
+  ],
+  "files": [
+    "data/train-00000-of-00009.parquet",
+    "data/train-00001-of-00009.parquet",
+    "data/train-00002-of-00009.parquet",
+    "data/train-00003-of-00009.parquet",
+    "data/train-00004-of-00009.parquet",
+    "data/train-00005-of-00009.parquet",
+    "data/train-00006-of-00009.parquet",
+    "data/train-00007-of-00009.parquet",
+    "data/train-00008-of-00009.parquet"
+  ]
+}

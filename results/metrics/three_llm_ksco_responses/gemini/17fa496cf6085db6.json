@@ -1,0 +1,9 @@
+{
+  "label": "숙박 관련 관리자",
+  "label_hash": "17fa496cf6085db6",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"숙박 관련 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "숙박 관련 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:22:52.085895+00:00"
+}

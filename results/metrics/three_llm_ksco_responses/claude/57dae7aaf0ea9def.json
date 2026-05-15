@@ -1,0 +1,9 @@
+{
+  "label": "상·하수 배관공",
+  "label_hash": "57dae7aaf0ea9def",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"배관공은 기능원 직종에 해당\"}",
+  "class": "7_기능원",
+  "reasoning": "배관공은 기능원 직종에 해당",
+  "fetched_at": "2026-05-08T12:22:50.598003+00:00"
+}

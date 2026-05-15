@@ -1,0 +1,9 @@
+{
+  "label": "수도 관련 관리자",
+  "label_hash": "7b6db6445d2e5bfc",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"수도 시설/사업 관리 책임자\"}",
+  "class": "1_관리자",
+  "reasoning": "수도 시설/사업 관리 책임자",
+  "fetched_at": "2026-05-08T13:10:24.025785+00:00"
+}

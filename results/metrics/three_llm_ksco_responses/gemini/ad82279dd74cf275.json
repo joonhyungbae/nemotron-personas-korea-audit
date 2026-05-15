@@ -1,0 +1,9 @@
+{
+  "label": "대여 제품 방문 점검원",
+  "label_hash": "ad82279dd74cf275",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"고객 방문하여 제품 점검 및 관리\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "고객 방문하여 제품 점검 및 관리",
+  "fetched_at": "2026-05-08T13:26:16.966992+00:00"
+}

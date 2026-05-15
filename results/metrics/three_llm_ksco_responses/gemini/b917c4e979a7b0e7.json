@@ -1,0 +1,9 @@
+{
+  "label": "소방 관리자",
+  "label_hash": "b917c4e979a7b0e7",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"소방 분야의 관리 및 감독 업무 수행\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "소방 분야의 관리 및 감독 업무 수행",
+  "fetched_at": "2026-05-08T13:18:26.043238+00:00"
+}

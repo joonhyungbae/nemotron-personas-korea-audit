@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 기획 및 마케팅 사무원, 현재 구직중",
+  "label_hash": "f2255f0dd83e30c4",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중인 상태",
+  "fetched_at": "2026-05-08T13:20:56.601956+00:00"
+}

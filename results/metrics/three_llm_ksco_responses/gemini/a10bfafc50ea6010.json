@@ -1,0 +1,9 @@
+{
+  "label": "건물 청소원",
+  "label_hash": "a10bfafc50ea6010",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"9_단순노무\", \"reasoning\": \"건물 청소는 단순 노무에 해당합니다.\"}\n```",
+  "class": "9_단순노무",
+  "reasoning": "건물 청소는 단순 노무에 해당합니다.",
+  "fetched_at": "2026-05-08T12:26:16.757965+00:00"
+}

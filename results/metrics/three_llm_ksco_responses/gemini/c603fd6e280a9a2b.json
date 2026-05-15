@@ -1,0 +1,9 @@
+{
+  "label": "철도운송 사무원",
+  "label_hash": "c603fd6e280a9a2b",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"철도운송 관련 사무 업무 수행\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "철도운송 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T12:26:10.031403+00:00"
+}

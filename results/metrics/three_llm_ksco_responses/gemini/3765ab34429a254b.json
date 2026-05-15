@@ -1,0 +1,9 @@
+{
+  "label": "그 외 수선원",
+  "label_hash": "3765ab34429a254b",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"수선은 기능적인 기술을 요함\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "수선은 기능적인 기술을 요함",
+  "fetched_at": "2026-05-08T13:28:17.579643+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "법률 관리자",
+  "label_hash": "fa2abaf9e1021aea",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"법률 분야의 관리 업무 수행\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "법률 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T12:25:07.146740+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 사육 관련 종사원",
+  "label_hash": "9fe9f134eed8a91e",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"동물 사육은 서비스 직종에 해당합니다.\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "동물 사육은 서비스 직종에 해당합니다.",
+  "fetched_at": "2026-05-08T13:27:53.314574+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 마케팅 및 광고·홍보 관리자",
+  "label_hash": "3c83e0983a9172b1",
+  "model": "clova",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"마케팅 및 광고 홍보 분야를 관리하는 직책이기 때문\".}",
+  "class": "1_관리자",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:27:21.381064+00:00"
+}

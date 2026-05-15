@@ -1,0 +1,9 @@
+{
+  "label": "간병인",
+  "label_hash": "477f163c14c9cfe5",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"간병인은 돌봄서비스 종사자\"}",
+  "class": "4_서비스",
+  "reasoning": "간병인은 돌봄서비스 종사자",
+  "fetched_at": "2026-05-08T12:20:13.697987+00:00"
+}

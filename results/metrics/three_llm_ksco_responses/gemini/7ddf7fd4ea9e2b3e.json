@@ -1,0 +1,9 @@
+{
+  "label": "해양 경찰관 및 수사관",
+  "label_hash": "7ddf7fd4ea9e2b3e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"특정 분야 전문 지식 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "특정 분야 전문 지식 활용",
+  "fetched_at": "2026-05-08T13:21:50.637737+00:00"
+}

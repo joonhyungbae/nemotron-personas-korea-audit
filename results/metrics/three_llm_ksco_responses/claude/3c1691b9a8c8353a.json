@@ -1,0 +1,9 @@
+{
+  "label": "약사",
+  "label_hash": "3c1691b9a8c8353a",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"약사는 의약품 전문 면허직\"}",
+  "class": "2_전문가",
+  "reasoning": "약사는 의약품 전문 면허직",
+  "fetched_at": "2026-05-08T13:14:18.154658+00:00"
+}

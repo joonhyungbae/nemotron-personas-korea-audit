@@ -1,0 +1,9 @@
+{
+  "label": "체육 및 그 외 분야 시간강사",
+  "label_hash": "fb7cf6fda12da098",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"강사는 전문가 직업군에 해당\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "강사는 전문가 직업군에 해당",
+  "fetched_at": "2026-05-08T13:19:47.742782+00:00"
+}

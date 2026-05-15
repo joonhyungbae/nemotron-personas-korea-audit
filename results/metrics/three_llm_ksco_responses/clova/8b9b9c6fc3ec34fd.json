@@ -1,0 +1,9 @@
+{
+  "label": "과수작물 재배원",
+  "label_hash": "8b9b9c6fc3ec34fd",
+  "model": "clova",
+  "raw": "{\"class\": \"6_농림어업\", \"reasoning\": \"과수 작물을 재배하는 사람.\"}",
+  "class": "6_농림어업",
+  "reasoning": "과수 작물을 재배하는 사람.",
+  "fetched_at": "2026-05-08T12:30:32.669925+00:00"
+}

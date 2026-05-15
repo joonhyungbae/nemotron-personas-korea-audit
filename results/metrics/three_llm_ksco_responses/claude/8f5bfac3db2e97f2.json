@@ -1,0 +1,9 @@
+{
+  "label": "전직 웹 운영자, 현재 구직중",
+  "label_hash": "8f5bfac3db2e97f2",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:12:30.535157+00:00"
+}

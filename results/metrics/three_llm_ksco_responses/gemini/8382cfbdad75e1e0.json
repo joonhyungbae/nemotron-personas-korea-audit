@@ -1,0 +1,9 @@
+{
+  "label": "웹 프로그래머",
+  "label_hash": "8382cfbdad75e1e0",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"소프트웨어 개발 및 설계 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "소프트웨어 개발 및 설계 전문가",
+  "fetched_at": "2026-05-08T12:25:43.335475+00:00"
+}

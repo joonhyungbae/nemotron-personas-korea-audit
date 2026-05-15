@@ -1,0 +1,9 @@
+{
+  "label": "방송 안내원",
+  "label_hash": "ffb75aff9bb34221",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"방송 관련 고객 응대 및 안내 서비스 제공\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "방송 관련 고객 응대 및 안내 서비스 제공",
+  "fetched_at": "2026-05-08T13:20:53.659230+00:00"
+}

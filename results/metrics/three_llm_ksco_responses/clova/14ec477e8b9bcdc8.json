@@ -1,0 +1,9 @@
+{
+  "label": "그 외 건물 관리원",
+  "label_hash": "14ec477e8b9bcdc8",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"건물 관리를 담당하는 서비스 직종\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "건물 관리를 담당하는 서비스 직종",
+  "fetched_at": "2026-05-08T13:27:08.457816+00:00"
+}

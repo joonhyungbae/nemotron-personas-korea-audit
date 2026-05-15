@@ -1,0 +1,9 @@
+{
+  "label": "식품 영업원",
+  "label_hash": "daa8de3b00f13fe2",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"식품 판매/영업 담당자로 판매직\"}",
+  "class": "5_판매",
+  "reasoning": "식품 판매/영업 담당자로 판매직",
+  "fetched_at": "2026-05-08T12:20:35.445162+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "공동주택 관리자",
+  "label_hash": "beb895a99c5c2c75",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"공동주택 관리 업무 총괄\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "공동주택 관리 업무 총괄",
+  "fetched_at": "2026-05-08T12:25:06.211443+00:00"
+}

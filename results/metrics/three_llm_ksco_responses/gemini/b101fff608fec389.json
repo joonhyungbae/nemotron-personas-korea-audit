@@ -1,0 +1,9 @@
+{
+  "label": "광고 및 홍보 사무원",
+  "label_hash": "b101fff608fec389",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"광고 및 홍보 관련 사무 업무 수행\"}\n```",
+  "class": "3_사무",
+  "reasoning": "광고 및 홍보 관련 사무 업무 수행",
+  "fetched_at": "2026-05-08T13:20:51.594929+00:00"
+}

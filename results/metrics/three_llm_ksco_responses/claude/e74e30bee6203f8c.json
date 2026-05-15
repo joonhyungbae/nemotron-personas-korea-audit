@@ -1,0 +1,9 @@
+{
+  "label": "식품 생산 관리자",
+  "label_hash": "e74e30bee6203f8c",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"식품 생산 부서의 관리직\"}",
+  "class": "1_관리자",
+  "reasoning": "식품 생산 부서의 관리직",
+  "fetched_at": "2026-05-08T13:10:55.205980+00:00"
+}

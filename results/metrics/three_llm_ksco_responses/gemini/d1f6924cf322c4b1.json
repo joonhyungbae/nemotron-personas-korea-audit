@@ -1,0 +1,9 @@
+{
+  "label": "일반 비서",
+  "label_hash": "d1f6924cf322c4b1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"비서는 사무직에 해당합니다.\"}\n```",
+  "class": "3_사무",
+  "reasoning": "비서는 사무직에 해당합니다.",
+  "fetched_at": "2026-05-08T12:25:57.583608+00:00"
+}

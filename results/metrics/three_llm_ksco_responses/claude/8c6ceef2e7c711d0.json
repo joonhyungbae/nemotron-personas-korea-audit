@@ -1,0 +1,9 @@
+{
+  "label": "육군 병사",
+  "label_hash": "8c6ceef2e7c711d0",
+  "model": "claude",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"군인은 KSCO 별도 분류, 9대 직군 외\"}",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO 별도 분류, 9대 직군 외",
+  "fetched_at": "2026-05-08T12:19:46.600120+00:00"
+}

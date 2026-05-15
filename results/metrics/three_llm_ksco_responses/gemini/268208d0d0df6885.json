@@ -1,0 +1,9 @@
+{
+  "label": "어업 시험원",
+  "label_hash": "268208d0d0df6885",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"6_농림어업\",\n  \"reasoning\": \"어업 관련 시험 및 연구 업무\"\n}\n```",
+  "class": "6_농림어업",
+  "reasoning": "어업 관련 시험 및 연구 업무",
+  "fetched_at": "2026-05-08T12:27:09.136831+00:00"
+}

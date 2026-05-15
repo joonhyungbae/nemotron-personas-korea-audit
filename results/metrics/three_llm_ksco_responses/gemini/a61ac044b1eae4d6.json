@@ -1,0 +1,9 @@
+{
+  "label": "식품기계 설치 및 정비원",
+  "label_hash": "a61ac044b1eae4d6",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"식품기계 설치 및 정비는 기능원 직무\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "식품기계 설치 및 정비는 기능원 직무",
+  "fetched_at": "2026-05-08T12:27:42.352760+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "선박부원",
+  "label_hash": "21491cbe6bb94235",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"선박 운항 및 조작 업무 수행\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "선박 운항 및 조작 업무 수행",
+  "fetched_at": "2026-05-08T13:27:22.134967+00:00"
+}

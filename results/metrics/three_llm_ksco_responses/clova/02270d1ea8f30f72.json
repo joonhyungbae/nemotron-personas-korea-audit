@@ -1,0 +1,9 @@
+{
+  "label": "음식 서비스 종사원",
+  "label_hash": "02270d1ea8f30f72",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"요리사와 유사한 직종\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "요리사와 유사한 직종",
+  "fetched_at": "2026-05-08T12:29:52.664102+00:00"
+}

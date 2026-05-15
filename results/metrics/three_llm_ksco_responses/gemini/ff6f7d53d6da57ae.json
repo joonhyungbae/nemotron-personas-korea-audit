@@ -1,0 +1,9 @@
+{
+  "label": "전직 고속철 기관사, 현재 구직중",
+  "label_hash": "ff6f7d53d6da57ae",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중이므로 무직으로 분류\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중이므로 무직으로 분류",
+  "fetched_at": "2026-05-08T13:27:12.326767+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 양식원",
+  "label_hash": "54edaec64e555232",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"6_농림어업\",\n  \"reasoning\": \"양식업은 농림어업에 해당\"\n}\n```",
+  "class": "6_농림어업",
+  "reasoning": "양식업은 농림어업에 해당",
+  "fetched_at": "2026-05-08T13:23:55.428248+00:00"
+}

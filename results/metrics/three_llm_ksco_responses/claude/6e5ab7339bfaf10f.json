@@ -1,0 +1,9 @@
+{
+  "label": "조사 전문가",
+  "label_hash": "6e5ab7339bfaf10f",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"조사/연구 수행 전문직\"}",
+  "class": "2_전문가",
+  "reasoning": "조사/연구 수행 전문직",
+  "fetched_at": "2026-05-08T12:18:07.714608+00:00"
+}

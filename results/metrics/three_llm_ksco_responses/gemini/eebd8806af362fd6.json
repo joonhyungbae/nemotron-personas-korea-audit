@@ -1,0 +1,9 @@
+{
+  "label": "전기 감리 기술자 및 연구원",
+  "label_hash": "eebd8806af362fd6",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전기 감리 기술 및 연구 전문성\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전기 감리 기술 및 연구 전문성",
+  "fetched_at": "2026-05-08T12:25:10.275164+00:00"
+}

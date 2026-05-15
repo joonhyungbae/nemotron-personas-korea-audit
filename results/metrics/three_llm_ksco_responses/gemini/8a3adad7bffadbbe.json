@@ -1,0 +1,9 @@
+{
+  "label": "농업 시험원",
+  "label_hash": "8a3adad7bffadbbe",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"농업 분야의 시험 및 연구 수행\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "농업 분야의 시험 및 연구 수행",
+  "fetched_at": "2026-05-08T12:27:11.292975+00:00"
+}

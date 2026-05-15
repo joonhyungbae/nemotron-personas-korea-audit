@@ -1,0 +1,9 @@
+{
+  "label": "그 외 자동차 정비원",
+  "label_hash": "2b73eefbc8259aa0",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"자동차 정비는 기능원 직무에 해당\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "자동차 정비는 기능원 직무에 해당",
+  "fetched_at": "2026-05-08T13:24:59.235503+00:00"
+}

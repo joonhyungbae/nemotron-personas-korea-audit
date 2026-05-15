@@ -1,0 +1,9 @@
+{
+  "label": "회계 사무원",
+  "label_hash": "b2e0f3961fd298cf",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"회계 사무원은 사무직 종사자\"}",
+  "class": "3_사무",
+  "reasoning": "회계 사무원은 사무직 종사자",
+  "fetched_at": "2026-05-08T12:19:10.203911+00:00"
+}

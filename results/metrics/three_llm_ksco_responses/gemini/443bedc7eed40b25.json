@@ -1,0 +1,9 @@
+{
+  "label": "도정기 조작원",
+  "label_hash": "443bedc7eed40b25",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"도정기 조작은 기계 장치 조작에 해당\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "도정기 조작은 기계 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:27:16.694382+00:00"
+}

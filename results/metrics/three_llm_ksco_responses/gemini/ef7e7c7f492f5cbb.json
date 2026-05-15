@@ -1,0 +1,9 @@
+{
+  "label": "기획 관리자",
+  "label_hash": "ef7e7c7f492f5cbb",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"조직의 기획 및 관리 업무를 총괄하는 관리자\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "조직의 기획 및 관리 업무를 총괄하는 관리자",
+  "fetched_at": "2026-05-08T12:25:08.188368+00:00"
+}

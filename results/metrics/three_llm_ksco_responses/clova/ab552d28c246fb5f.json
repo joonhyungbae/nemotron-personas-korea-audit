@@ -1,0 +1,9 @@
+{
+  "label": "공군 부사관",
+  "label_hash": "ab552d28c246fb5f",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"임기제 공무원으로 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "임기제 공무원으로 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:21:49.708565+00:00"
+}

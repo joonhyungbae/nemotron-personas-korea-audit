@@ -1,0 +1,9 @@
+{
+  "label": "보건 의료 관련 관리자",
+  "label_hash": "1236cdead23edf31",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"보건 의료 분야의 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "보건 의료 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:28.326412+00:00"
+}

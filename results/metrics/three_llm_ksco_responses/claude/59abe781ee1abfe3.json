@@ -1,0 +1,9 @@
+{
+  "label": "항공운송 사무원",
+  "label_hash": "59abe781ee1abfe3",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"항공운송 분야 일반사무직 업무 수행\"}",
+  "class": "3_사무",
+  "reasoning": "항공운송 분야 일반사무직 업무 수행",
+  "fetched_at": "2026-05-08T13:17:37.120527+00:00"
+}

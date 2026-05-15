@@ -1,0 +1,9 @@
+{
+  "label": "요양 보호사",
+  "label_hash": "e0d7bc195186dc74",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"돌봄 서비스 제공 직업\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "돌봄 서비스 제공 직업",
+  "fetched_at": "2026-05-08T12:26:33.994931+00:00"
+}

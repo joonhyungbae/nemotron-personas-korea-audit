@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 물품 이동 장비 설치 및 정비원, 현재 구직중",
+  "label_hash": "56a171bdc72325ab",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"현재 구직 중인 상태이므로 KSCO에 해당되지 않습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "현재 구직 중인 상태이므로 KSCO에 해당되지 않습니다.",
+  "fetched_at": "2026-05-08T13:24:48.986207+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "통계 사무원",
+  "label_hash": "4ee1d409a2f7e50f",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"통계 데이터 처리하는 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "통계 데이터 처리하는 사무직",
+  "fetched_at": "2026-05-08T12:19:01.893036+00:00"
+}

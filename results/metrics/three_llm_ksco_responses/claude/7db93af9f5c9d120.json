@@ -1,0 +1,9 @@
+{
+  "label": "컴퓨터 운영 관리자",
+  "label_hash": "7db93af9f5c9d120",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"컴퓨터 시스템 운영 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "컴퓨터 시스템 운영 사무직",
+  "fetched_at": "2026-05-08T13:10:38.425564+00:00"
+}

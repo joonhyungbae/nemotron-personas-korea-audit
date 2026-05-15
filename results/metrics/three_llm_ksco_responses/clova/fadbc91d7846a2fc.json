@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 산업 안전 및 위험 관리원, 현재 구직중",
+  "label_hash": "fadbc91d7846a2fc",
+  "model": "clova",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"구체적인 직업을 알 수 없음\"}",
+  "class": "UNMAPPED",
+  "reasoning": "구체적인 직업을 알 수 없음",
+  "fetched_at": "2026-05-08T13:21:22.463280+00:00"
+}

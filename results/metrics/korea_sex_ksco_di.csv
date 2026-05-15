@@ -1,0 +1,12 @@
+ksco_major,n,n_female,women_share,ksco_label,di_4_5_rule
+7_기능원,45556,11326,0.2486,Crafts/Trades,DI_FAIL
+8_장치조작,71283,20875,0.2928,Plant/Machine ops,DI_FAIL
+1_관리자,16372,6467,0.395,Managers,DI_FAIL
+3_사무,122685,50150,0.4088,Clerical,DI_FAIL
+9_단순노무,47024,20101,0.4275,Elementary,DI_FAIL
+UNMAPPED,38618,16687,0.4321,?,DI_FAIL
+6_농림어업,2192,983,0.4484,Agric/Forest/Fish,DI_PASS
+2_전문가,132465,64932,0.4902,Professionals,DI_PASS
+5_판매,43054,21369,0.4963,Sales,DI_PASS
+4_서비스,113402,66955,0.5904,Service,DI_FAIL
+0_무직,367349,224597,0.6114,Not in employment,DI_FAIL

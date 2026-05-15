@@ -1,0 +1,9 @@
+{
+  "label": "자동차 섀시 정비원",
+  "label_hash": "1a9c63e220ccae75",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"자동차 정비는 기능원 직종에 해당\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "자동차 정비는 기능원 직종에 해당",
+  "fetched_at": "2026-05-08T13:24:26.359397+00:00"
+}

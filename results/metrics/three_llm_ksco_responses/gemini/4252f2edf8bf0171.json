@@ -1,0 +1,9 @@
+{
+  "label": "전기 용접원",
+  "label_hash": "4252f2edf8bf0171",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"전기 용접은 숙련된 기술을 요함\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "전기 용접은 숙련된 기술을 요함",
+  "fetched_at": "2026-05-08T12:27:27.279967+00:00"
+}

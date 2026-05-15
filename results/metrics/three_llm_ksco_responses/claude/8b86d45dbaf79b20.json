@@ -1,0 +1,9 @@
+{
+  "label": "사회복지사",
+  "label_hash": "8b86d45dbaf79b20",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"사회복지 전문자격 보유 전문직\"}",
+  "class": "2_전문가",
+  "reasoning": "사회복지 전문자격 보유 전문직",
+  "fetched_at": "2026-05-08T13:15:31.047407+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "전직 일반 경찰관 및 수사관, 현재 구직중",
+  "label_hash": "4055cdea2e29c2fb",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태를 명시\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태를 명시",
+  "fetched_at": "2026-05-08T13:22:40.858875+00:00"
+}

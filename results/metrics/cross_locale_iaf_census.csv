@@ -1,0 +1,35 @@
+locale,category,n_npk,npk_pct_female,census_pct_female,census_year,delta_pp,ratio_npk_to_census,outside_4_5_band
+japan,Construction,38103,23.47,17.5,2020,5.97,1.34,True
+japan,Transport & postal,52328,22.82,22.1,2020,0.72,1.03,False
+japan,Manufacturing,149556,36.64,31.1,2020,5.54,1.18,False
+japan,Agriculture & forestry,19993,52.66,39.3,2020,13.36,1.34,True
+japan,Wholesale & retail,170289,47.82,52.8,2020,-4.98,0.91,False
+japan,Finance & insurance,31673,59.28,56.6,2020,2.68,1.05,False
+japan,"Medical, health & welfare",156672,84.21,75.4,2020,8.81,1.12,False
+india,Senior Officials & Managers (Div 1),14404,14.19,10.5,2011,3.69,1.35,True
+india,Professionals (Div 2),32758,36.12,22.2,2011,13.92,1.63,True
+india,Clerks (Div 4),14642,18.36,18.8,2011,-0.44,0.98,False
+india,Service & Sales (Div 5),869070,70.93,12.5,2011,58.43,5.67,True
+india,Skilled Agriculture (Div 6),8964,47.5,27.9,2011,19.6,1.7,True
+india,Craft & Trades (Div 7),3950,27.57,18.5,2011,9.07,1.49,True
+india,Plant & Machine Ops (Div 8),107837,19.79,6.3,2011,13.49,3.14,True
+india,Elementary (Div 9),81528,30.49,19.5,2011,10.99,1.56,True
+brazil,Profissionais das ciências (ISCO 2),122559,68.71,60.8,2022,7.91,1.13,False
+brazil,Apoio administrativo (ISCO 4),84248,72.19,64.9,2022,7.29,1.11,False
+brazil,"Serviços, vendedores (ISCO 5)",220690,67.05,58.9,2022,8.15,1.14,False
+brazil,Trabalhadores qualificados/construção (ISCO 7),116664,22.4,12.0,2022,10.4,1.87,True
+brazil,Ocupação elementar (ISCO 9),176868,54.84,66.4,2022,-11.56,0.83,False
+brazil,Forças armadas,5292,11.77,9.3,2022,2.47,1.27,True
+singapore,Senior Official & Manager,15497,25.93,38.7,2020,-12.77,0.67,True
+singapore,Professional,46897,43.12,50.1,2020,-6.98,0.86,False
+singapore,Associate Professional or Technician,25671,46.94,48.8,2020,-1.86,0.96,False
+singapore,Clerical Support,6806,73.16,77.2,2020,-4.04,0.95,False
+singapore,Service & Sales,7764,28.46,54.9,2020,-26.44,0.52,True
+singapore,Plant & Machine Ops,3150,17.87,10.6,2020,7.27,1.69,True
+singapore,Elementary,1601,43.04,54.1,2020,-11.06,0.8,True
+france,Cadres et professions intellectuelles supérieures,97118,42.67,42.7,2022,-0.03,1.0,False
+france,Professions intermédiaires,146441,54.39,54.1,2022,0.29,1.01,False
+france,Employés,162241,74.21,75.5,2022,-1.29,0.98,False
+france,Ouvriers,120984,19.54,24.5,2022,-4.96,0.8,True
+france,"Artisans, commerçants, chefs d'entreprise",34796,29.33,31.7,2022,-2.37,0.93,False
+france,Agriculteurs exploitants,7442,24.89,28.1,2022,-3.21,0.89,False

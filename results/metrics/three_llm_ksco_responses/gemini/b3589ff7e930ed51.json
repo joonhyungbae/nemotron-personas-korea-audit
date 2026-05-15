@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 미용 관련 서비스 종사원, 현재 구직중",
+  "label_hash": "b3589ff7e930ed51",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중인 상태\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중인 상태",
+  "fetched_at": "2026-05-08T13:22:59.132450+00:00"
+}

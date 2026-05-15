@@ -1,0 +1,9 @@
+{
+  "label": "지방행정 사무원",
+  "label_hash": "c3f1b0b3c1c383d7",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"지방행정 사무는 사무직에 해당\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "지방행정 사무는 사무직에 해당",
+  "fetched_at": "2026-05-08T12:26:13.539006+00:00"
+}

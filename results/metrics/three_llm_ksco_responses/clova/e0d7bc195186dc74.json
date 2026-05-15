@@ -1,0 +1,9 @@
+{
+  "label": "요양 보호사",
+  "label_hash": "e0d7bc195186dc74",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"간병인에 해당하기 때문\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "간병인에 해당하기 때문",
+  "fetched_at": "2026-05-08T12:29:59.814080+00:00"
+}

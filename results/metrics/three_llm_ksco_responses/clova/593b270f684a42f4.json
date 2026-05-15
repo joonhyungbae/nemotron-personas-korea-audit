@@ -1,0 +1,9 @@
+{
+  "label": "농수산물 중개인 및 경매사",
+  "label_hash": "593b270f684a42f4",
+  "model": "clova",
+  "raw": "{\"class\": \"6_농림어업\", \"reasoning\": \"농수산물 관련 업종이기 때문\".}",
+  "class": "6_농림어업",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T12:30:09.500993+00:00"
+}

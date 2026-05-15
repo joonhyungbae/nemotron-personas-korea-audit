@@ -1,0 +1,9 @@
+{
+  "label": "열차 객실 승무원",
+  "label_hash": "fc82eef27bbfa2ca",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"열차 객실 승무원은 서비스 업종에 해당합니다.\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "열차 객실 승무원은 서비스 업종에 해당합니다.",
+  "fetched_at": "2026-05-08T13:21:44.791398+00:00"
+}

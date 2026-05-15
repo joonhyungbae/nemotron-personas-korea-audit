@@ -1,0 +1,9 @@
+{
+  "label": "우편집배원",
+  "label_hash": "f00ccbd982f22bd4",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"우편물 운반 및 배달 업무\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "우편물 운반 및 배달 업무",
+  "fetched_at": "2026-05-08T12:27:45.297440+00:00"
+}

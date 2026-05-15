@@ -1,0 +1,9 @@
+{
+  "label": "데스크 안내원",
+  "label_hash": "2bf26bcd64bf81b1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"4_서비스\", \"reasoning\": \"고객 응대 및 안내 서비스 제공\"}\n```",
+  "class": "4_서비스",
+  "reasoning": "고객 응대 및 안내 서비스 제공",
+  "fetched_at": "2026-05-08T13:20:41.518179+00:00"
+}

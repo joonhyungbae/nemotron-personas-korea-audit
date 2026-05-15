@@ -1,0 +1,9 @@
+{
+  "label": "부동산 중개사",
+  "label_hash": "4fda686c24e27e63",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"부동산 매매 중개 및 알선\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "부동산 매매 중개 및 알선",
+  "fetched_at": "2026-05-08T12:26:52.795788+00:00"
+}

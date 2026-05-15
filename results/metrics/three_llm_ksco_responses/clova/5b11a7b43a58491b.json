@@ -1,0 +1,9 @@
+{
+  "label": "화학물 분쇄기·마쇄기 및 혼합기 조작원",
+  "label_hash": "5b11a7b43a58491b",
+  "model": "clova",
+  "raw": "{\"class\": \"8_장치조작\", \"reasoning\": \"화학물 분쇄기를 조작하는 직종이기 때문\".}",
+  "class": "8_장치조작",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:26:27.177292+00:00"
+}

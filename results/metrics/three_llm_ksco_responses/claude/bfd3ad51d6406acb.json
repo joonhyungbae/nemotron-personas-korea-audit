@@ -1,0 +1,9 @@
+{
+  "label": "해군 장교",
+  "label_hash": "bfd3ad51d6406acb",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"군 장교는 부대/조직 지휘·관리 담당\"}",
+  "class": "1_관리자",
+  "reasoning": "군 장교는 부대/조직 지휘·관리 담당",
+  "fetched_at": "2026-05-08T13:20:16.771877+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "그 외 건설·전기 및 생산 관련 관리자",
+  "label_hash": "0b746ad6e8b7a294",
+  "model": "clova",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"건설, 전기, 생산 분야는 모두 관리 대상이기 때문\".}",
+  "class": "1_관리자",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T13:24:23.488272+00:00"
+}

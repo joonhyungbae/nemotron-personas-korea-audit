@@ -1,0 +1,9 @@
+{
+  "label": "그 외 조경 관련 기술자",
+  "label_hash": "a6cfa4bf0d423d8e",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"조경기술자는 KSCO의 어느 주요 클래스에도 정확히 맞지 않습니다.\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "조경기술자는 KSCO의 어느 주요 클래스에도 정확히 맞지 않습니다.",
+  "fetched_at": "2026-05-08T13:27:10.565598+00:00"
+}

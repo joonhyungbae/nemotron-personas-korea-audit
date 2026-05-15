@@ -1,0 +1,9 @@
+{
+  "label": "압연기 조작원",
+  "label_hash": "2be4921af7d5ee07",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"압연기 조작은 기계 장치 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "압연기 조작은 기계 장치 조작에 해당",
+  "fetched_at": "2026-05-08T12:27:52.946102+00:00"
+}

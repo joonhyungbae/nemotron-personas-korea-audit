@@ -1,0 +1,9 @@
+{
+  "label": "전직 분양 및 임대 사무원, 현재 구직중",
+  "label_hash": "3c83d73fb015cc80",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중",
+  "fetched_at": "2026-05-08T13:21:30.359559+00:00"
+}

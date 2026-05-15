@@ -1,0 +1,9 @@
+{
+  "label": "그 외 교사",
+  "label_hash": "08ba0f7db0753d6f",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"교사는 교육 전문가 직종에 해당\"}",
+  "class": "2_전문가",
+  "reasoning": "교사는 교육 전문가 직종에 해당",
+  "fetched_at": "2026-05-08T13:12:53.507638+00:00"
+}

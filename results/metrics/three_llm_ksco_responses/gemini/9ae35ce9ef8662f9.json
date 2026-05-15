@@ -1,0 +1,9 @@
+{
+  "label": "텔레마케터",
+  "label_hash": "9ae35ce9ef8662f9",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"전화로 고객 응대 및 판매 지원\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "전화로 고객 응대 및 판매 지원",
+  "fetched_at": "2026-05-08T12:26:57.795550+00:00"
+}

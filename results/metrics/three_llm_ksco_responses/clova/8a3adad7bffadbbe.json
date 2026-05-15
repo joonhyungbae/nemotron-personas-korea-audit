@@ -1,0 +1,9 @@
+{
+  "label": "농업 시험원",
+  "label_hash": "8a3adad7bffadbbe",
+  "model": "clova",
+  "raw": "{\"class\": \"6_농림어업\", \"reasoning\": \"농업과 관련된 실험 및 연구를 수행하는 직업이기 때문\".}",
+  "class": "6_농림어업",
+  "reasoning": "extracted from non-JSON",
+  "fetched_at": "2026-05-08T12:30:35.707443+00:00"
+}

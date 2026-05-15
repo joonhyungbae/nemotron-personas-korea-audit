@@ -1,0 +1,9 @@
+{
+  "label": "육군 부사관",
+  "label_hash": "b219a18dd90debcf",
+  "model": "claude",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"군인은 KSCO 민간직업 분류에 미포함\"}",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO 민간직업 분류에 미포함",
+  "fetched_at": "2026-05-08T12:19:59.121225+00:00"
+}

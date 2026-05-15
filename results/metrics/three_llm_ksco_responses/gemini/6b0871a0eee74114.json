@@ -1,0 +1,9 @@
+{
+  "label": "금속공학 기술자 및 연구원",
+  "label_hash": "6b0871a0eee74114",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"금속공학 기술 및 연구 전문직\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "금속공학 기술 및 연구 전문직",
+  "fetched_at": "2026-05-08T13:19:45.578308+00:00"
+}

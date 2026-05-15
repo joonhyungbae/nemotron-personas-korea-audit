@@ -1,0 +1,9 @@
+{
+  "label": "자동차 경정비원",
+  "label_hash": "a897d58715ee5f1a",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"자동차 정비는 기능원 직무\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "자동차 정비는 기능원 직무",
+  "fetched_at": "2026-05-08T13:25:44.655299+00:00"
+}

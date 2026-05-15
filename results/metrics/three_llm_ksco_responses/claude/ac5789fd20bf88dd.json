@@ -1,0 +1,9 @@
+{
+  "label": "통신장비 기사",
+  "label_hash": "ac5789fd20bf88dd",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"통신장비 설치·수리하는 기술직\"}",
+  "class": "7_기능원",
+  "reasoning": "통신장비 설치·수리하는 기술직",
+  "fetched_at": "2026-05-08T13:14:51.672744+00:00"
+}

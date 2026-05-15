@@ -1,0 +1,9 @@
+{
+  "label": "보육 관련 시설 서비스 종사원",
+  "label_hash": "6525cfd90ec48fb9",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"4_서비스\",\n  \"reasoning\": \"보육 관련 시설 서비스 제공\"\n}\n```",
+  "class": "4_서비스",
+  "reasoning": "보육 관련 시설 서비스 제공",
+  "fetched_at": "2026-05-08T12:26:31.648332+00:00"
+}

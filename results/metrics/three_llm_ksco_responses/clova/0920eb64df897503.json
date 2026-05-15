@@ -1,0 +1,9 @@
+{
+  "label": "그 외 연극·영화 및 영상 관련 종사원",
+  "label_hash": "0920eb64df897503",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"연극 영화 영상 관련 직종은 KSCO에 해당되는 분류 없음\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "연극 영화 영상 관련 직종은 KSCO에 해당되는 분류 없음",
+  "fetched_at": "2026-05-08T12:31:54.718569+00:00"
+}

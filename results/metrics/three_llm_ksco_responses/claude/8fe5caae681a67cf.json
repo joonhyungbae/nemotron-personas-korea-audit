@@ -1,0 +1,9 @@
+{
+  "label": "선박 객실 승무원",
+  "label_hash": "8fe5caae681a67cf",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"승객 서비스 제공하는 서비스직\"}",
+  "class": "4_서비스",
+  "reasoning": "승객 서비스 제공하는 서비스직",
+  "fetched_at": "2026-05-08T13:22:32.258555+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "의약품 영업원",
+  "label_hash": "f0b1ef19d43ec6b8",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"의약품 판매/영업 담당자\"}",
+  "class": "5_판매",
+  "reasoning": "의약품 판매/영업 담당자",
+  "fetched_at": "2026-05-08T13:24:45.141421+00:00"
+}

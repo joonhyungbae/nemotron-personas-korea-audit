@@ -1,0 +1,9 @@
+{
+  "label": "그 외 상점 판매원",
+  "label_hash": "db191cb096518cc4",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"상점에서 물건을 판매하는 직업\"}\n```",
+  "class": "5_판매",
+  "reasoning": "상점에서 물건을 판매하는 직업",
+  "fetched_at": "2026-05-08T12:26:46.788126+00:00"
+}

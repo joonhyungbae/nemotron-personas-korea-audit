@@ -1,0 +1,9 @@
+{
+  "label": "금형공학 기술자 및 연구원",
+  "label_hash": "72cbd6226b0b50b5",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"금형공학 기술 및 연구 전문성\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "금형공학 기술 및 연구 전문성",
+  "fetched_at": "2026-05-08T13:19:55.222358+00:00"
+}

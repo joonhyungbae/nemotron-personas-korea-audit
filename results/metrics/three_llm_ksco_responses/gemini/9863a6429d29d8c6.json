@@ -1,0 +1,9 @@
+{
+  "label": "가구 판매원",
+  "label_hash": "9863a6429d29d8c6",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"가구 판매는 판매 직무에 해당\"}\n```",
+  "class": "5_판매",
+  "reasoning": "가구 판매는 판매 직무에 해당",
+  "fetched_at": "2026-05-08T13:23:14.665755+00:00"
+}

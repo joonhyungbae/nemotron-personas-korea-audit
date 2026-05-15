@@ -1,0 +1,9 @@
+{
+  "label": "국가행정 사무원",
+  "label_hash": "1f3725fa761bfabc",
+  "model": "clova",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"임원, 고위 공무원에 해당.\"}",
+  "class": "1_관리자",
+  "reasoning": "임원, 고위 공무원에 해당.",
+  "fetched_at": "2026-05-08T13:20:45.709499+00:00"
+}

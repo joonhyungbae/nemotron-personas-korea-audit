@@ -1,0 +1,9 @@
+{
+  "label": "과학 교사",
+  "label_hash": "3219810cdddf7987",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"전문 지식을 활용하여 학생을 가르침\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "전문 지식을 활용하여 학생을 가르침",
+  "fetched_at": "2026-05-08T13:20:23.239101+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "신차 영업원",
+  "label_hash": "9fcb5d59b35cffae",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"신차 판매하는 영업사원\"}",
+  "class": "5_판매",
+  "reasoning": "신차 판매하는 영업사원",
+  "fetched_at": "2026-05-08T12:21:14.184567+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "수상운송 사무원",
+  "label_hash": "d93cce9ecde41ccb",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"운송업 관련 사무직 종사자\"}",
+  "class": "3_사무",
+  "reasoning": "운송업 관련 사무직 종사자",
+  "fetched_at": "2026-05-08T13:16:52.196961+00:00"
+}

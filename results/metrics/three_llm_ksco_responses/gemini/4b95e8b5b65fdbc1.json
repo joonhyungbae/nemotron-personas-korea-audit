@@ -1,0 +1,9 @@
+{
+  "label": "경리 사무원",
+  "label_hash": "4b95e8b5b65fdbc1",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"회계 및 경리 업무를 담당하는 사무직\"}\n```",
+  "class": "3_사무",
+  "reasoning": "회계 및 경리 업무를 담당하는 사무직",
+  "fetched_at": "2026-05-08T12:25:58.440836+00:00"
+}

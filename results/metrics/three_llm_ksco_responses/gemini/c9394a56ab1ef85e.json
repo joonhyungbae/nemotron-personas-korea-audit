@@ -1,0 +1,9 @@
+{
+  "label": "의상 디자이너",
+  "label_hash": "c9394a56ab1ef85e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"창의적이고 전문적인 디자인 업무 수행\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "창의적이고 전문적인 디자인 업무 수행",
+  "fetched_at": "2026-05-08T13:19:05.112714+00:00"
+}

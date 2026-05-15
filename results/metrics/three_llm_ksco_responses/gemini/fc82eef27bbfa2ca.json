@@ -1,0 +1,9 @@
+{
+  "label": "열차 객실 승무원",
+  "label_hash": "fc82eef27bbfa2ca",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"열차 운행 관련 장치 조작 및 관리\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "열차 운행 관련 장치 조작 및 관리",
+  "fetched_at": "2026-05-08T13:21:47.260371+00:00"
+}

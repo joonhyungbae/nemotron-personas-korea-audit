@@ -1,0 +1,9 @@
+{
+  "label": "보험 사무원",
+  "label_hash": "bec8f10914e3de37",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"보험 관련 사무 업무를 수행하는 전문가\"}\n```",
+  "class": "3_사무",
+  "reasoning": "보험 관련 사무 업무를 수행하는 전문가",
+  "fetched_at": "2026-05-08T12:29:29.775995+00:00"
+}

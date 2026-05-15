@@ -1,0 +1,9 @@
+{
+  "label": "음료 서비스 종사원",
+  "label_hash": "7e1abff5339dc6ff",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"음료 제공은 서비스직에 해당\"}",
+  "class": "4_서비스",
+  "reasoning": "음료 제공은 서비스직에 해당",
+  "fetched_at": "2026-05-08T12:20:26.977978+00:00"
+}

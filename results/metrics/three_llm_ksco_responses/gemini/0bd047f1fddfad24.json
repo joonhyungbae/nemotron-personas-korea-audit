@@ -1,0 +1,9 @@
+{
+  "label": "그 외 생명과학 시험원",
+  "label_hash": "0bd047f1fddfad24",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"생명과학 분야 시험 및 연구 수행\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "생명과학 분야 시험 및 연구 수행",
+  "fetched_at": "2026-05-08T12:28:20.490561+00:00"
+}

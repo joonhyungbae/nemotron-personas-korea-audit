@@ -1,0 +1,9 @@
+{
+  "label": "총무 사무원",
+  "label_hash": "72d357c8db32d015",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"총무 업무 담당 일반사무원\"}",
+  "class": "3_사무",
+  "reasoning": "총무 업무 담당 일반사무원",
+  "fetched_at": "2026-05-08T12:19:18.957652+00:00"
+}

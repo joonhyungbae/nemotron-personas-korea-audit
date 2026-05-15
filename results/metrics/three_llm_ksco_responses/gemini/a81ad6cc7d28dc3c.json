@@ -1,0 +1,9 @@
+{
+  "label": "전직 총무 사무원, 현재 구직중",
+  "label_hash": "a81ad6cc7d28dc3c",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:20:52.441885+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "화장품 판매원",
+  "label_hash": "711ac2dda15eafe0",
+  "model": "claude",
+  "raw": "{\"class\": \"5_판매\", \"reasoning\": \"화장품 매장에서 고객에게 제품 판매\"}",
+  "class": "5_판매",
+  "reasoning": "화장품 매장에서 고객에게 제품 판매",
+  "fetched_at": "2026-05-08T12:21:09.154816+00:00"
+}

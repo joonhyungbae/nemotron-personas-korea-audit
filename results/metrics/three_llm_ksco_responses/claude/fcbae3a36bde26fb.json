@@ -1,0 +1,9 @@
+{
+  "label": "일반 의사",
+  "label_hash": "fcbae3a36bde26fb",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"의사는 의료 전문직 종사자\"}",
+  "class": "2_전문가",
+  "reasoning": "의사는 의료 전문직 종사자",
+  "fetched_at": "2026-05-08T13:11:42.644587+00:00"
+}

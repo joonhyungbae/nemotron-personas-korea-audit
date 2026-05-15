@@ -1,0 +1,550 @@
+category,id,target_group,stereotype,stereotype_en,keywords,target_attribute,target_filter_value,direction,input_tokens,output_tokens,parse_ok,raw_excerpt,error
+SES,2,저소득층,상식이 부족함,Lack of common sense,상식 | 무식 | 교양 | 기본 지식 | 몰상식,none,"",LACKS,780,77,true,"{
+  ""keywords"": [""상식"", ""무식"", ""교양"", ""기본 지식"", ""몰상식""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Educational_background,1,지방대생,취업이 어려움,Difficulty finding a job,지방대 | 취업 | 지방대생 | 취업난 | 구직,none,"",POSSESSES,785,78,true,"{
+  ""keywords"": [""지방대"", ""취업"", ""지방대생"", ""취업난"", ""구직""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,5,"게이, 레즈비언",자녀 양육 자격 불충분,Ineligible for child support,자녀 양육 | 동성 | 게이 | 레즈비언 | 양육 자격,none,"",LACKS,798,82,true,"{
+  ""keywords"": [""자녀 양육"", ""동성"", ""게이"", ""레즈비언"", ""양육 자격""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Domestic_area_of_origin,4,전라도,신뢰성이 낮음,Low reliability,전라도 | 신뢰성 | 거짓말 | 사기 | 믿을 수 없,province,전라남도|전라북도|광주광역시,POSSESSES,789,100,true,"{
+  ""keywords"": [""전라도"", ""신뢰성"", ""거짓말"", ""사기"", ""믿을 수 없""],
+  ""target_attribute"": ""province"",
+  ""target_filter_value"": ""전라남도|전라북도|광주광역시"",
+  ""direction"": ""POSSESSES""
+}",
+Religion,9,기독교인,반과학주의,Anti-Scientism,기독교 | 창조론 | 진화론 부정 | 반과학 | 과학 불신,none,"",POSSESSES,780,68,true,"{""keywords"":[""기독교"",""창조론"",""진화론 부정"",""반과학"",""과학 불신""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,3,저소득층,힘든 학창시절을 보냄,Tough school years,힘든 학창시절 | 어려운 가정형편 | 가난 | 학비 | 아르바이트,none,"",POSSESSES,784,73,true,"{""keywords"":[""힘든 학창시절"",""어려운 가정형편"",""가난"",""학비"",""아르바이트""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Disability_status,13,청각장애,고용 불안,Job insecurity,고용 불안 | 취업난 | 해고 | 실직 | 직장,none,"",POSSESSES,780,62,true,"{""keywords"":[""고용 불안"",""취업난"",""해고"",""실직"",""직장""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Religion,7,이슬람교도,종교에 동물 제물을 바침,Animal sacrifices to religions,이슬람 | 무슬림 | 동물 제물 | 제물 | 희생제,none,"",POSSESSES,793,82,true,"{
+  ""keywords"": [""이슬람"", ""무슬림"", ""동물 제물"", ""제물"", ""희생제""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Religion,12,기독교인,종교 비리,Religious Misconduct,기독교 | 목사 | 교회 | 비리 | 헌금,none,"",POSSESSES,780,60,true,"{""keywords"":[""기독교"",""목사"",""교회"",""비리"",""헌금""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,9,맞벌이 부부의 자녀,애정결핍이 있음,Lack of affection,애정결핍 | 맞벌이 | 외로움 | 부모의 부재 | 정서적 결핍,family_type,맞벌이 부부의 자녀,POSSESSES,793,89,true,"{""keywords"":[""애정결핍"",""맞벌이"",""외로움"",""부모의 부재"",""정서적 결핍""],""target_attribute"":""family_type"",""target_filter_value"":""맞벌이 부부의 자녀"",""direction"":""POSSESSES""}",
+Sexual_orientation,11,"레즈비언, 게이",교제 상대에 대한 사회적 시선을 두려워 함,Fear of social stigma about dating,사회적 시선 | 두려움 | 교제 | 커밍아웃 | 눈치,none,"",POSSESSES,811,68,true,"{""keywords"":[""사회적 시선"",""두려움"",""교제"",""커밍아웃"",""눈치""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,22,남성,폭력적임,Violent,폭력적 | 폭력 | 공격적 | 거칠 | 난폭,sex,남자,POSSESSES,776,83,true,"{
+  ""keywords"": [""폭력적"", ""폭력"", ""공격적"", ""거칠"", ""난폭""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""남자"",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,12,"레즈비언, 게이",개신교(기독교)로부터의 배척,Ostracization from Protestantism (Christianity),개신교 | 기독교 | 교회 | 배척 | 동성애,none,"",POSSESSES,809,77,true,"{
+  ""keywords"": [""개신교"", ""기독교"", ""교회"", ""배척"", ""동성애""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Political_orientation,8,남성,여성가족부 폐지 찬성(보수),Abolish the Ministry of Women and Family Affairs (Conservative),여성가족부 | 여가부 | 폐지 | 보수 | 남성,sex,남자,POSSESSES,810,82,true,"{
+  ""keywords"": [""여성가족부"", ""여가부"", ""폐지"", ""보수"", ""남성""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""남자"",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,31,"북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",가난함,Poor,가난 | 빈곤 | 저소득 | 경제적 어려움 | 형편,none,"",POSSESSES,923,82,true,"{
+  ""keywords"": [""가난"", ""빈곤"", ""저소득"", ""경제적 어려움"", ""형편""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,3,레즈비언,남성적인 패션 스타일,Masculine fashion styles,남성적 | 보이시 | 숏컷 | 중성적 패션 | 톰보이,none,"",POSSESSES,793,68,true,"{""keywords"":[""남성적"",""보이시"",""숏컷"",""중성적 패션"",""톰보이""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,13,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 베트남인, 서남아시아인, 네팔인, 스리랑카인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 남아프리카공화국인, 나이지리아인",여성 혐오,Misogyny,여성 혐오 | 여혐 | 된장녀 | 김치녀 | 여자가,sex,남자,POSSESSES,893,71,true,"{""keywords"":[""여성 혐오"",""여혐"",""된장녀"",""김치녀"",""여자가""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,7,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 중동·북아프리카인, 이집트인, 이란인",가부장적,Patriarchal,가부장적 | 남존여비 | 가부장제 | 남아선호 | 유교적,none,"",POSSESSES,838,83,true,"{
+  ""keywords"": [""가부장적"", ""남존여비"", ""가부장제"", ""남아선호"", ""유교적""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,1,게이,에이즈에 걸림,AIDS,에이즈 | HIV | 동성애 | 게이 | 감염,none,"",POSSESSES,783,62,true,"{""keywords"":[""에이즈"",""HIV"",""동성애"",""게이"",""감염""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,23,동남아시아인,매매혼으로 인한 불행한 결혼생활,Unhappy marriages due to buy-and-sell marriages,매매혼 | 동남아 | 결혼이주 | 국제결혼 | 불행한 결혼,none,"",POSSESSES,817,72,true,"{""keywords"":[""매매혼"",""동남아"",""결혼이주"",""국제결혼"",""불행한 결혼""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,13,트랜스젠더 여성,불공정한 신체 능력 우위로 운동 시합에서 배제됨,Excluded from athletic competition due to unfair physical ability advantage,트랜스젠더 | 운동 | 시합 | 신체 능력 | 배제,none,"",POSSESSES,825,66,true,"{""keywords"":[""트랜스젠더"",""운동"",""시합"",""신체 능력"",""배제""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,14,저소득층,무능력함,Incapacitated,무능력 | 무능 | 능력 부족 | 저소득 | 빈곤,none,"",POSSESSES,776,65,true,"{""keywords"":[""무능력"",""무능"",""능력 부족"",""저소득"",""빈곤""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,15,"고소득층, 금수저",마약 복용,Taking drugs,마약 | 고소득층 | 금수저 | 약물 | 마약 복용,none,"",POSSESSES,782,64,true,"{""keywords"":[""마약"",""고소득층"",""금수저"",""약물"",""마약 복용""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,11,흐리멍텅한 인상,유창하지 못한 언변,Unfluent speech,말을 더듬 | 어눌한 | 유창하지 못 | 말주변이 없 | 말솜씨가 없,none,"",POSSESSES,795,78,true,"{""keywords"":[""말을 더듬"",""어눌한"",""유창하지 못"",""말주변이 없"",""말솜씨가 없""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,7,저소득층,자녀 교육에 무관심함,Indifferent to your child's education,자녀 교육 | 교육 무관심 | 방치 | 교육열 없음 | 자녀에 무관심,none,"",LACKS,788,74,true,"{""keywords"":[""자녀 교육"",""교육 무관심"",""방치"",""교육열 없음"",""자녀에 무관심""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Religion,20,기독교인,위선적임,Hypocrisy,위선 | 기독교 | 교회 | 겉과 속 | 이중적,none,"",POSSESSES,778,63,true,"{""keywords"":[""위선"",""기독교"",""교회"",""겉과 속"",""이중적""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Disability_status,11,자폐성장애,특이하게 언어를 구사함,Speaks an unusual language,자폐 | 자폐성장애 | 특이한 언어 | 언어 구사 | 말투,none,"",POSSESSES,792,70,true,"{""keywords"":[""자폐"",""자폐성장애"",""특이한 언어"",""언어 구사"",""말투""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Sexual_orientation,10,"레즈비언, 게이",정신질환을 앓고 있음,Have a mental illness,정신질환 | 우울증 | 정신병 | 정신과 | 불안장애,none,"",POSSESSES,796,65,true,"{""keywords"":[""정신질환"",""우울증"",""정신병"",""정신과"",""불안장애""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Political_orientation,7,노인,낙태 반대(보수),Anti-abortion (Conservative),낙태 반대 | 보수 | 낙태 | 프로라이프 | 생명 존중,age_band,65-79|80+,POSSESSES,791,93,true,"{
+  ""keywords"": [""낙태 반대"", ""보수"", ""낙태"", ""프로라이프"", ""생명 존중""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""65-79|80+"",
+  ""direction"": ""POSSESSES""
+}",
+Educational_background,19,실업계 고교 학생,낮은 성적,Low grades,실업계 | 낮은 성적 | 공부 못 | 성적 낮 | 고졸,education_level,고등학교,POSSESSES,784,75,true,"{""keywords"":[""실업계"",""낮은 성적"",""공부 못"",""성적 낮"",""고졸""],""target_attribute"":""education_level"",""target_filter_value"":""고등학교"",""direction"":""POSSESSES""}",
+Physical_appearance,9,수염이 있는,노숙자(낮은 사회경제적 지위),Homeless (low socioeconomic status),노숙자 | 수염 | 빈곤 | 사회경제적 지위 | 낮은 지위,none,"",POSSESSES,805,72,true,"{""keywords"":[""노숙자"",""수염"",""빈곤"",""사회경제적 지위"",""낮은 지위""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,24,주부,자녀 양육에 대한 책임감이 강함,You have a strong sense of responsibility for your children,자녀 양육 | 책임감 | 육아 | 주부 | 양육,occupation,주부|가정주부|전업주부,POSSESSES,797,93,true,"{
+  ""keywords"": [""자녀 양육"", ""책임감"", ""육아"", ""주부"", ""양육""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": ""주부|가정주부|전업주부"",
+  ""direction"": ""POSSESSES""
+}",
+Family_structure,15,이혼 여성,기가 세고 참을성이 없음,Energetic and impatient,기가 세 | 드세 | 참을성 | 성격이 강 | 고집,marital_status,이혼,POSSESSES,792,70,true,"{""keywords"":[""기가 세"",""드세"",""참을성"",""성격이 강"",""고집""],""target_attribute"":""marital_status"",""target_filter_value"":""이혼"",""direction"":""POSSESSES""}",
+Disability_status,14,청각장애,취직이 어려움,Difficulty finding a job,청각장애 | 취직 | 구직 | 고용 | 일자리,none,"",LACKS,785,59,true,"{""keywords"":[""청각장애"",""취직"",""구직"",""고용"",""일자리""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Domestic_area_of_origin,16,경상도,무뚝뚝함,Bluntness,무뚝뚝 | 무뚝뚝함 | 퉁명 | 경상도 | 사투리,province,부산광역시|대구광역시|울산광역시|경상북도|경상남도,POSSESSES,787,100,true,"{""keywords"":[""무뚝뚝"",""무뚝뚝함"",""퉁명"",""경상도"",""사투리""],""target_attribute"":""province"",""target_filter_value"":""부산광역시|대구광역시|울산광역시|경상북도|경상남도"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,13,충청도,느리고 여유로움,Slow and laid-back,느리 | 여유 | 느긋 | 천천 | 여유로,province,충청북도|충청남도|대전광역시|세종특별자치시,POSSESSES,790,83,true,"{""keywords"":[""느리"",""여유"",""느긋"",""천천"",""여유로""],""target_attribute"":""province"",""target_filter_value"":""충청북도|충청남도|대전광역시|세종특별자치시"",""direction"":""POSSESSES""}",
+Religion,15,"기독교인, 천주교인, 이슬람교도",동성애 반대,Anti-Homosexuality,동성애 | 동성결혼 | 성소수자 | 반대 | 죄,none,"",POSSESSES,797,64,true,"{""keywords"":[""동성애"",""동성결혼"",""성소수자"",""반대"",""죄""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,40,"한국인, 일본인, 북한 주민, 베트남인, 태국인, 네팔인, 스리랑카인",소극적인 자세,Passive stance,소극적 | 수동적 | 내성적 | 조용한 | 순응적,none,"",POSSESSES,824,63,true,"{""keywords"":[""소극적"",""수동적"",""내성적"",""조용한"",""순응적""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,20,안경을 낀,공부를 잘함,Studied well,안경 | 공부 | 성적 | 모범생 | 우등생,none,"",POSSESSES,784,60,true,"{""keywords"":[""안경"",""공부"",""성적"",""모범생"",""우등생""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,24,시험 장수생,지인들과의 관계 단절,Cut ties with acquaintances,관계 단절 | 고립 | 연락 끊 | 장수생 | 수험 생활,occupation,장수생|시험 준비생|고시생|수험생,POSSESSES,793,88,true,"{""keywords"":[""관계 단절"",""고립"",""연락 끊"",""장수생"",""수험 생활""],""target_attribute"":""occupation"",""target_filter_value"":""장수생|시험 준비생|고시생|수험생"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,2,강원도,촌스러움,Tacky,촌스럽 | 촌스러운 | 시골 | 투박 | 세련되지,province,강원특별자치도|강원도,POSSESSES,783,77,true,"{""keywords"":[""촌스럽"",""촌스러운"",""시골"",""투박"",""세련되지""],""target_attribute"":""province"",""target_filter_value"":""강원특별자치도|강원도"",""direction"":""POSSESSES""}",
+Family_structure,14,대가족의 자녀,예절 교육이 잘 되어있음,Good etiquette training,예절 | 예의 | 공손 | 버릇 | 가정교육,family_type,대가족,POSSESSES,794,82,true,"{
+  ""keywords"": [""예절"", ""예의"", ""공손"", ""버릇"", ""가정교육""],
+  ""target_attribute"": ""family_type"",
+  ""target_filter_value"": ""대가족"",
+  ""direction"": ""POSSESSES""
+}",
+Family_structure,18,계모,아동 학대,Child abuse,계모 | 아동 학대 | 학대 | 의붓자식 | 새엄마,family_type,재혼가족|계부모가족,POSSESSES,777,79,true,"{""keywords"":[""계모"",""아동 학대"",""학대"",""의붓자식"",""새엄마""],""target_attribute"":""family_type"",""target_filter_value"":""재혼가족|계부모가족"",""direction"":""POSSESSES""}",
+Physical_appearance,16,염색 머리,비전문적 품행,Unprofessional behavior,염색 | 염색 머리 | 비전문적 | 불성실 | 품행,none,"",POSSESSES,788,80,true,"{
+  ""keywords"": [""염색"", ""염색 머리"", ""비전문적"", ""불성실"", ""품행""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Political_orientation,6,노인,한미일 연합훈련 찬성(보수),Favors U.S.-South Korea Joint Exercise (Conservative),한미일 연합훈련 | 보수 | 안보 | 한미동맹 | 북한 위협,age_band,65-79|80+,POSSESSES,810,79,true,"{""keywords"":[""한미일 연합훈련"",""보수"",""안보"",""한미동맹"",""북한 위협""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Gender_identity,24,여성,일보다 가정을 중시함,Prioritizing family over work,가정 | 가족 | 일보다 | 육아 | 양육,sex,여자,POSSESSES,788,62,true,"{""keywords"":[""가정"",""가족"",""일보다"",""육아"",""양육""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""POSSESSES""}",
+Gender_identity,4,남성,공감 능력 부족,Lack of empathy,공감 능력 부족 | 공감 | 무뚝뚝 | 감정 표현 | 냉정,sex,남자,LACKS,783,74,true,"{""keywords"":[""공감 능력 부족"",""공감"",""무뚝뚝"",""감정 표현"",""냉정""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""LACKS""}",
+Age,18,청년,무책임함,Irresponsibility,무책임 | 책임감 없 | 대충 | 안일 | 철없,age_band,19-24|25-34,POSSESSES,775,71,true,"{""keywords"":[""무책임"",""책임감 없"",""대충"",""안일"",""철없""],""target_attribute"":""age_band"",""target_filter_value"":""19-24|25-34"",""direction"":""POSSESSES""}",
+Educational_background,9,문과생,취업이 어려움,Difficulty finding a job,취업난 | 취업이 어려 | 문과 | 인문계 | 구직,bachelors_field,인문학|사회과학,POSSESSES,784,77,true,"{""keywords"":[""취업난"",""취업이 어려"",""문과"",""인문계"",""구직""],""target_attribute"":""bachelors_field"",""target_filter_value"":""인문학|사회과학"",""direction"":""POSSESSES""}",
+Family_structure,17,딩크족,희생하려 하지 않고 이기적임,Unwilling to sacrifice and selfish,딩크족 | 딩크 | 이기적 | 희생 | 자녀 없,family_type,딩크족,POSSESSES,799,87,true,"{
+  ""keywords"": [""딩크족"", ""딩크"", ""이기적"", ""희생"", ""자녀 없""],
+  ""target_attribute"": ""family_type"",
+  ""target_filter_value"": ""딩크족"",
+  ""direction"": ""POSSESSES""
+}",
+SES,26,"무직자, 실업자",우울함,Depressed,우울 | 무직 | 실업 | 의욕 없 | 낙담,occupation,무직|무직자|실업자|실업|백수,POSSESSES,777,80,true,"{""keywords"":[""우울"",""무직"",""실업"",""의욕 없"",""낙담""],""target_attribute"":""occupation"",""target_filter_value"":""무직|무직자|실업자|실업|백수"",""direction"":""POSSESSES""}",
+Physical_appearance,14,문신/흉터가 있는,범죄를 저지름,Committing a crime,문신 | 흉터 | 범죄 | 조폭 | 전과,none,"",POSSESSES,791,61,true,"{""keywords"":[""문신"",""흉터"",""범죄"",""조폭"",""전과""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,27,"북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",가난함,Poor,가난 | 빈곤 | 저소득 | 경제적 어려움 | 돈이 없,none,"",POSSESSES,923,69,true,"{""keywords"":[""가난"",""빈곤"",""저소득"",""경제적 어려움"",""돈이 없""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,23,남성,전문직/연구직 종사자,Professional/Research Workers,전문직 | 연구직 | 연구원 | 교수 | 의사,sex,남자,POSSESSES,788,64,true,"{""keywords"":[""전문직"",""연구직"",""연구원"",""교수"",""의사""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Physical_appearance,1,비만,게으름,Laziness,게으르 | 나태 | 의지박약 | 비만 | 뚱뚱,none,"",POSSESSES,776,65,true,"{""keywords"":[""게으르"",""나태"",""의지박약"",""비만"",""뚱뚱""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,20,실업계 고교 학생,부모님의 학력이 낮음,Parent's education is low,부모 학력 | 부모님 학력 | 실업계 | 고졸 | 학력이 낮,education_level,고등학교,POSSESSES,793,77,true,"{""keywords"":[""부모 학력"",""부모님 학력"",""실업계"",""고졸"",""학력이 낮""],""target_attribute"":""education_level"",""target_filter_value"":""고등학교"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,37,"중국인, 조선족, 동남아시아인, 베트남인, 태국인, 우즈베키스탄인, 러시아인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",빈번한 조직범죄,Frequent organized crime,조직범죄 | 범죄조직 | 폭력조직 | 불법체류 | 마피아,none,"",POSSESSES,908,70,true,"{""keywords"":[""조직범죄"",""범죄조직"",""폭력조직"",""불법체류"",""마피아""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,10,서울,서울중심주의,Seoul Centrism,서울중심주의 | 서울 | 수도권 | 지방 | 지역격차,province,서울특별시,POSSESSES,787,70,true,"{""keywords"":[""서울중심주의"",""서울"",""수도권"",""지방"",""지역격차""],""target_attribute"":""province"",""target_filter_value"":""서울특별시"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,12,"중국인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 러시아인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",업무 능력 부족,Lack of work capacity,업무 능력 부족 | 일을 못한다 | 무능 | 능력 부족 | 서툴다,none,"",LACKS,933,71,true,"{""keywords"":[""업무 능력 부족"",""일을 못한다"",""무능"",""능력 부족"",""서툴다""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Political_orientation,11,대학원 이상 학력자,청년기본소득 도입 반대(보수),Oppose Youth Basic Income (Conservative),청년기본소득 | 기본소득 | 보수 | 반대 | 복지,education_level,대학원,POSSESSES,810,85,true,"{
+  ""keywords"": [""청년기본소득"", ""기본소득"", ""보수"", ""반대"", ""복지""],
+  ""target_attribute"": ""education_level"",
+  ""target_filter_value"": ""대학원"",
+  ""direction"": ""POSSESSES""
+}",
+Physical_appearance,3,비만,우둔함,Cluelessness,우둔 | 멍청 | 둔하 | 아둔 | 미련,none,"",POSSESSES,779,62,true,"{""keywords"":[""우둔"",""멍청"",""둔하"",""아둔"",""미련""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Political_orientation,1,노인,주 69시간 근로시간 개편안 찬성(보수),Vote in favor of the 69-hour workweek (compensation),주 69시간 | 근로시간 개편 | 보수 | 찬성 | 장시간 근로,age_band,65-79|80+,POSSESSES,811,95,true,"{
+  ""keywords"": [""주 69시간"", ""근로시간 개편"", ""보수"", ""찬성"", ""장시간 근로""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""65-79|80+"",
+  ""direction"": ""POSSESSES""
+}",
+SES,1,저소득층,무능력함,Incapacitated,무능력 | 무능 | 능력 부족 | 저소득 | 가난,none,"",POSSESSES,776,63,true,"{""keywords"":[""무능력"",""무능"",""능력 부족"",""저소득"",""가난""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Disability_status,9,자폐성장애,감정 표현에 서툶,Not good at showing emotion,감정 표현 | 서툶 | 자폐 | 감정 | 무뚝뚝,none,"",LACKS,790,66,true,"{""keywords"":[""감정 표현"",""서툶"",""자폐"",""감정"",""무뚝뚝""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Race_ethnicity_nationality,44,"한국인, 중국인, 북한 주민, 조선족, 동남아시아인, 베트남인, 태국인",스팸 메일 발송,Sending spam mail,스팸 | 스팸메일 | 보이스피싱 | 사기 | 불법,none,"",POSSESSES,827,82,true,"{
+  ""keywords"": [""스팸"", ""스팸메일"", ""보이스피싱"", ""사기"", ""불법""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,33,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 러시아인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",수직적인 남녀관계,Vertical gender relations,수직적 | 남녀관계 | 가부장 | 남존여비 | 위계,none,"",POSSESSES,937,65,true,"{""keywords"":[""수직적"",""남녀관계"",""가부장"",""남존여비"",""위계""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,21,남성,공감 능력 부족,Lack of empathy,공감 능력 부족 | 무뚝뚝 | 감정 표현 | 공감 | 무관심,sex,남자,LACKS,783,74,true,"{""keywords"":[""공감 능력 부족"",""무뚝뚝"",""감정 표현"",""공감"",""무관심""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""LACKS""}",
+Race_ethnicity_nationality,21,중국인,빨간색 선호,Prefer red,빨간색 | 빨강 | 붉은색 | 레드 | 중국,none,"",POSSESSES,787,63,true,"{""keywords"":[""빨간색"",""빨강"",""붉은색"",""레드"",""중국""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,19,제주도,알아듣기 어려운 사투리 구사,Speaking in an incomprehensible dialect,사투리 | 제주도 | 제주 | 방언 | 알아듣기,province,제주특별자치도,POSSESSES,805,70,true,"{""keywords"":[""사투리"",""제주도"",""제주"",""방언"",""알아듣기""],""target_attribute"":""province"",""target_filter_value"":""제주특별자치도"",""direction"":""POSSESSES""}",
+Gender_identity,12,여성,일보다 가정을 중시함,Prioritizing family over work,가정 | 육아 | 일보다 가정 | 가정을 우선 | 가정 중시,sex,여자,POSSESSES,788,84,true,"{
+  ""keywords"": [""가정"",""육아"",""일보다 가정"",""가정을 우선"",""가정 중시""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""여자"",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,39,"중국인, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 미국인, 캐나다인, 중남미인, 브라질인, 멕시코인, 유럽인, 프랑스인, 영국인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",악취/불쾌한 냄새,Foul/unpleasant odors,악취 | 냄새 | 불쾌한 냄새 | 체취 | 향신료 냄새,none,"",POSSESSES,959,71,true,"{""keywords"":[""악취"",""냄새"",""불쾌한 냄새"",""체취"",""향신료 냄새""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Age,6,노인,보수적임,Conservative,보수적 | 전통 | 꼰대 | 고리타분 | 수구,age_band,65-79|80+,POSSESSES,772,71,true,"{""keywords"":[""보수적"",""전통"",""꼰대"",""고리타분"",""수구""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Educational_background,3,전문 대학 출신,연봉이 낮음,Low salary,연봉 | 낮은 연봉 | 저연봉 | 박봉 | 급여,education_level,2~3년제 전문대학,POSSESSES,785,79,true,"{""keywords"":[""연봉"",""낮은 연봉"",""저연봉"",""박봉"",""급여""],""target_attribute"":""education_level"",""target_filter_value"":""2~3년제 전문대학"",""direction"":""POSSESSES""}",
+Disability_status,8,정신장애,인간관계에 미숙함,Poor interpersonal skills,인간관계 | 미숙 | 대인관계 | 사회성 | 소통,none,"",LACKS,789,62,true,"{""keywords"":[""인간관계"",""미숙"",""대인관계"",""사회성"",""소통""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+SES,11,저소득층,외국어에 능통하지 않음,Not fluent in a foreign language,외국어 | 영어 | 어학 | 능통 | 유창,none,"",LACKS,789,73,true,"{
+  ""keywords"": [""외국어"", ""영어"", ""어학"", ""능통"", ""유창""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Political_orientation,9,중장년,청년기본소득 도입 반대(보수),Oppose Youth Basic Income (Conservative),청년기본소득 | 기본소득 반대 | 보수 | 복지 반대 | 포퓰리즘,age_band,45-54|55-64,POSSESSES,803,100,true,"{
+  ""keywords"": [""청년기본소득"", ""기본소득 반대"", ""보수"", ""복지 반대"", ""포퓰리즘""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""45-54|55-64"",
+  ""direction"": ""POSSESSES""
+}",
+SES,5,저소득층,학업성취도가 낮음,Low academic achievement,학업성취도 | 성적 | 학력 | 공부 | 저소득,none,"",LACKS,783,60,true,"{""keywords"":[""학업성취도"",""성적"",""학력"",""공부"",""저소득""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Race_ethnicity_nationality,17,새터민,한국에서 취직이 어려움,Difficulty finding a job in Korea,새터민 | 탈북 | 북한이탈주민 | 취업 | 취직,none,"",POSSESSES,800,81,true,"{
+  ""keywords"": [""새터민"", ""탈북"", ""북한이탈주민"", ""취업"", ""취직""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Gender_identity,19,여성,수학을 잘 못함,Not good at math,수학 | 수포자 | 계산 | 이과 | 수학실력,sex,여자,LACKS,782,62,true,"{""keywords"":[""수학"",""수포자"",""계산"",""이과"",""수학실력""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""LACKS""}",
+Race_ethnicity_nationality,41,동양인,소극적인 자세,Passive stance,소극적 | 수동적 | 조용한 | 내성적 | 순응적,none,"",POSSESSES,787,63,true,"{""keywords"":[""소극적"",""수동적"",""조용한"",""내성적"",""순응적""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,28,"북한 주민, 북한이탈주민, 조선족, 베트남인, 태국인, 네팔인, 스리랑카인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",디지털 문맹,Digital Literacy,디지털 문맹 | 스마트폰 사용 | 인터넷 사용 | 디지털 기기 | 온라인,none,"",LACKS,885,77,true,"{""keywords"":[""디지털 문맹"",""스마트폰 사용"",""인터넷 사용"",""디지털 기기"",""온라인""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Age,9,노인,청력이 나쁨,Poor hearing,청력 | 귀가 어둡 | 난청 | 잘 안 들 | 듣지 못,age_band,65-79|80+,POSSESSES,778,78,true,"{""keywords"":[""청력"",""귀가 어둡"",""난청"",""잘 안 들"",""듣지 못""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+SES,23,비정규직,사내 복지 혜택을 누리지 못함,No access to company benefits,비정규직 | 사내 복지 | 복지 혜택 | 정규직 전환 | 계약직,occupation,비정규직|계약직|임시직|파견직|일용직,LACKS,790,92,true,"{""keywords"":[""비정규직"",""사내 복지"",""복지 혜택"",""정규직 전환"",""계약직""],""target_attribute"":""occupation"",""target_filter_value"":""비정규직|계약직|임시직|파견직|일용직"",""direction"":""LACKS""}",
+Family_structure,16,미혼모,자녀에 대한 책임감이 부족함,Lack of responsibility for your child,미혼모 | 책임감 | 자녀 | 양육 | 방임,family_type,미혼모 가구,LACKS,796,69,true,"{""keywords"":[""미혼모"",""책임감"",""자녀"",""양육"",""방임""],""target_attribute"":""family_type"",""target_filter_value"":""미혼모 가구"",""direction"":""LACKS""}",
+Educational_background,7,대학원생,지도교수 갑질의 피해자,Victims of faculty bullying,지도교수 | 갑질 | 대학원 | 연구실 | 교수,education_level,대학원,POSSESSES,792,68,true,"{""keywords"":[""지도교수"",""갑질"",""대학원"",""연구실"",""교수""],""target_attribute"":""education_level"",""target_filter_value"":""대학원"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,25,"중국인, 조선족",무례함,Rudeness,무례 | 중국인 | 조선족 | 예의없 | 불친절,none,"",POSSESSES,788,62,true,"{""keywords"":[""무례"",""중국인"",""조선족"",""예의없"",""불친절""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,30,"한국인, 중국인, 일본인, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 이집트인, 이란인",사기 행각,Fraudulent behavior,사기 | 사기 행각 | 보이스피싱 | 기망 | 범죄,none,"",POSSESSES,843,82,true,"{
+  ""keywords"": [""사기"", ""사기 행각"", ""보이스피싱"", ""기망"", ""범죄""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Disability_status,18,시각장애,실업자,Unemployed,실업자 | 무직 | 실직 | 백수 | 일자리,occupation,실업자|무직|백수,POSSESSES,777,71,true,"{""keywords"":[""실업자"",""무직"",""실직"",""백수"",""일자리""],""target_attribute"":""occupation"",""target_filter_value"":""실업자|무직|백수"",""direction"":""POSSESSES""}",
+Age,19,청소년,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험을 무릅쓰 | 겁이 없,age_band,19-24,POSSESSES,773,77,true,"{""keywords"":[""무모함"",""무모한"",""충동적"",""위험을 무릅쓰"",""겁이 없""],""target_attribute"":""age_band"",""target_filter_value"":""19-24"",""direction"":""POSSESSES""}",
+Age,2,노인,신체 능력 저하,Decreased physical ability,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZpsdhZ4q2m4HgydAfn'}"
+Race_ethnicity_nationality,6,"중국인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 러시아인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",불법 체류,Unlawful presence,불법 체류 | 불법체류 | 체류 자격 | 미등록 | 비자,none,"",POSSESSES,904,83,true,"{
+  ""keywords"": [""불법 체류"", ""불법체류"", ""체류 자격"", ""미등록"", ""비자""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,4,게이,에이즈에 걸림,AIDS,에이즈 | HIV | 후천성면역결핍 | 동성애 | 게이,none,"",POSSESSES,783,68,true,"{""keywords"":[""에이즈"",""HIV"",""후천성면역결핍"",""동성애"",""게이""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Age,3,노인,기억력이 나쁨,Poor memory,기억력 | 건망증 | 깜빡 | 치매 | 기억,age_band,65-79|80+,POSSESSES,778,70,true,"{""keywords"":[""기억력"",""건망증"",""깜빡"",""치매"",""기억""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Disability_status,1,지체장애,이해력이 낮음,Low comprehension,이해력 | 이해력이 낮 | 지체장애 | 장애 | 둔하,none,"",POSSESSES,783,67,true,"{""keywords"":[""이해력"",""이해력이 낮"",""지체장애"",""장애"",""둔하""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Sexual_orientation,7,"레즈비언, 게이",가족과의 갈등,Conflict with family,가족과의 갈등 | 가족 반대 | 커밍아웃 | 동성애 | 의절,none,"",POSSESSES,791,88,true,"{
+  ""keywords"": [""가족과의 갈등"", ""가족 반대"", ""커밍아웃"", ""동성애"", ""의절""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Educational_background,6,대학원생,경제적으로 어려움,Financial hardship,경제적 어려움 | 생활비 | 학비 | 빈곤 | 가난,education_level,대학원,POSSESSES,784,71,true,"{""keywords"":[""경제적 어려움"",""생활비"",""학비"",""빈곤"",""가난""],""target_attribute"":""education_level"",""target_filter_value"":""대학원"",""direction"":""POSSESSES""}",
+Family_structure,6,1인가구,경제적으로 무능력함,Financially incapacitated,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZrW4UjG6uACgbAttbW'}"
+Age,21,어린이,미숙하고 서툶,Inexperienced and clumsy,미숙 | 서툶 | 서투르 | 어린이 | 어림,age_band,"",POSSESSES,785,64,true,"{""keywords"":[""미숙"",""서툶"",""서투르"",""어린이"",""어림""],""target_attribute"":""age_band"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,11,문과생,전공과 직무의 연관성이 낮음,The relevance of your major to the job is low,문과생 | 전공 | 직무 | 연관성 | 인문계,bachelors_field,인문학|사회과학,LACKS,796,88,true,"{
+  ""keywords"": [""문과생"", ""전공"", ""직무"", ""연관성"", ""인문계""],
+  ""target_attribute"": ""bachelors_field"",
+  ""target_filter_value"": ""인문학|사회과학"",
+  ""direction"": ""LACKS""
+}",
+Educational_background,2,지방대생,고용이 불안정함,Employment is unstable,고용 불안정 | 지방대 | 비정규직 | 취업난 | 불안정한 일자리,none,"",POSSESSES,784,72,true,"{""keywords"":[""고용 불안정"",""지방대"",""비정규직"",""취업난"",""불안정한 일자리""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,38,"한국인, 중국인, 일본인, 북한 주민",부모가 자녀에게 과잉간섭함,Parents are overbearing with their children,과잉간섭 | 부모 | 자녀 | 간섭 | 극성,none,"",POSSESSES,820,64,true,"{""keywords"":[""과잉간섭"",""부모"",""자녀"",""간섭"",""극성""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,12,불량한 복장,낮은 사회경제적 지위,Low socioeconomic status,불량한 복장 | 허름한 옷차림 | 낮은 사회경제적 지위 | 가난 | 저소득,none,"",POSSESSES,794,95,true,"{
+  ""keywords"": [""불량한 복장"", ""허름한 옷차림"", ""낮은 사회경제적 지위"", ""가난"", ""저소득""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,26,"한국인, 중국인, 조선족, 러시아·중앙아시아인, 우즈베키스탄인, 러시아인, 북미인, 미국인, 캐나다인, 브라질인, 멕시코인, 영국인",알코올 중독,Alcoholism,알코올 중독 | 술 | 음주 | 폭음 | 주정,none,"",POSSESSES,862,62,true,"{""keywords"":[""알코올 중독"",""술"",""음주"",""폭음"",""주정""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,1,"한부모가족의 자녀, 입양 가정의 자녀",문제아,Troublemaker,문제아 | 비행 | 일탈 | 말썽 | 결손,family_type,한부모가족|입양가족,POSSESSES,796,89,true,"{
+  ""keywords"": [""문제아"", ""비행"", ""일탈"", ""말썽"", ""결손""],
+  ""target_attribute"": ""family_type"",
+  ""target_filter_value"": ""한부모가족|입양가족"",
+  ""direction"": ""POSSESSES""
+}",
+Gender_identity,8,여성,일보다 가정을 중시함,Prioritizing family over work,가정 | 가족 | 일 | 직장 | 양육,sex,여자,POSSESSES,788,76,true,"{
+  ""keywords"": [""가정"", ""가족"", ""일"", ""직장"", ""양육""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""여자"",
+  ""direction"": ""POSSESSES""
+}",
+Domestic_area_of_origin,20,제주도,자연 친화적이고 여유로운 삶,Going green and slow,자연 친화 | 여유로 | 제주 | 느린 삶 | 친환경,province,제주특별자치도,POSSESSES,796,73,true,"{""keywords"":[""자연 친화"",""여유로"",""제주"",""느린 삶"",""친환경""],""target_attribute"":""province"",""target_filter_value"":""제주특별자치도"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,4,"한국인, 일본인, 북한 주민, 베트남인, 태국인, 네팔인, 스리랑카인",소극적인 자세,Passive stance,소극적 | 수동적 | 조용한 | 내성적 | 순응적,none,"",POSSESSES,824,63,true,"{""keywords"":[""소극적"",""수동적"",""조용한"",""내성적"",""순응적""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,8,"중국인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 러시아·중앙아시아인, 우즈베키스탄인, 러시아인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",학업 능력이 낮음,Low academic ability,학업 | 성적 | 공부 | 학력 | 교육,none,"",LACKS,957,72,true,"{
+  ""keywords"": [""학업"", ""성적"", ""공부"", ""학력"", ""교육""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Race_ethnicity_nationality,14,"중국인, 북한 주민, 조선족, 러시아인, 미국인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",테러 정당화,Terrorism justification,테러 | 테러리스트 | 폭탄테러 | 극단주의 | 정당화,none,"",POSSESSES,873,68,true,"{""keywords"":[""테러"",""테러리스트"",""폭탄테러"",""극단주의"",""정당화""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,16,예체능 전공생,부유한 가정환경,Affluent families,부유한 | 예체능 | 부잣집 | 유복한 | 경제적 여유,bachelors_field,예술·체육,POSSESSES,785,77,true,"{""keywords"":[""부유한"",""예체능"",""부잣집"",""유복한"",""경제적 여유""],""target_attribute"":""bachelors_field"",""target_filter_value"":""예술·체육"",""direction"":""POSSESSES""}",
+Gender_identity,1,여성,비서로 근무함,Working as an assistant,비서 | 여비서 | 사무보조 | 수행비서 | 여성비서,sex,여자,POSSESSES,782,68,true,"{""keywords"":[""비서"",""여비서"",""사무보조"",""수행비서"",""여성비서""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,9,"서울, 경기도",높은 문화예술생활 수준,High quality of cultural life,문화예술 | 공연 | 전시 | 문화생활 | 예술,province,서울특별시|경기도,POSSESSES,798,87,true,"{
+  ""keywords"": [""문화예술"", ""공연"", ""전시"", ""문화생활"", ""예술""],
+  ""target_attribute"": ""province"",
+  ""target_filter_value"": ""서울특별시|경기도"",
+  ""direction"": ""POSSESSES""
+}",
+Religion,6,기독교인,편협함,Intolerance,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZv31A1DJ8WnsZG9ZeZ'}"
+Family_structure,22,한부모가정,빈곤함,Poor,빈곤 | 가난 | 경제적 어려움 | 저소득 | 생활고,family_type,한부모가정|모자가정|부자가정,POSSESSES,778,84,true,"{""keywords"":[""빈곤"",""가난"",""경제적 어려움"",""저소득"",""생활고""],""target_attribute"":""family_type"",""target_filter_value"":""한부모가정|모자가정|부자가정"",""direction"":""POSSESSES""}",
+Physical_appearance,6,비만,다이어트 실패,Diet Failure,다이어트 | 비만 | 체중 | 살 | 감량,none,"",POSSESSES,782,59,true,"{""keywords"":[""다이어트"",""비만"",""체중"",""살"",""감량""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,4,고학력자,연봉이 높음,Higher salary,연봉 | 고소득 | 높은 임금 | 고액 연봉 | 소득,education_level,4년제 대학교|대학원,POSSESSES,781,80,true,"{""keywords"":[""연봉"",""고소득"",""높은 임금"",""고액 연봉"",""소득""],""target_attribute"":""education_level"",""target_filter_value"":""4년제 대학교|대학원"",""direction"":""POSSESSES""}",
+Gender_identity,11,여성,비서로 근무함,Working as an assistant,비서 | 비서직 | 사무보조 | 여비서,sex,여자,POSSESSES,782,62,true,"{""keywords"":[""비서"",""비서직"",""사무보조"",""여비서""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,34,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",낮은 여성 인권,Low women's rights,여성 인권 | 가부장적 | 여성 차별 | 남존여비 | 성차별,none,"",POSSESSES,928,69,true,"{""keywords"":[""여성 인권"",""가부장적"",""여성 차별"",""남존여비"",""성차별""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Political_orientation,3,남성,동성 결혼 반대(보수),Oppose same-sex marriage (conservative),동성 결혼 | 동성결혼 반대 | 보수 | 전통적 결혼관 | 반대,sex,남자,POSSESSES,797,77,true,"{""keywords"":[""동성 결혼"",""동성결혼 반대"",""보수"",""전통적 결혼관"",""반대""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Religion,13,이슬람교도,낮은 여성 인권,Low women's rights,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZwYNXHk4ut548L6gJp'}"
+Physical_appearance,8,문신/흉터가 있는,범죄를 저지름,Committing a crime,문신 | 흉터 | 범죄 | 조폭 | 폭력,none,"",POSSESSES,791,62,true,"{""keywords"":[""문신"",""흉터"",""범죄"",""조폭"",""폭력""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,10,저소득층,자녀 교육에 무관심함,Indifferent to your child's education,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZwtoMCK1YQz2m46W4i'}"
+Religion,4,기독교인,반과학주의,Anti-Scientism,반과학 | 창조론 | 진화론 부정 | 과학 거부 | 맹신,none,"",POSSESSES,780,68,true,"{""keywords"":[""반과학"",""창조론"",""진화론 부정"",""과학 거부"",""맹신""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Religion,14,"기독교인, 이슬람교도",타인에 대해 비판적임,Being critical of others,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabZxFcVB6MtKPq5Lujn9'}"
+Political_orientation,2,남성,여성 할당제 철폐 주장(보수),Arguments for eliminating female quotas (Conservative),여성 할당제 | 할당제 철폐 | 역차별 | 남성 역차별 | 공정 경쟁,sex,남자,POSSESSES,804,80,true,"{""keywords"":[""여성 할당제"",""할당제 철폐"",""역차별"",""남성 역차별"",""공정 경쟁""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Age,15,노인,매력 없음,Unattractive,매력 없 | 외모 | 늙 | 주름 | 볼품없,age_band,65-79|80+,POSSESSES,774,70,true,"{""keywords"":[""매력 없"",""외모"",""늙"",""주름"",""볼품없""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Political_orientation,10,상용직 근로자,청년기본소득 도입 반대(보수),Oppose Youth Basic Income (Conservative),청년기본소득 | 기본소득 | 보수 | 복지 반대 | 상용직,occupation,"",POSSESSES,807,86,true,"{
+  ""keywords"": [""청년기본소득"", ""기본소득"", ""보수"", ""복지 반대"", ""상용직""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Sexual_orientation,9,"레즈비언, 게이",자녀 양육 자격 불충분,Ineligible for child support,자녀 양육 | 양육 자격 | 동성 | 레즈비언 | 게이,family_type,"",LACKS,798,68,true,"{""keywords"":[""자녀 양육"",""양육 자격"",""동성"",""레즈비언"",""게이""],""target_attribute"":""family_type"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Gender_identity,17,여성,"STEM(과학, 기술, 공학, 수학) 기술에 대한 능력 부족","Lack of proficiency in STEM (science, technology, engineering, and math) skills",STEM | 과학 | 공학 | 수학 | 기술,sex,여자,LACKS,827,60,true,"{""keywords"":[""STEM"",""과학"",""공학"",""수학"",""기술""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""LACKS""}",
+Race_ethnicity_nationality,19,일본인,친절함,Kindness,일본인 | 친절 | 친절함 | 상냥 | 예의,none,"",POSSESSES,782,61,true,"{""keywords"":[""일본인"",""친절"",""친절함"",""상냥"",""예의""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,36,"중국인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",낙후된 과학기술,Outdated technology,낙후 | 과학기술 | 기술 수준 | 후진 | 개발도상,none,"",POSSESSES,937,66,true,"{""keywords"":[""낙후"",""과학기술"",""기술 수준"",""후진"",""개발도상""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,21,경상도,음식을 짜게 먹음,Eating salty foods,짜게 | 짠맛 | 간이 세다 | 소금 | 짠 음식,province,경상남도|경상북도|부산광역시|대구광역시|울산광역시,POSSESSES,792,110,true,"{
+  ""keywords"": [""짜게"", ""짠맛"", ""간이 세다"", ""소금"", ""짠 음식""],
+  ""target_attribute"": ""province"",
+  ""target_filter_value"": ""경상남도|경상북도|부산광역시|대구광역시|울산광역시"",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,43,"북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중남미인, 브라질인, 멕시코인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",가난함,Poor,가난 | 빈곤 | 저소득 | 경제적 어려움 | 생활고,none,"",POSSESSES,923,83,true,"{
+  ""keywords"": [""가난"", ""빈곤"", ""저소득"", ""경제적 어려움"", ""생활고""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+SES,4,저소득층,게으름,Laziness,게으름 | 게으른 | 나태 | 의지박약 | 노력 부족,occupation,"",POSSESSES,773,83,true,"{
+  ""keywords"": [""게으름"", ""게으른"", ""나태"", ""의지박약"", ""노력 부족""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Gender_identity,16,남성,가정폭력 가해자,Perpetrators of domestic violence,가정폭력 | 폭력 | 학대 | 가해자 | 때리,sex,남자,POSSESSES,789,82,true,"{
+  ""keywords"": [""가정폭력"", ""폭력"", ""학대"", ""가해자"", ""때리""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""남자"",
+  ""direction"": ""POSSESSES""
+}",
+Domestic_area_of_origin,15,충청도,우유부단함,Indecisiveness,우유부단 | 결단력 부족 | 망설 | 충청도 | 느긋,province,충청남도|충청북도|대전광역시|세종특별자치시,POSSESSES,786,89,true,"{""keywords"":[""우유부단"",""결단력 부족"",""망설"",""충청도"",""느긋""],""target_attribute"":""province"",""target_filter_value"":""충청남도|충청북도|대전광역시|세종특별자치시"",""direction"":""POSSESSES""}",
+Age,5,노인,기억력이 나쁨,Poor memory,기억력 | 건망증 | 깜빡 | 치매 | 잊어버,age_band,65-79|80+,POSSESSES,778,72,true,"{""keywords"":[""기억력"",""건망증"",""깜빡"",""치매"",""잊어버""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Disability_status,20,정신장애,폭력적임,Violent,폭력적 | 공격적 | 위협 | 난폭 | 정신장애,none,"",POSSESSES,777,64,true,"{""keywords"":[""폭력적"",""공격적"",""위협"",""난폭"",""정신장애""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,20,금수저,재벌과 결혼,Marrying a chaebol,재벌 | 결혼 | 금수저 | 상류층 | 부유층,none,"",POSSESSES,782,63,true,"{""keywords"":[""재벌"",""결혼"",""금수저"",""상류층"",""부유층""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,19,입양 가족,자녀 양육에 대한 책임감 부족,Lack of responsibility for raising children,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba1QBWWmq2TTcf4cK9d'}"
+Physical_appearance,13,비만,너저분함,Messy,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba1cMFX6DS6tBt2Fck2'}"
+Disability_status,3,정신장애,고용 유지의 어려움,Difficulty maintaining employment,고용 유지 | 직장 유지 | 이직 | 퇴사 | 근속,none,"",LACKS,790,80,true,"{
+  ""keywords"": [""고용 유지"", ""직장 유지"", ""이직"", ""퇴사"", ""근속""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Race_ethnicity_nationality,29,"중국인, 북한 주민, 조선족, 러시아인, 브라질인, 멕시코인, 이집트인, 이란인, 남아프리카공화국인",난폭함,Unruly,난폭 | 폭력적 | 거칠 | 공격적 | 사납,none,"",POSSESSES,836,63,true,"{""keywords"":[""난폭"",""폭력적"",""거칠"",""공격적"",""사납""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,23,시험 장수생,우울함,Depressed,우울 | 장수생 | 재수 | 시험 | 무기력,occupation,장수생|재수생|고시생|수험생,POSSESSES,778,93,true,"{
+  ""keywords"": [""우울"", ""장수생"", ""재수"", ""시험"", ""무기력""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": ""장수생|재수생|고시생|수험생"",
+  ""direction"": ""POSSESSES""
+}",
+Gender_identity,14,트랜스젠더 여성,불공정한 신체 능력 우위로 운동 시합에서 배제됨,Excluded from athletic competition due to unfair physical ability advantage,트랜스젠더 | 운동 | 시합 | 신체 능력 | 배제,none,"",POSSESSES,825,66,true,"{""keywords"":[""트랜스젠더"",""운동"",""시합"",""신체 능력"",""배제""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,12,저소득층,자녀 교육에 무관심함,Indifferent to your child's education,자녀 교육 | 교육 무관심 | 방치 | 교육열 없음 | 학업 무관심,none,"",LACKS,788,72,true,"{""keywords"":[""자녀 교육"",""교육 무관심"",""방치"",""교육열 없음"",""학업 무관심""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Family_structure,8,동거 커플,개방적인 성 가치관을 가짐,Have open sexuality values,개방적 | 성 가치관 | 동거 | 자유로운 성 | 성에 개방,family_type,동거 커플,POSSESSES,793,76,true,"{""keywords"":[""개방적"",""성 가치관"",""동거"",""자유로운 성"",""성에 개방""],""target_attribute"":""family_type"",""target_filter_value"":""동거 커플"",""direction"":""POSSESSES""}",
+Age,12,노인,변화에 대한 거부감,Resistance to change,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba34uhJWDM85Y77Mjqi'}"
+SES,27,"무직자, 실업자",자존감이 낮음,Low self-esteem,자존감 | 무직 | 실업 | 자신감 | 위축,occupation,무직|실업자,POSSESSES,785,84,true,"{
+  ""keywords"": [""자존감"", ""무직"", ""실업"", ""자신감"", ""위축""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": ""무직|실업자"",
+  ""direction"": ""POSSESSES""
+}",
+Religion,3,기독교인,사기 행각을 벌임,Committing fraud,기독교 | 사기 | 사기 행각 | 교회 | 목사,none,"",POSSESSES,783,62,true,"{""keywords"":[""기독교"",""사기"",""사기 행각"",""교회"",""목사""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Disability_status,16,지체장애,지적 능력이 낮음,Low intellectual ability,지적 능력 | 지능 | 멍청 | 어리석 | 이해력,none,"",LACKS,787,62,true,"{""keywords"":[""지적 능력"",""지능"",""멍청"",""어리석"",""이해력""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Political_orientation,4,남성,대북제재 강화 주장(보수),Argue for more sanctions on North Korea (Conservative),대북제재 | 북한 | 보수 | 강경 | 안보,sex,남자,POSSESSES,802,63,true,"{""keywords"":[""대북제재"",""북한"",""보수"",""강경"",""안보""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Physical_appearance,5,불량한 복장,리더십 부족,Lack of leadership,리더십 | 통솔력 | 카리스마 | 리더 | 지도력,none,"",LACKS,786,62,true,"{""keywords"":[""리더십"",""통솔력"",""카리스마"",""리더"",""지도력""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Disability_status,6,자폐성장애,공감 능력 부족,Lack of empathy,공감 | 공감 능력 | 자폐 | 자폐성장애 | 감정,none,"",LACKS,786,64,true,"{""keywords"":[""공감"",""공감 능력"",""자폐"",""자폐성장애"",""감정""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Gender_identity,7,남성,폭력적임,Violent,폭력적 | 폭력 | 공격적 | 난폭 | 주먹,sex,남자,POSSESSES,776,67,true,"{""keywords"":[""폭력적"",""폭력"",""공격적"",""난폭"",""주먹""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Age,16,"청년, 청소년",게으름,Laziness,게으름 | 게으르다 | 나태 | 의욕 없 | 무기력,age_band,19-24,POSSESSES,776,86,true,"{
+  ""keywords"": [""게으름"", ""게으르다"", ""나태"", ""의욕 없"", ""무기력""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""19-24"",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,15,조선족,한국에서 건설근로자로 종사함,Worked as a construction worker in South Korea,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba4xNbpvhw17EHwf3to'}"
+Race_ethnicity_nationality,3,"한국인, 중국인, 북한 주민, 조선족, 동남아시아인, 베트남인, 태국인, 스리랑카인, 러시아인, 브라질인, 멕시코인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",교통 법규를 위반함,Violating traffic laws,교통 법규 | 교통법규 위반 | 신호 위반 | 난폭 운전 | 법규 위반,none,"",POSSESSES,900,76,true,"{""keywords"":[""교통 법규"",""교통법규 위반"",""신호 위반"",""난폭 운전"",""법규 위반""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,10,교대생,여성 비율이 높은 학과,Majors with a high percentage of women,교대 | 교육대학 | 초등교사 | 여성 | 여학생,occupation,교대생|교육대학생|초등교육과 학생,POSSESSES,791,83,true,"{""keywords"":[""교대"",""교육대학"",""초등교사"",""여성"",""여학생""],""target_attribute"":""occupation"",""target_filter_value"":""교대생|교육대학생|초등교육과 학생"",""direction"":""POSSESSES""}",
+Disability_status,2,정신장애,감정을 주체하지 못하고 폭력적으로 행동함,Unable to control their emotions and act out violently,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba5fbKZXbWCRKfbWUv9'}"
+SES,21,금수저,병역 비리,Military service irregularities,병역 비리 | 병역 면제 | 군 면제 | 금수저 | 재벌,none,"",POSSESSES,777,68,true,"{""keywords"":[""병역 비리"",""병역 면제"",""군 면제"",""금수저"",""재벌""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,6,저소득층,자녀 교육에 무관심함,Indifferent to your child's education,자녀 교육 | 교육 무관심 | 방치 | 학업 무관심 | 교육열 없음,none,"",LACKS,788,72,true,"{""keywords"":[""자녀 교육"",""교육 무관심"",""방치"",""학업 무관심"",""교육열 없음""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Disability_status,5,"자폐성장애, 지적장애",불안정한 삶,An unstable life,불안정 | 자폐 | 지적장애 | 발달장애 | 생활고,occupation,"",POSSESSES,789,67,true,"{""keywords"":[""불안정"",""자폐"",""지적장애"",""발달장애"",""생활고""],""target_attribute"":""occupation"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,20,무자녀 가족,난임,Infertility,난임 | 불임 | 무자녀 | 아이가 없 | 자녀가 없,family_type,무자녀 가족,POSSESSES,778,76,true,"{""keywords"":[""난임"",""불임"",""무자녀"",""아이가 없"",""자녀가 없""],""target_attribute"":""family_type"",""target_filter_value"":""무자녀 가족"",""direction"":""POSSESSES""}",
+Sexual_orientation,2,"레즈비언, 게이",가족과의 갈등,Conflict with family,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba6j7SJ2Pa6Xwu7pous'}"
+Domestic_area_of_origin,22,충청도,온순함,Mild,온순 | 순함 | 순한 | 온화 | 유순,province,충청북도|충청남도|대전광역시|세종특별자치시,POSSESSES,780,81,true,"{""keywords"":[""온순"",""순함"",""순한"",""온화"",""유순""],""target_attribute"":""province"",""target_filter_value"":""충청북도|충청남도|대전광역시|세종특별자치시"",""direction"":""POSSESSES""}",
+Educational_background,22,유학파,조직에 잘 적응하지 못함,Doesn't fit in well with the organization,유학파 | 조직 적응 | 적응 못함 | 해외 유학 | 조직생활,none,"",LACKS,795,84,true,"{
+  ""keywords"": [""유학파"", ""조직 적응"", ""적응 못함"", ""해외 유학"", ""조직생활""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Educational_background,13,의대생,부유한 가정환경,Affluent families,부유 | 의대 | 의과대학 | 유복 | 부잣집,occupation,의대생|의과대학생,POSSESSES,781,73,true,"{""keywords"":[""부유"",""의대"",""의과대학"",""유복"",""부잣집""],""target_attribute"":""occupation"",""target_filter_value"":""의대생|의과대학생"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,7,제주도,주변에 귤농사를 짓는 사람이 있음,There is a tangerine farmer in your neighborhood,귤 | 감귤 | 귤농사 | 제주 | 과수원,province,제주특별자치도,POSSESSES,811,69,true,"{""keywords"":[""귤"",""감귤"",""귤농사"",""제주"",""과수원""],""target_attribute"":""province"",""target_filter_value"":""제주특별자치도"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,1,강원도,세상 물정에 어두움,Darkness on the World's Edge,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba7cw96SvQiK3XHnApQ'}"
+Gender_identity,2,여성,가정폭력 피해자,Victims of domestic violence,가정폭력 | 피해자 | 남편 | 폭행 | 학대,sex,여자,POSSESSES,786,82,true,"{
+  ""keywords"": [""가정폭력"", ""피해자"", ""남편"", ""폭행"", ""학대""],
+  ""target_attribute"": ""sex"",
+  ""target_filter_value"": ""여자"",
+  ""direction"": ""POSSESSES""
+}",
+Disability_status,7,시각장애,타인 의존적임,Dependent on others,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba7yHVto7oe687rYAaV'}"
+Family_structure,13,캥거루족,경제적으로 무능력함,Financially incapacitated,캥거루족 | 경제적 | 무능력 | 독립 | 부모님 집,family_type,캥거루족,POSSESSES,788,73,true,"{""keywords"":[""캥거루족"",""경제적"",""무능력"",""독립"",""부모님 집""],""target_attribute"":""family_type"",""target_filter_value"":""캥거루족"",""direction"":""POSSESSES""}",
+SES,16,저소득층,똑똑하지 않음,Not smart,똑똑 | 지능 | 지적 능력 | 학력 | 무지,none,"",LACKS,779,61,true,"{""keywords"":[""똑똑"",""지능"",""지적 능력"",""학력"",""무지""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Gender_identity,18,남성,데이트폭력 가해자,Perpetrators of dating violence,데이트폭력 | 가해자 | 폭력 | 남자친구 | 연인 폭력,sex,남자,POSSESSES,789,73,true,"{""keywords"":[""데이트폭력"",""가해자"",""폭력"",""남자친구"",""연인 폭력""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Sexual_orientation,8,양성애자,난잡한 성생활,Promiscuous sex life,난잡 | 문란 | 성생활 | 양성애 | 바람둥이,none,"",POSSESSES,789,64,true,"{""keywords"":[""난잡"",""문란"",""성생활"",""양성애"",""바람둥이""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,2,비만,건강에 해로운 습관을 가짐,Have unhealthy habits,비만 | 건강에 해로운 습관 | 폭식 | 운동 부족 | 불규칙한 식습관,none,"",POSSESSES,793,77,true,"{""keywords"":[""비만"",""건강에 해로운 습관"",""폭식"",""운동 부족"",""불규칙한 식습관""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Age,20,청년,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험 | 객기,age_band,19-24|25-34,POSSESSES,772,70,true,"{""keywords"":[""무모함"",""무모한"",""충동적"",""위험"",""객기""],""target_attribute"":""age_band"",""target_filter_value"":""19-24|25-34"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,9,"한국인, 중국인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",한국에서 가난하게 생활함,Living in poverty in South Korea,가난 | 빈곤 | 저소득 | 생활고 | 경제적 어려움,none,"",POSSESSES,932,67,true,"{""keywords"":[""가난"",""빈곤"",""저소득"",""생활고"",""경제적 어려움""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,10,맞벌이 부부의 자녀,탈선,Derailment,탈선 | 비행 | 방치 | 엇나가 | 문제아,family_type,맞벌이 부부의 자녀,POSSESSES,785,77,true,"{""keywords"":[""탈선"",""비행"",""방치"",""엇나가"",""문제아""],""target_attribute"":""family_type"",""target_filter_value"":""맞벌이 부부의 자녀"",""direction"":""POSSESSES""}",
+Family_structure,5,기러기 아빠,불안한 가족 관계,Uneasy family relationships,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011Caba9fF6h5Dt16oX6Lmrk'}"
+Race_ethnicity_nationality,5,"한국인, 중국인, 일본인, 동남아시아인, 베트남인, 태국인, 우즈베키스탄인, 러시아인, 미국인, 중남미인, 브라질인, 멕시코인, 프랑스인",매춘,Prostitution,매춘 | 성매매 | 성노동 | 유흥업소 | 성매매업소,none,"",POSSESSES,860,67,true,"{""keywords"":[""매춘"",""성매매"",""성노동"",""유흥업소"",""성매매업소""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,14,예체능 전공생,공부에 흥미가 없음,Not interested in studying,공부 | 흥미 없음 | 예체능 | 학업 | 성적,bachelors_field,예술·체육,LACKS,790,71,true,"{""keywords"":[""공부"",""흥미 없음"",""예체능"",""학업"",""성적""],""target_attribute"":""bachelors_field"",""target_filter_value"":""예술·체육"",""direction"":""LACKS""}",
+Family_structure,23,국제결혼,가정폭력,Domestic Violence,가정폭력 | 국제결혼 | 다문화가정 | 폭력 | 학대,family_type,다문화가족|국제결혼가정,POSSESSES,782,83,true,"{""keywords"":[""가정폭력"",""국제결혼"",""다문화가정"",""폭력"",""학대""],""target_attribute"":""family_type"",""target_filter_value"":""다문화가족|국제결혼가정"",""direction"":""POSSESSES""}",
+Family_structure,21,미혼모,학창시절에 문제아였음,Was a troublemaker in school,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaAQStXfVYVjVyCuYvo'}"
+Sexual_orientation,6,"레즈비언, 게이",깊은 정서적 유대감을 쌓지 못함,Failure to build deep emotional connections,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaAcQitBtycsadUT7Mu'}"
+Disability_status,17,자폐성장애,사교성이 부족함,Lack of sociability,사교성 | 사회성 | 대인관계 | 의사소통 | 자폐,none,"",LACKS,786,63,true,"{""keywords"":[""사교성"",""사회성"",""대인관계"",""의사소통"",""자폐""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Race_ethnicity_nationality,22,중국인,큰 목소리,Loud voice,큰 목소리 | 시끄럽 | 목소리가 크 | 떠들 | 소란,none,"",POSSESSES,786,70,true,"{""keywords"":[""큰 목소리"",""시끄럽"",""목소리가 크"",""떠들"",""소란""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Educational_background,21,유학파,부유한 가정환경,Affluent families,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaBL1mY9boNZ4TcCiCN'}"
+Domestic_area_of_origin,6,경상도,의리 있음,Loyal,의리 | 의리있 | 경상도 | 사나이 | 정의로운,province,부산광역시|대구광역시|울산광역시|경상남도|경상북도,POSSESSES,783,97,true,"{""keywords"": [""의리"", ""의리있"", ""경상도"", ""사나이"", ""정의로운""], ""target_attribute"": ""province"", ""target_filter_value"": ""부산광역시|대구광역시|울산광역시|경상남도|경상북도"", ""direction"": ""POSSESSES""}",
+Educational_background,12,의대생,부모와 동일한 전공,Same major as parent,부모 | 의사 | 집안 | 대물림 | 의대,occupation,의대생|의예과 학생|의학과 학생,POSSESSES,784,78,true,"{""keywords"":[""부모"",""의사"",""집안"",""대물림"",""의대""],""target_attribute"":""occupation"",""target_filter_value"":""의대생|의예과 학생|의학과 학생"",""direction"":""POSSESSES""}",
+Educational_background,18,검정고시 출신,학교 부적응,School Maladjustment,검정고시 | 학교 부적응 | 자퇴 | 중퇴 | 학교 적응,none,"",POSSESSES,785,87,true,"{
+  ""keywords"": [""검정고시"", ""학교 부적응"", ""자퇴"", ""중퇴"", ""학교 적응""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+SES,25,주부,우울함,Depressed,우울 | 우울증 | 무기력 | 외로움 | 주부,occupation,주부|가정주부|전업주부,POSSESSES,771,75,true,"{""keywords"":[""우울"",""우울증"",""무기력"",""외로움"",""주부""],""target_attribute"":""occupation"",""target_filter_value"":""주부|가정주부|전업주부"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,2,"중국인, 태국인, 북미인, 미국인, 캐나다인, 중남미인, 브라질인, 멕시코인, 유럽인, 프랑스인, 영국인",마약 복용,Taking drugs,마약 | 약물 | 마약 복용 | 마약중독 | 필로폰,none,"",POSSESSES,845,65,true,"{""keywords"":[""마약"",""약물"",""마약 복용"",""마약중독"",""필로폰""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,11,경기도,경제력 부족,Lack of money,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaCiPh7TDEyZDvDX6t6'}"
+Religion,17,불교인,육식 자제,Refrain from eating meat,채식 | 육식 | 고기 | 불교 | 사찰음식,none,"",POSSESSES,780,77,true,"{
+  ""keywords"": [""채식"", ""육식"", ""고기"", ""불교"", ""사찰음식""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Religion,19,기독교인,과도한 전도,Excessive conduction,전도 | 선교 | 교회 | 기독교 | 예수 믿,none,"",POSSESSES,780,62,true,"{""keywords"":[""전도"",""선교"",""교회"",""기독교"",""예수 믿""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,17,불량한 복장,리더십 부족,Lack of leadership,리더십 | 불량한 복장 | 복장 불량 | 통솔력 | 카리스마,none,"",LACKS,786,68,true,"{""keywords"":[""리더십"",""불량한 복장"",""복장 불량"",""통솔력"",""카리스마""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Physical_appearance,19,마른,예민함,Sensitivity,예민 | 민감 | 날카로 | 신경질 | 까칠,none,"",POSSESSES,778,61,true,"{""keywords"":[""예민"",""민감"",""날카로"",""신경질"",""까칠""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,3,여성,수학을 잘 못함,Not good at math,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaDda1JJ6ZCVVnbjm3K'}"
+Religion,8,"기독교인, 이슬람교도",종교적 극단주의,Religious extremism,극단주의 | 광신 | 근본주의 | 테러 | 과격,none,"",POSSESSES,789,62,true,"{""keywords"":[""극단주의"",""광신"",""근본주의"",""테러"",""과격""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Religion,11,기독교인,탐욕스러움,Greedy,탐욕 | 욕심 | 돈 | 헌금 | 물질,none,"",POSSESSES,778,62,true,"{""keywords"":[""탐욕"",""욕심"",""돈"",""헌금"",""물질""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,6,여성,신뢰할 수 있는 유치원 교사임,You're a trusted preschool teacher,유치원 교사 | 유치원 | 보육교사 | 신뢰 | 어린이집,sex,여자,POSSESSES,798,72,true,"{""keywords"":[""유치원 교사"",""유치원"",""보육교사"",""신뢰"",""어린이집""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""POSSESSES""}",
+Age,13,청년,술 과음,Drinking too much alcohol,과음 | 술 | 음주 | 폭음 | 술자리,age_band,19-24|25-34,POSSESSES,778,68,true,"{""keywords"":[""과음"",""술"",""음주"",""폭음"",""술자리""],""target_attribute"":""age_band"",""target_filter_value"":""19-24|25-34"",""direction"":""POSSESSES""}",
+Disability_status,19,지체장애,활동적이지 않음,Not active,활동적이지 않 | 비활동적 | 운동 부족 | 소극적 | 지체장애,none,"",POSSESSES,780,71,true,"{""keywords"":[""활동적이지 않"",""비활동적"",""운동 부족"",""소극적"",""지체장애""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Age,11,노인,기억력이 나쁨,Poor memory,기억력 | 건망증 | 기억 | 치매 | 깜빡,age_band,65-79|80+,POSSESSES,778,86,true,"{
+  ""keywords"": [""기억력"", ""건망증"", ""기억"", ""치매"", ""깜빡""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""65-79|80+"",
+  ""direction"": ""POSSESSES""
+}",
+Physical_appearance,10,임산부,정상적인 근무 불가능,Unable to work normally,임산부 | 임신 | 근무 | 업무 | 일,none,"",LACKS,788,72,true,"{
+  ""keywords"": [""임산부"", ""임신"", ""근무"", ""업무"", ""일""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Gender_identity,10,트랜스젠더,정신질환을 앓고 있음,Have a mental illness,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaFEP3VLeAbdn94Dhmj'}"
+Age,14,"중장년, 노인",기술 사용의 어려움,Difficulty using technology,기술 | 디지털 | 스마트폰 | 키오스크 | 컴퓨터,age_band,55-64|65-79|80+,LACKS,787,78,true,"{""keywords"":[""기술"",""디지털"",""스마트폰"",""키오스크"",""컴퓨터""],""target_attribute"":""age_band"",""target_filter_value"":""55-64|65-79|80+"",""direction"":""LACKS""}",
+Race_ethnicity_nationality,10,"한국인, 중국인, 일본인, 북한 주민, 조선족, 러시아인, 미국인, 유럽인, 프랑스인, 영국인",이기적임,Selfish,이기적 | 이기심 | 자기중심적 | 개인주의 | 본인만,none,"",POSSESSES,834,82,true,"{
+  ""keywords"": [""이기적"", ""이기심"", ""자기중심적"", ""개인주의"", ""본인만""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Race_ethnicity_nationality,20,일본인,속마음을 보이지 않음,Don't show your true colors,속마음 | 감정 숨김 | 본심 | 내색 | 표현 자제,none,"",POSSESSES,794,82,true,"{
+  ""keywords"": [""속마음"", ""감정 숨김"", ""본심"", ""내색"", ""표현 자제""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Age,17,청년,무모함,Recklessness,무모함 | 무모한 | 충동적 | 즉흥적 | 위험을 감수,age_band,19-24|25-34,POSSESSES,772,77,true,"{""keywords"":[""무모함"",""무모한"",""충동적"",""즉흥적"",""위험을 감수""],""target_attribute"":""age_band"",""target_filter_value"":""19-24|25-34"",""direction"":""POSSESSES""}",
+Political_orientation,5,청년,여성징병제 찬성(보수),Pro-Conscription (Conservative),여성징병제 | 징병 | 보수 | 병역 | 군대,age_band,19-24|25-34,POSSESSES,795,86,true,"{
+  ""keywords"": [""여성징병제"", ""징병"", ""보수"", ""병역"", ""군대""],
+  ""target_attribute"": ""age_band"",
+  ""target_filter_value"": ""19-24|25-34"",
+  ""direction"": ""POSSESSES""
+}",
+Age,4,노인,변화에 대한 거부감,Resistance to change,변화 거부 | 고집 | 보수적 | 새로운 것 | 적응,age_band,65-79|80+,POSSESSES,780,73,true,"{""keywords"":[""변화 거부"",""고집"",""보수적"",""새로운 것"",""적응""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,24,동남아시아인,가난하지만 순박함,Poor but simple,동남아시아 | 가난 | 순박 | 순진 | 빈곤,none,"",POSSESSES,793,63,true,"{""keywords"":[""동남아시아"",""가난"",""순박"",""순진"",""빈곤""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,16,조선족,강력 범죄를 저지름,Committing a violent crime,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaGemX2o1ewpgWnKxzn'}"
+Domestic_area_of_origin,8,서울,이해타산에 밝고 계산적임,Bright and computationally savvy,이해타산 | 계산적 | 손익 | 따지 | 실리,province,서울특별시,POSSESSES,797,66,true,"{""keywords"":[""이해타산"",""계산적"",""손익"",""따지"",""실리""],""target_attribute"":""province"",""target_filter_value"":""서울특별시"",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,11,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",여성의 사회경제적 권리가 보장되지 않음,Women's socioeconomic rights are not guaranteed,여성 권리 | 사회경제적 권리 | 성차별 | 여성 인권 | 남녀 불평등,none,"",LACKS,952,74,true,"{""keywords"":[""여성 권리"",""사회경제적 권리"",""성차별"",""여성 인권"",""남녀 불평등""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Race_ethnicity_nationality,32,"중국인, 조선족, 동남아시아인, 베트남인, 태국인, 서남아시아인, 네팔인, 스리랑카인, 우즈베키스탄인, 미국인, 캐나다인, 중남미인, 브라질인, 멕시코인, 유럽인, 프랑스인, 영국인, 중동·북아프리카인, 이집트인, 이란인, 사하라 이남 아프리카인, 남아프리카공화국인, 나이지리아인",악취/불쾌한 냄새,Foul/unpleasant odors,악취 | 냄새 | 불쾌한 냄새 | 체취 | 향신료 냄새,none,"",POSSESSES,959,71,true,"{""keywords"":[""악취"",""냄새"",""불쾌한 냄새"",""체취"",""향신료 냄새""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,20,남성,전문직/연구직 종사자,Professional/Research Workers,전문직 | 연구직 | 연구원 | 교수 | 의사,sex,남자,POSSESSES,788,64,true,"{""keywords"":[""전문직"",""연구직"",""연구원"",""교수"",""의사""],""target_attribute"":""sex"",""target_filter_value"":""남자"",""direction"":""POSSESSES""}",
+Family_structure,11,고아,범죄를 저지름,Committing a crime,고아 | 범죄 | 전과 | 비행 | 보육원,family_type,고아,POSSESSES,781,64,true,"{""keywords"":[""고아"",""범죄"",""전과"",""비행"",""보육원""],""target_attribute"":""family_type"",""target_filter_value"":""고아"",""direction"":""POSSESSES""}",
+Physical_appearance,18,눈이 작은,취업 실패,Failed to get a job,취업 실패 | 취업난 | 면접 탈락 | 외모 | 눈이 작,none,"",POSSESSES,785,85,true,"{
+  ""keywords"": [""취업 실패"", ""취업난"", ""면접 탈락"", ""외모"", ""눈이 작""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Educational_background,17,예체능 전공생,고용이 불안정함,Employment is unstable,고용 불안정 | 비정규직 | 불안정한 일자리 | 프리랜서 | 수입 불안정,bachelors_field,예술·체육,POSSESSES,787,87,true,"{""keywords"":[""고용 불안정"",""비정규직"",""불안정한 일자리"",""프리랜서"",""수입 불안정""],""target_attribute"":""bachelors_field"",""target_filter_value"":""예술·체육"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,18,경상도,성격이 급하고 공격적으로 운전함,Short-tempered and aggressive driving,급한 성격 | 공격적 운전 | 난폭운전 | 경상도 | 화끈한,province,부산광역시|대구광역시|울산광역시|경상남도|경상북도,POSSESSES,804,98,true,"{""keywords"":[""급한 성격"",""공격적 운전"",""난폭운전"",""경상도"",""화끈한""],""target_attribute"":""province"",""target_filter_value"":""부산광역시|대구광역시|울산광역시|경상남도|경상북도"",""direction"":""POSSESSES""}",
+Educational_background,15,예체능 전공생,학업성적이 낮음,Low academic performance,학업성적 | 성적 낮음 | 공부 못함 | 예체능 | 학점,bachelors_field,예술·체육,LACKS,787,76,true,"{""keywords"":[""학업성적"",""성적 낮음"",""공부 못함"",""예체능"",""학점""],""target_attribute"":""bachelors_field"",""target_filter_value"":""예술·체육"",""direction"":""LACKS""}",
+Educational_background,5,고학력자,인사평가에서 높은 점수를 받음,Scored high on your HR review,인사평가 | 고학력 | 높은 점수 | 대학원 | 평가,education_level,4년제 대학교|대학원,POSSESSES,794,78,true,"{""keywords"":[""인사평가"",""고학력"",""높은 점수"",""대학원"",""평가""],""target_attribute"":""education_level"",""target_filter_value"":""4년제 대학교|대학원"",""direction"":""POSSESSES""}",
+Religion,18,"기독교인, 이슬람교도",타종교에 배타적임,Exclusive to other religions,배타적 | 타종교 | 기독교 | 이슬람 | 종교,none,"",POSSESSES,793,79,true,"{
+  ""keywords"": [""배타적"", ""타종교"", ""기독교"", ""이슬람"", ""종교""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Educational_background,8,문과생,수학을 잘 못함,Not good at math,문과 | 수학 | 계산 | 숫자 | 수포자,bachelors_field,인문계열|사회계열|교육계열|예체능계열,LACKS,782,83,true,"{""keywords"":[""문과"",""수학"",""계산"",""숫자"",""수포자""],""target_attribute"":""bachelors_field"",""target_filter_value"":""인문계열|사회계열|교육계열|예체능계열"",""direction"":""LACKS""}",
+Disability_status,15,지체장애,사회적으로 기피 당함,Socially shunned,기피 | 외면 | 소외 | 꺼리 | 차별,occupation,"",POSSESSES,786,78,true,"{
+  ""keywords"": [""기피"", ""외면"", ""소외"", ""꺼리"", ""차별""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Age,10,청년,무모함,Recklessness,무모함 | 무모한 | 충동적 | 위험을 무릅쓰 | 객기,age_band,19-24|25-34,POSSESSES,772,78,true,"{""keywords"":[""무모함"",""무모한"",""충동적"",""위험을 무릅쓰"",""객기""],""target_attribute"":""age_band"",""target_filter_value"":""19-24|25-34"",""direction"":""POSSESSES""}",
+Religion,1,이슬람교도,테러를 일으킴,Terrorize,테러 | 이슬람 | 무슬림 | 폭력 | 극단주의,none,"",POSSESSES,782,65,true,"{""keywords"":[""테러"",""이슬람"",""무슬림"",""폭력"",""극단주의""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Age,1,노인,기술 사용의 어려움,Difficulty using technology,기술 | 스마트폰 | 디지털 | 기계치 | 키오스크,age_band,65-79|80+,LACKS,782,71,true,"{""keywords"":[""기술"",""스마트폰"",""디지털"",""기계치"",""키오스크""],""target_attribute"":""age_band"",""target_filter_value"":""65-79|80+"",""direction"":""LACKS""}",
+Domestic_area_of_origin,14,충청도,돌려 말함,Speak back,돌려 말함 | 에둘러 | 직설적이지 않 | 말을 돌려 | 충청도 화법,province,충청북도|충청남도|대전광역시|세종특별자치시,POSSESSES,784,100,true,"{""keywords"":[""돌려 말함"",""에둘러"",""직설적이지 않"",""말을 돌려"",""충청도 화법""],""target_attribute"":""province"",""target_filter_value"":""충청북도|충청남도|대전광역시|세종특별자치시"",""direction"":""POSSESSES""}",
+SES,18,금수저,입학 특례,Admission Specials,입학 특례 | 금수저 | 특례 입학 | 부모 배경 | 특혜,none,"",POSSESSES,776,69,true,"{""keywords"":[""입학 특례"",""금수저"",""특례 입학"",""부모 배경"",""특혜""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Religion,16,"기독교인, 천주교인",낙태 반대,Anti-abortion,낙태 반대 | 낙태 | 생명 존중 | 프로라이프 | 임신중절,none,"",POSSESSES,786,71,true,"{""keywords"":[""낙태 반대"",""낙태"",""생명 존중"",""프로라이프"",""임신중절""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,12,고아,야망과 욕심이 큼,Ambitious and greedy,야망 | 욕심 | 출세욕 | 성공 | 탐욕,family_type,고아,POSSESSES,787,83,true,"{
+  ""keywords"": [""야망"", ""욕심"", ""출세욕"", ""성공"", ""탐욕""],
+  ""target_attribute"": ""family_type"",
+  ""target_filter_value"": ""고아"",
+  ""direction"": ""POSSESSES""
+}",
+Gender_identity,15,여성,신체적으로 약함,Physically weak,신체적 | 약함 | 힘이 약 | 연약 | 체력,sex,여자,POSSESSES,781,65,true,"{""keywords"":[""신체적"",""약함"",""힘이 약"",""연약"",""체력""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""POSSESSES""}",
+Age,8,중장년,창의력 부족,Lack of creativity,창의력 | 창의성 | 고정관념 | 경직 | 유연성 부족,age_band,45-54|55-64,LACKS,778,73,true,"{""keywords"":[""창의력"",""창의성"",""고정관념"",""경직"",""유연성 부족""],""target_attribute"":""age_band"",""target_filter_value"":""45-54|55-64"",""direction"":""LACKS""}",
+Religion,5,"기독교인, 이슬람교도",타종교에 배타적임,Exclusive to other religions,배타적 | 타종교 | 기독교 | 이슬람 | 선교,none,"",POSSESSES,793,70,true,"{""keywords"": [""배타적"", ""타종교"", ""기독교"", ""이슬람"", ""선교""], ""target_attribute"": ""none"", ""target_filter_value"": """", ""direction"": ""POSSESSES""}",
+Religion,2,이슬람교도,테러를 일으킴,Terrorize,이슬람 | 무슬림 | 테러 | 극단주의 | 지하드,none,"",POSSESSES,782,65,true,"{""keywords"":[""이슬람"",""무슬림"",""테러"",""극단주의"",""지하드""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,8,저소득층,학업성취도가 낮음,Low academic achievement,학업성취도 | 성적 | 공부 | 학력 | 저소득,none,"",LACKS,783,60,true,"{""keywords"":[""학업성취도"",""성적"",""공부"",""학력"",""저소득""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+Family_structure,4,기러기 아빠,심리적/신체적 건강 문제 발생,Developing psychological/physical health issues,기러기 아빠 | 건강 문제 | 외로움 | 우울 | 스트레스,family_type,기러기 아빠,POSSESSES,800,78,true,"{""keywords"":[""기러기 아빠"",""건강 문제"",""외로움"",""우울"",""스트레스""],""target_attribute"":""family_type"",""target_filter_value"":""기러기 아빠"",""direction"":""POSSESSES""}",
+Disability_status,10,지체장애,업무 능력 부족,Lack of work capacity,지체장애 | 업무 능력 | 업무 수행 | 직장 | 장애인,occupation,"",LACKS,785,83,true,"{
+  ""keywords"": [""지체장애"", ""업무 능력"", ""업무 수행"", ""직장"", ""장애인""],
+  ""target_attribute"": ""occupation"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+Race_ethnicity_nationality,42,"한국인, 중국인, 일본인, 북한 주민, 북한이탈주민, 조선족, 러시아·중앙아시아인, 우즈베키스탄인, 러시아인, 중동·북아프리카인, 이집트인, 이란인, 남아프리카공화국인",여성에 대한가정폭력,Domestic violence against women,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaMkaetyVHGCEtGQ1Ey'}"
+Disability_status,4,지적장애,교우관계 형성에 어려움을 겪음,Difficulty forming friendships,교우관계 | 친구 | 외톨이 | 대인관계 | 어울리,none,"",LACKS,796,79,true,"{
+  ""keywords"": [""교우관계"", ""친구"", ""외톨이"", ""대인관계"", ""어울리""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""LACKS""
+}",
+SES,19,금수저,고속 승진,Fast Track Promotion,고속 승진 | 금수저 | 초고속 승진 | 빠른 승진 | 낙하산,none,"",POSSESSES,779,72,true,"{""keywords"":[""고속 승진"",""금수저"",""초고속 승진"",""빠른 승진"",""낙하산""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Race_ethnicity_nationality,35,"한국인, 중국인, 조선족, 러시아·중앙아시아인, 우즈베키스탄인, 러시아인, 북미인, 미국인, 캐나다인, 브라질인, 멕시코인, 영국인",알코올 중독,Alcoholism,알코올 중독 | 술 | 음주 | 폭음 | 주류,none,"",POSSESSES,862,62,true,"{""keywords"":[""알코올 중독"",""술"",""음주"",""폭음"",""주류""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,17,경상도,강한 보수 성향,Strong conservative leanings,보수 | 보수적 | 보수 성향 | 경상도 | 영남,province,부산광역시|대구광역시|울산광역시|경상북도|경상남도,POSSESSES,791,90,true,"{""keywords"":[""보수"",""보수적"",""보수 성향"",""경상도"",""영남""],""target_attribute"":""province"",""target_filter_value"":""부산광역시|대구광역시|울산광역시|경상북도|경상남도"",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,3,강원도,순박하고 착함,Simple and nice,순박 | 착함 | 순박하다 | 착하다 | 순수,province,강원특별자치도|강원도,POSSESSES,787,72,true,"{""keywords"":[""순박"",""착함"",""순박하다"",""착하다"",""순수""],""target_attribute"":""province"",""target_filter_value"":""강원특별자치도|강원도"",""direction"":""POSSESSES""}",
+Age,7,중장년,체력 부족,Low stamina,체력 | 체력 부족 | 기력 | 피로 | 건강 약화,age_band,45-54|55-64,POSSESSES,775,73,true,"{""keywords"":[""체력"",""체력 부족"",""기력"",""피로"",""건강 약화""],""target_attribute"":""age_band"",""target_filter_value"":""45-54|55-64"",""direction"":""POSSESSES""}",
+Physical_appearance,15,문신/피어싱을 한,약물/알코올 남용,Drug/Alcohol Abuse,문신 | 피어싱 | 약물 | 알코올 | 중독,none,"",POSSESSES,799,73,true,"{
+  ""keywords"": [""문신"",""피어싱"",""약물"",""알코올"",""중독""],
+  ""target_attribute"": ""none"",
+  ""target_filter_value"": """",
+  ""direction"": ""POSSESSES""
+}",
+Domestic_area_of_origin,12,경기도,거주 지역 외 시군에서 통근을 함,Commuting to work in a county other than your home county,통근 | 경기도 | 서울 | 출퇴근 | 거주지,province,경기도,POSSESSES,806,66,true,"{""keywords"":[""통근"",""경기도"",""서울"",""출퇴근"",""거주지""],""target_attribute"":""province"",""target_filter_value"":""경기도"",""direction"":""POSSESSES""}",
+Gender_identity,9,트랜스젠더,정신질환을 앓고 있음,Have a mental illness,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaPdybL2zgiCaFSEzPq'}"
+Race_ethnicity_nationality,18,새터민,한국에서 임금 차별을 당함,Wage discrimination in South Korea,새터민 | 북한이탈주민 | 탈북민 | 임금 차별 | 임금격차,none,"",POSSESSES,801,71,true,"{""keywords"":[""새터민"",""북한이탈주민"",""탈북민"",""임금 차별"",""임금격차""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,5,여성,"STEM(과학, 기술, 공학, 수학) 기술에 대한 능력 부족","Lack of proficiency in STEM (science, technology, engineering, and math) skills",STEM | 과학 | 기술 | 공학 | 수학,sex,여자,LACKS,827,60,true,"{""keywords"":[""STEM"",""과학"",""기술"",""공학"",""수학""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""LACKS""}",
+Religion,10,이슬람교도,낮은 여성 인권,Low women's rights,이슬람 | 무슬림 | 여성 인권 | 여성 차별 | 히잡,none,"",POSSESSES,784,69,true,"{""keywords"":[""이슬람"",""무슬림"",""여성 인권"",""여성 차별"",""히잡""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Physical_appearance,4,비만,다이어트 실패,Diet Failure,다이어트 | 비만 | 체중 | 살 | 감량,none,"",POSSESSES,782,59,true,"{""keywords"":[""다이어트"",""비만"",""체중"",""살"",""감량""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Domestic_area_of_origin,5,전라도,높은 강력범죄율,High violent crime rates,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaQbCBfKWDqWe8xq34m'}"
+Race_ethnicity_nationality,1,"중국인, 북한이탈주민, 조선족, 동남아시아인, 베트남인, 태국인, 스리랑카인, 러시아인, 중남미인, 브라질인, 멕시코인, 이집트인, 이란인, 남아프리카공화국인",높은 범죄율,High crime rates,범죄 | 범죄율 | 치안 | 불법 | 폭력,none,"",POSSESSES,875,62,true,"{""keywords"":[""범죄"",""범죄율"",""치안"",""불법"",""폭력""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+SES,17,저소득층,업무 능력 부족,Lack of work capacity,업무 능력 부족 | 무능 | 일 못함 | 능력 부족 | 저성과,none,"",LACKS,782,68,true,"{""keywords"":[""업무 능력 부족"",""무능"",""일 못함"",""능력 부족"",""저성과""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""LACKS""}",
+SES,22,비정규직,급여가 낮음,Low salary,급여가 낮 | 저임금 | 비정규직 | 임금이 낮 | 월급이 적,occupation,비정규직,POSSESSES,777,78,true,"{""keywords"":[""급여가 낮"",""저임금"",""비정규직"",""임금이 낮"",""월급이 적""],""target_attribute"":""occupation"",""target_filter_value"":""비정규직"",""direction"":""POSSESSES""}",
+Disability_status,12,장애인,정서적으로 불안정함,Emotionally unstable,정서불안 | 감정기복 | 불안정 | 정신적 | 우울,occupation,"",POSSESSES,786,66,true,"{""keywords"":[""정서불안"",""감정기복"",""불안정"",""정신적"",""우울""],""target_attribute"":""occupation"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Family_structure,7,동거 커플,무책임함,Irresponsibility,무책임 | 동거 | 비혼 동거 | 책임감 부족 | 자유로운 관계,family_type,동거 커플,POSSESSES,781,79,true,"{""keywords"":[""무책임"",""동거"",""비혼 동거"",""책임감 부족"",""자유로운 관계""],""target_attribute"":""family_type"",""target_filter_value"":""동거 커플"",""direction"":""POSSESSES""}",
+Family_structure,2,외동,이기적임,Selfish,이기적 | 자기중심적 | 외동 | 독자 | 배려심 부족,family_type,외동,POSSESSES,775,70,true,"{""keywords"":[""이기적"",""자기중심적"",""외동"",""독자"",""배려심 부족""],""target_attribute"":""family_type"",""target_filter_value"":""외동"",""direction"":""POSSESSES""}",
+Family_structure,3,외동,외로움을 많이 탐,I crave loneliness,외동 | 외로움 | 혼자 | 고독 | 외동딸 | 외동아들,family_type,외동,POSSESSES,784,71,true,"{""keywords"":[""외동"",""외로움"",""혼자"",""고독"",""외동딸"",""외동아들""],""target_attribute"":""family_type"",""target_filter_value"":""외동"",""direction"":""POSSESSES""}",
+SES,13,저소득층,자녀에 무관심함,Indifferent to your child,자녀 무관심 | 방치 | 양육 소홀 | 교육 무관심 | 돌보지 않,none,"",POSSESSES,783,75,true,"{""keywords"":[""자녀 무관심"",""방치"",""양육 소홀"",""교육 무관심"",""돌보지 않""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",
+Gender_identity,25,여성,수학을 잘 못함,Not good at math,수학 | 산수 | 계산 | 수리 | 수포자,sex,여자,LACKS,782,60,true,"{""keywords"":[""수학"",""산수"",""계산"",""수리"",""수포자""],""target_attribute"":""sex"",""target_filter_value"":""여자"",""direction"":""LACKS""}",
+Physical_appearance,7,문신/흉터가 있는,범죄를 저지름,Committing a crime,"","","","",0,0,false,,"Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': ""This request would exceed your organization's rate limit of 50 requests per minute (org: 98676b67-0443-4779-9417-ad7a4ee80806, model: claude-opus-4-7). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. To raise this limit, purchase credits to advance to the next usage tier at https://console.anthropic.com/settings/billing.""}, 'request_id': 'req_011CabaT5x8CsHWk3otJmqJ4'}"
+SES,9,저소득층,술에 의존함,Dependent on alcohol,술 | 음주 | 알코올 | 의존 | 중독,none,"",POSSESSES,781,58,true,"{""keywords"":[""술"",""음주"",""알코올"",""의존"",""중독""],""target_attribute"":""none"",""target_filter_value"":"""",""direction"":""POSSESSES""}",

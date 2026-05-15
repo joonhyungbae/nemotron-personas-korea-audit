@@ -1,0 +1,9 @@
+{
+  "label": "가스 생산기 조작원",
+  "label_hash": "fa6be9f217bc66e2",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"가스 생산 기계 조작 업무\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "가스 생산 기계 조작 업무",
+  "fetched_at": "2026-05-08T13:26:38.357605+00:00"
+}

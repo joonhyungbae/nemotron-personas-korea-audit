@@ -1,0 +1,9 @@
+{
+  "label": "국가행정 사무원",
+  "label_hash": "1f3725fa761bfabc",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"국가기관 일반 행정사무 담당 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "국가기관 일반 행정사무 담당 사무직",
+  "fetched_at": "2026-05-08T13:16:13.429905+00:00"
+}

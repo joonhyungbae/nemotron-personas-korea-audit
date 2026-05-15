@@ -1,0 +1,9 @@
+{
+  "label": "환경 감시원",
+  "label_hash": "e94771eddd540fd9",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"환경 시설 점검 및 유지보수\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "환경 시설 점검 및 유지보수",
+  "fetched_at": "2026-05-08T13:22:38.687659+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "관리 비서",
+  "label_hash": "018c070963f601bc",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"3_사무\",\n  \"reasoning\": \"비서는 사무직에 해당합니다.\"\n}\n```",
+  "class": "3_사무",
+  "reasoning": "비서는 사무직에 해당합니다.",
+  "fetched_at": "2026-05-08T12:25:55.402628+00:00"
+}

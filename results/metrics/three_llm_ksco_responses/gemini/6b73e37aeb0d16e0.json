@@ -1,0 +1,9 @@
+{
+  "label": "웹 기획자",
+  "label_hash": "6b73e37aeb0d16e0",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"정보통신 분야의 전문 기획 업무\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "정보통신 분야의 전문 기획 업무",
+  "fetched_at": "2026-05-08T13:20:03.428226+00:00"
+}

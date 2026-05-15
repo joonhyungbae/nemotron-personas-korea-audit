@@ -1,0 +1,9 @@
+{
+  "label": "상표 부착기 조작원",
+  "label_hash": "ebcb6964bbca4792",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"기계 작동 및 제어 업무 수행\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "기계 작동 및 제어 업무 수행",
+  "fetched_at": "2026-05-08T13:26:12.020969+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "법무사",
+  "label_hash": "e10c8408c94988ea",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"법률 전문 지식으로 법률 서비스를 제공\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "법률 전문 지식으로 법률 서비스를 제공",
+  "fetched_at": "2026-05-08T13:19:15.755616+00:00"
+}

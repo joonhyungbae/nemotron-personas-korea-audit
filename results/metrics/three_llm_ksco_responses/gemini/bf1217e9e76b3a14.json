@@ -1,0 +1,9 @@
+{
+  "label": "부동산 컨설턴트",
+  "label_hash": "bf1217e9e76b3a14",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"5_판매\",\n  \"reasoning\": \"부동산 매매 및 임대 자문 및 중개\"\n}\n```",
+  "class": "5_판매",
+  "reasoning": "부동산 매매 및 임대 자문 및 중개",
+  "fetched_at": "2026-05-08T12:26:42.355291+00:00"
+}

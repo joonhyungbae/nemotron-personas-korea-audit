@@ -1,0 +1,9 @@
+{
+  "label": "출납 창구 사무원",
+  "label_hash": "ad599b0c80d91bb3",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"은행/금융기관 창구 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "은행/금융기관 창구 사무직",
+  "fetched_at": "2026-05-08T13:16:08.417760+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "해상운송 관련 관리자",
+  "label_hash": "e6b7321bc5e8cc2e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"해상운송 분야의 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "해상운송 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:44.563681+00:00"
+}

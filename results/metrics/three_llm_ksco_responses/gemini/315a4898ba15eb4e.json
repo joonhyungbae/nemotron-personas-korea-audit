@@ -1,0 +1,9 @@
+{
+  "label": "웹 운영자",
+  "label_hash": "315a4898ba15eb4e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"웹사이트 기획 및 관리 전문가\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "웹사이트 기획 및 관리 전문가",
+  "fetched_at": "2026-05-08T12:25:46.645858+00:00"
+}

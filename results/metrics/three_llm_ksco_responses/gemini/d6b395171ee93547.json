@@ -1,0 +1,9 @@
+{
+  "label": "해군 병사",
+  "label_hash": "d6b395171ee93547",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"UNMAPPED\", \"reasoning\": \"군인은 KSCO에 명확히 분류되지 않음\"}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO에 명확히 분류되지 않음",
+  "fetched_at": "2026-05-08T13:22:03.920886+00:00"
+}

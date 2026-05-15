@@ -1,0 +1,9 @@
+{
+  "label": "소품 관리원",
+  "label_hash": "91f4e22bc9da3f35",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"9_단순노무\",\n  \"reasoning\": \"소품 정리 및 운반 등 단순 노무\"\n}\n```",
+  "class": "9_단순노무",
+  "reasoning": "소품 정리 및 운반 등 단순 노무",
+  "fetched_at": "2026-05-08T13:28:19.565643+00:00"
+}

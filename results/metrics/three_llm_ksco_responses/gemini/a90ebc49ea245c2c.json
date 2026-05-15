@@ -1,0 +1,9 @@
+{
+  "label": "보험 중개인",
+  "label_hash": "a90ebc49ea245c2c",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"보험 상품 판매 및 중개\"}\n```",
+  "class": "5_판매",
+  "reasoning": "보험 상품 판매 및 중개",
+  "fetched_at": "2026-05-08T13:23:19.543832+00:00"
+}

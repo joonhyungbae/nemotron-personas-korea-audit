@@ -1,0 +1,9 @@
+{
+  "label": "보안 관제원",
+  "label_hash": "84dcda358c25856a",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"CCTV 모니터링 등 사무실 기반 관제 업무\"}",
+  "class": "3_사무",
+  "reasoning": "CCTV 모니터링 등 사무실 기반 관제 업무",
+  "fetched_at": "2026-05-08T13:19:22.400726+00:00"
+}

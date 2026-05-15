@@ -1,0 +1,9 @@
+{
+  "label": "전직 그 외 금융 사무원, 현재 구직중",
+  "label_hash": "febdc20fca077923",
+  "model": "clova",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중에 해당함.\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중에 해당함.",
+  "fetched_at": "2026-05-08T13:21:34.114035+00:00"
+}

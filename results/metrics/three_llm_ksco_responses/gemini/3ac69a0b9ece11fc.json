@@ -1,0 +1,9 @@
+{
+  "label": "전직 건물 내 전기 설치 및 정비원, 현재 구직중",
+  "label_hash": "3ac69a0b9ece11fc",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태를 나타냄\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태를 나타냄",
+  "fetched_at": "2026-05-08T13:24:39.369405+00:00"
+}

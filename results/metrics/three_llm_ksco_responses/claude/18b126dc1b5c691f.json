@@ -1,0 +1,9 @@
+{
+  "label": "판매 사무원",
+  "label_hash": "18b126dc1b5c691f",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"판매 관련 사무 업무 수행자\"}",
+  "class": "3_사무",
+  "reasoning": "판매 관련 사무 업무 수행자",
+  "fetched_at": "2026-05-08T13:16:17.837456+00:00"
+}

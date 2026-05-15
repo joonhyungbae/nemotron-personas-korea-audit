@@ -1,0 +1,9 @@
+{
+  "label": "항공교통 관제사",
+  "label_hash": "f58fdc8ccb20ac68",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"항공기 운항 통제 및 관리 전문 지식 필요\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "항공기 운항 통제 및 관리 전문 지식 필요",
+  "fetched_at": "2026-05-08T13:26:50.599510+00:00"
+}

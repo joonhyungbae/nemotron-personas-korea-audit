@@ -1,0 +1,9 @@
+{
+  "label": "산업 안전원",
+  "label_hash": "e9a4ea5d329c2f83",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"2_전문가\",\n  \"reasoning\": \"산업 안전 전문 지식 활용\"\n}\n```",
+  "class": "2_전문가",
+  "reasoning": "산업 안전 전문 지식 활용",
+  "fetched_at": "2026-05-08T12:25:40.229141+00:00"
+}

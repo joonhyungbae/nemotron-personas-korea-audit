@@ -1,0 +1,9 @@
+{
+  "label": "전직 정보 보안 전문가, 현재 구직중",
+  "label_hash": "e0b5ba3fedd96dc3",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직중이므로 무직에 해당\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직중이므로 무직에 해당",
+  "fetched_at": "2026-05-08T13:21:58.001788+00:00"
+}

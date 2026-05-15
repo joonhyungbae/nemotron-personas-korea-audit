@@ -1,0 +1,9 @@
+{
+  "label": "일반 경찰관 및 수사관",
+  "label_hash": "97eee1c510838cf4",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"경찰관은 관리자와 서비스 직종에 걸쳐 있으나 명확하게 어느 한쪽에 속하지 않음\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "경찰관은 관리자와 서비스 직종에 걸쳐 있으나 명확하게 어느 한쪽에 속하지 않음",
+  "fetched_at": "2026-05-08T12:29:59.040313+00:00"
+}

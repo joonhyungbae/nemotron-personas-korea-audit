@@ -1,0 +1,9 @@
+{
+  "label": "항공운송 관련 관리자",
+  "label_hash": "0cc3ad7911accaea",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"항공운송 분야의 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "항공운송 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T13:18:51.252992+00:00"
+}

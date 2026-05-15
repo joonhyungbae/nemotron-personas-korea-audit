@@ -1,0 +1,9 @@
+{
+  "label": "기업 고위 임원",
+  "label_hash": "cc67a2642f21540e",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"기업의 고위 임원은 관리자에 해당\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "기업의 고위 임원은 관리자에 해당",
+  "fetched_at": "2026-05-08T12:16:51.297363+00:00"
+}

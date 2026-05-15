@@ -1,0 +1,9 @@
+{
+  "label": "정보 시스템 운영자",
+  "label_hash": "ab08541652920fc5",
+  "model": "claude",
+  "raw": "{\"class\": \"2_전문가\", \"reasoning\": \"IT시스템 관리 전문기술직\"}",
+  "class": "2_전문가",
+  "reasoning": "IT시스템 관리 전문기술직",
+  "fetched_at": "2026-05-08T13:13:19.874247+00:00"
+}

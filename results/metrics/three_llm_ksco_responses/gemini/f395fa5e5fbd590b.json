@@ -1,0 +1,9 @@
+{
+  "label": "사무 보조원",
+  "label_hash": "f395fa5e5fbd590b",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"3_사무\", \"reasoning\": \"사무 보조는 사무직의 일종입니다.\"}\n```",
+  "class": "3_사무",
+  "reasoning": "사무 보조는 사무직의 일종입니다.",
+  "fetched_at": "2026-05-08T12:26:00.524648+00:00"
+}

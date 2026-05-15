@@ -1,0 +1,9 @@
+{
+  "label": "전직 어업 단순 종사원, 현재 구직중",
+  "label_hash": "4aed77cd71d176be",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중이므로 무직으로 분류\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중이므로 무직으로 분류",
+  "fetched_at": "2026-05-08T12:27:18.900085+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "공군 병사",
+  "label_hash": "983886513c18f454",
+  "model": "claude",
+  "raw": "{\"class\": \"UNMAPPED\", \"reasoning\": \"군인은 KSCO 9대 분류에 미포함\"}",
+  "class": "UNMAPPED",
+  "reasoning": "군인은 KSCO 9대 분류에 미포함",
+  "fetched_at": "2026-05-08T13:21:18.858841+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "미장공",
+  "label_hash": "09eb36a80702b284",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"7_기능원\",\n  \"reasoning\": \"건물 외벽 마감 작업을 하는 숙련공\"\n}\n```",
+  "class": "7_기능원",
+  "reasoning": "건물 외벽 마감 작업을 하는 숙련공",
+  "fetched_at": "2026-05-08T13:25:24.403702+00:00"
+}

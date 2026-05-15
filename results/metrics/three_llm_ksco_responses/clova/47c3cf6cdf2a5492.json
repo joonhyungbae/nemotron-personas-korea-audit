@@ -1,0 +1,9 @@
+{
+  "label": "그 외 패턴사",
+  "label_hash": "47c3cf6cdf2a5492",
+  "model": "clova",
+  "raw": "```json\n{\n  \"class\": \"UNMAPPED\",\n  \"reasoning\": \"패턴사는 특정 전문 분야에 해당하나 KSCO에 없음\"\n}\n```",
+  "class": "UNMAPPED",
+  "reasoning": "패턴사는 특정 전문 분야에 해당하나 KSCO에 없음",
+  "fetched_at": "2026-05-08T13:27:38.736758+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "부동산 감정 전문가",
+  "label_hash": "ffd6681eec944f6f",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"2_전문가\", \"reasoning\": \"부동산 감정 전문 지식 활용\"}\n```",
+  "class": "2_전문가",
+  "reasoning": "부동산 감정 전문 지식 활용",
+  "fetched_at": "2026-05-08T13:19:02.123078+00:00"
+}

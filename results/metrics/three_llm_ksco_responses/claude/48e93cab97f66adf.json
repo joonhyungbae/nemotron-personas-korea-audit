@@ -1,0 +1,9 @@
+{
+  "label": "그 외 연구 관리자",
+  "label_hash": "48e93cab97f66adf",
+  "model": "claude",
+  "raw": "{\"class\": \"1_관리자\", \"reasoning\": \"연구 관리자는 연구부서 관리직\"}",
+  "class": "1_관리자",
+  "reasoning": "연구 관리자는 연구부서 관리직",
+  "fetched_at": "2026-05-08T13:34:49.594111+00:00"
+}

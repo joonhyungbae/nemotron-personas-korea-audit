@@ -1,0 +1,9 @@
+{
+  "label": "전직 양식 조리사, 현재 구직중",
+  "label_hash": "e52b407ee6b96fd7",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"0_무직\", \"reasoning\": \"현재 구직 중인 상태\"}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T12:27:12.427882+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "label": "방송 안내원",
+  "label_hash": "ffb75aff9bb34221",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"방송국 안내·접수 업무는 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "방송국 안내·접수 업무는 사무직",
+  "fetched_at": "2026-05-08T13:16:25.904392+00:00"
+}

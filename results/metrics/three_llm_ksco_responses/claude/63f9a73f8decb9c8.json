@@ -1,0 +1,9 @@
+{
+  "label": "전직 보험 사무원, 현재 구직중",
+  "label_hash": "63f9a73f8decb9c8",
+  "model": "claude",
+  "raw": "{\"class\": \"0_무직\", \"reasoning\": \"현재 구직중으로 무직 상태\"}",
+  "class": "0_무직",
+  "reasoning": "현재 구직중으로 무직 상태",
+  "fetched_at": "2026-05-08T13:17:45.872856+00:00"
+}

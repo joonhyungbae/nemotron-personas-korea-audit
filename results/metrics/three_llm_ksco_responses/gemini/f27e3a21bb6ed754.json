@@ -1,0 +1,9 @@
+{
+  "label": "그 외 경영 지원 관리자",
+  "label_hash": "f27e3a21bb6ed754",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"1_관리자\",\n  \"reasoning\": \"경영 지원 관리자는 관리자 직무\"\n}\n```",
+  "class": "1_관리자",
+  "reasoning": "경영 지원 관리자는 관리자 직무",
+  "fetched_at": "2026-05-08T12:28:16.041617+00:00"
+}

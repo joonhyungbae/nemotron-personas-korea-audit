@@ -1,0 +1,9 @@
+{
+  "label": "그 외 오락시설 서비스원",
+  "label_hash": "c9a3c7b8d1d06f6d",
+  "model": "claude",
+  "raw": "{\"class\": \"4_서비스\", \"reasoning\": \"오락시설 서비스 제공 종사자\"}",
+  "class": "4_서비스",
+  "reasoning": "오락시설 서비스 제공 종사자",
+  "fetched_at": "2026-05-08T13:34:35.161204+00:00"
+}

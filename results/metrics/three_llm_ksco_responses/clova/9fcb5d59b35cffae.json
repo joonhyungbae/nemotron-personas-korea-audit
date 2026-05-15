@@ -1,0 +1,9 @@
+{
+  "label": "신차 영업원",
+  "label_hash": "9fcb5d59b35cffae",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"5_판매\", \"reasoning\": \"신차 영업원은 자동차를 판매하는 역할을 합니다.\"}\n```",
+  "class": "5_판매",
+  "reasoning": "신차 영업원은 자동차를 판매하는 역할을 합니다.",
+  "fetched_at": "2026-05-08T12:30:21.293865+00:00"
+}

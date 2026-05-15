@@ -1,0 +1,9 @@
+{
+  "label": "전기 용접원",
+  "label_hash": "4252f2edf8bf0171",
+  "model": "claude",
+  "raw": "{\"class\": \"7_기능원\", \"reasoning\": \"용접은 대표적 기능원 직종\"}",
+  "class": "7_기능원",
+  "reasoning": "용접은 대표적 기능원 직종",
+  "fetched_at": "2026-05-08T12:22:22.207615+00:00"
+}

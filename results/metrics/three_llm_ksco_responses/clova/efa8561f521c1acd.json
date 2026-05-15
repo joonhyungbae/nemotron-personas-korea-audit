@@ -1,0 +1,9 @@
+{
+  "label": "선박 배관공",
+  "label_hash": "efa8561f521c1acd",
+  "model": "clova",
+  "raw": "```json\n{\"class\": \"7_기능원\", \"reasoning\": \"배관공은 기능원에 해당합니다.\"}\n```",
+  "class": "7_기능원",
+  "reasoning": "배관공은 기능원에 해당합니다.",
+  "fetched_at": "2026-05-08T13:24:54.071023+00:00"
+}

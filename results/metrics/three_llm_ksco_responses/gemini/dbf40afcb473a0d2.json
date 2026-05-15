@@ -1,0 +1,9 @@
+{
+  "label": "중형 화물차 운전원",
+  "label_hash": "dbf40afcb473a0d2",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"8_장치조작\", \"reasoning\": \"화물차 운전은 장치 조작 직무\"}\n```",
+  "class": "8_장치조작",
+  "reasoning": "화물차 운전은 장치 조작 직무",
+  "fetched_at": "2026-05-08T12:27:49.737884+00:00"
+}

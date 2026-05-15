@@ -1,0 +1,9 @@
+{
+  "label": "전직 강구조물 건립원, 현재 구직중",
+  "label_hash": "7f985f01c04b7d03",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"0_무직\",\n  \"reasoning\": \"현재 구직 중인 상태\"\n}\n```",
+  "class": "0_무직",
+  "reasoning": "현재 구직 중인 상태",
+  "fetched_at": "2026-05-08T13:24:31.280711+00:00"
+}

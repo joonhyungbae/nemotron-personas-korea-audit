@@ -1,0 +1,9 @@
+{
+  "label": "토목 제도사",
+  "label_hash": "915d9334a8595daf",
+  "model": "claude",
+  "raw": "{\"class\": \"3_사무\", \"reasoning\": \"도면 작성하는 기술 사무직\"}",
+  "class": "3_사무",
+  "reasoning": "도면 작성하는 기술 사무직",
+  "fetched_at": "2026-05-08T12:22:52.274495+00:00"
+}

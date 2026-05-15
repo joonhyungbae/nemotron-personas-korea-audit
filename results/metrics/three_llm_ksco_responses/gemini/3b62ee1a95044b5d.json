@@ -1,0 +1,9 @@
+{
+  "label": "시외 및 고속 버스 운전원",
+  "label_hash": "3b62ee1a95044b5d",
+  "model": "gemini",
+  "raw": "```json\n{\n  \"class\": \"8_장치조작\",\n  \"reasoning\": \"버스 운전은 장치 조작에 해당\"\n}\n```",
+  "class": "8_장치조작",
+  "reasoning": "버스 운전은 장치 조작에 해당",
+  "fetched_at": "2026-05-08T13:26:59.701118+00:00"
+}

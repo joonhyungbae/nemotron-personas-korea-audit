@@ -1,0 +1,9 @@
+{
+  "label": "보험 관리자",
+  "label_hash": "1ecf1dc415253a0e",
+  "model": "gemini",
+  "raw": "```json\n{\"class\": \"1_관리자\", \"reasoning\": \"보험 분야의 관리 업무 수행\"}\n```",
+  "class": "1_관리자",
+  "reasoning": "보험 분야의 관리 업무 수행",
+  "fetched_at": "2026-05-08T12:24:54.576591+00:00"
+}
